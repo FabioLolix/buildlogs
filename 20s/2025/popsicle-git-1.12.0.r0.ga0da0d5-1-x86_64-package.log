@@ -1,0 +1,6 @@
+install -Dm0755 target/release/popsicle /build/popsicle-git/pkg/popsicle-git/usr/bin/popsicle
+install -Dm0644 target/release/popsicle.1.gz /build/popsicle-git/pkg/popsicle-git/usr/share/man/man1/popsicle.1.gz
+install -Dm0755 target/release/popsicle-ui /build/popsicle-git/pkg/popsicle-git/usr/bin/popsicle-ui
+install -Dm0644 ui/target/xdgen/app.desktop /build/popsicle-git/pkg/popsicle-git/usr/share/applications/com.system76.Popsicle.desktop
+install -Dm0644 ui/target/xdgen/app.metainfo.xml /build/popsicle-git/pkg/popsicle-git/usr/share/metainfo/com.system76.Popsicle.appdata.xml
+find resources/icons/hicolor -type f | while IFS= read -r icon; do install -Dm0644 "$icon" "/build/popsicle-git/pkg/popsicle-git/usr/share/icons/hicolor/${icon#resources/icons/hicolor/}"; done
