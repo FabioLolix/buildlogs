@@ -1,7 +1,29 @@
+
+Wrap files:
+Wrap curl.wrap          type file not found: curl-8.12.1
+Wrap expat.wrap         type file not found: expat-2.8.5
+Wrap flac.wrap          type file not found: flac-1.5.0
+Wrap fmt.wrap           type file not found: fmt-12.0.0
+Wrap gtest.wrap         type file not found: googletest-1.18.0
+Wrap id3tag.wrap        type file not found: id3tag-0.16.4-source
+Wrap lame.wrap          type file not found: lame-3.100
+Wrap libmpdclient.wrap  type  git not found: libmpdclient
+Wrap libnpupnp.wrap     type file not found: libnpupnp-6.3.2
+Wrap libsndfile.wrap    type file not found: libsndfile-1.2.2
+Wrap liburing.wrap      type file not found: liburing-liburing-2.14
+Wrap nlohmann_json.wrap type file not found: nlohmann_json-3.12.0
+Wrap ogg.wrap           type file not found: libogg-1.3.6
+Wrap openssl.wrap       type file not found: openssl-3.5.9
+Wrap opus.wrap          type file not found: opus-1.6.1
+Wrap pcre2.wrap         type file not found: pcre2-10.49
+Wrap sqlite3.wrap       type file not found: sqlite-amalgamation-3540100
+Wrap vorbis.wrap        type file not found: libvorbis-1.3.7
+
++ exec meson setup --prefix /usr --libexecdir lib --sbindir bin --buildtype plain --auto-features enabled --wrap-mode nodownload -D b_pie=true -D python.bytecompile=1 MPD build -D b_lto=true -D documentation=enabled -D adplug=disabled -D audiofile=disabled -D io_uring=disabled -D psgplay=disabled -D shine=disabled -D sndio=disabled -D tinyalsa=disabled -D tremor=disabled -D vgmstream=disabled -D b_ndebug=true -D test=true
 The Meson build system
 Version: 1.12.1
 Source dir: /build/mpd-git/src/MPD
-Build dir: /build/mpd-git/src/MPD/build
+Build dir: /build/mpd-git/src/build
 Build type: native build
 Project name: mpd
 Project version: 0.26
@@ -76,7 +98,7 @@ Run-time dependency libsodium found: YES 1.0.22
 Run-time dependency icu-i18n found: YES 78.3
 Run-time dependency icu-uc found: YES 78.3
 Configuring Features.h using configuration
-Run-time dependency liburing found: YES 2.15
+Dependency liburing for host machine skipped: feature io_uring disabled
 Configuring Features.h using configuration
 Header "fcntl.h" has symbol "openat2" : YES 
 Configuring Features.h using configuration
@@ -111,12 +133,1042 @@ Run-time dependency libpulse found: YES 17.0-134-g77d25
 Library sndio skipped: feature sndio disabled
 Run-time dependency sqlite3 found: YES 3.54.1
 Run-time dependency libsystemd found: YES 262
-Did not find CMake 'cmake'
-Found CMake: NO
-Run-time dependency tinyalsa found: NO  (tried pkg-config)
+Dependency tinyalsa for host machine skipped: feature tinyalsa disabled
+Run-time dependency libupnp found: YES 1.14.31
+Run-time dependency avahi-client found: YES 0.9-rc5
+Run-time dependency id3tag found: YES 0.16.4
+Run-time dependency libcdio_paranoia found: YES 10.2+2.0.2
+Configuring Features.h using configuration
+Run-time dependency libiso9660 found: YES 2.4.0
+Library bz2 found: YES
+Run-time dependency zziplib found: YES 0.13.80
+Configuring Features.h using configuration
+Run-time dependency ao found: YES 1.2.2
+Run-time dependency jack found: YES 1.9.22
+Header "jack/jack.h" has symbol "jack_set_info_function" : YES 
+Run-time dependency openal found: YES 1.25.2
+Run-time dependency shout found: YES 2.4.6
+Configuring Features.h using configuration
+Run-time dependency flac found: YES 1.5.0
+Run-time dependency opus found: YES 1.6.1
+Run-time dependency vorbis found: YES 1.3.7
+Run-time dependency vorbisenc found: YES 1.3.7
+Run-time dependency ogg found: YES 1.3.6
+Dependency adplug for host machine skipped: feature adplug disabled
+Run-time dependency fluidsynth found: YES 2.6.3
+Dependency audiofile for host machine skipped: feature audiofile disabled
+Library faad found: YES
+Run-time dependency libgme found: YES 0.6.6
+Library vgmstream skipped: feature vgmstream disabled
+Library mad found: YES
+Run-time dependency libmikmod found: YES 3.3.17
+Run-time dependency libmodplug found: YES 0.8.9.2
+Run-time dependency libopenmpt found: YES 0.8.10+release.autotools
+Library mpcdec found: YES
+Run-time dependency libmpg123 found: YES 1.33.7
+Run-time dependency sndfile found: YES 1.2.2
+Run-time dependency wavpack found: YES 5.9.0
+Run-time dependency wildmidi found: YES 0.5.0
+Run-time dependency libsidplayfp found: YES 3.1.2
+Has header "sidplayfp/builders/residfp.h" with dependency libsidplayfp: YES 
+Dependency libpsgplay for host machine skipped: feature psgplay disabled
+Configuring Features.h using configuration
+Library mp3lame found: YES
+Run-time dependency twolame found: YES 0.4.0
+Dependency shine for host machine skipped: feature shine disabled
+Configuring Features.h using configuration
+Configuring Features.h using configuration
+Configuring Features.hxx using configuration
+Run-time dependency libmpdclient found: YES 2.27
+Configuring config.h using configuration
+Run-time dependency systemd found: YES 262
+Dependency systemd for host machine found: YES 262 (cached)
+Configuring mpd.socket using configuration
+Configuring mpd.service using configuration
+Dependency systemd for host machine found: YES 262 (cached)
+Configuring mpd.socket using configuration
+Configuring mpd.service using configuration
+Program sphinx-build found: YES (/usr/bin/sphinx-build)
+Run-time dependency GTest found: YES 1.18.0
+Program mkisofs found: NO
+Program bzip2 found: YES (/usr/bin/bzip2)
+Program test_archive_bzip2.sh found: YES (/build/mpd-git/src/MPD/test/test_archive_bzip2.sh)
+Program zip found: NO
+Build targets in project: 151
 
-src/lib/tinyalsa/meson.build:6:15: ERROR: Dependency "tinyalsa" not found (tried pkg-config)
+mpd 0.26
 
-A full log can be found at /build/mpd-git/src/MPD/build/meson-logs/meson-log.txt
-[1m[31m==> ERROR:(B[m[1m A failure occurred in build().(B[m
-[1m    Aborting...(B[m
+  User defined options
+    adplug            : disabled
+    audiofile         : disabled
+    auto_features     : enabled
+    b_lto             : true
+    b_ndebug          : true
+    b_pie             : true
+    buildtype         : plain
+    documentation     : enabled
+    io_uring          : disabled
+    libexecdir        : lib
+    prefix            : /usr
+    psgplay           : disabled
+    python.bytecompile: 1
+    sbindir           : bin
+    shine             : disabled
+    sndio             : disabled
+    test              : true
+    tinyalsa          : disabled
+    tremor            : disabled
+    vgmstream         : disabled
+    wrap_mode         : nodownload
+
+Found ninja-1.13.2 at /usr/bin/ninja
+Generating targets:   0%|          | 0/151 eta ?Generating targets:  56%|█████▌    | 84/151 eta 00:00                                                     Writing build.ninja:   0%|          | 0/972 eta ?                                                 ninja: Entering directory `build'
+[1/946] Compiling C++ object src/util/libutil.a.p/ByteReverse.cxx.o
+[2/946] Compiling C object src/util/libutil.a.p/format.c.o
+[3/946] Compiling C++ object src/util/libutil.a.p/BitReverse.cxx.o
+[4/946] Generating GitVersion.cxx with a custom command
+[5/946] Compiling C++ object src/util/libutil.a.p/PrintException.cxx.o
+[6/946] Compiling C++ object src/util/libutil.a.p/WStringCompare.cxx.o
+[7/946] Compiling C++ object src/util/libutil.a.p/StringCompare.cxx.o
+[8/946] Compiling C++ object src/util/libutil.a.p/StringUtil.cxx.o
+[9/946] Compiling C++ object src/tag/GenParseName.p/Names.cxx.o
+[10/946] Compiling C++ object src/util/libutil.a.p/TruncateString.cxx.o
+[11/946] Compiling C++ object src/util/libutil.a.p/PeakBuffer.cxx.o
+[12/946] Compiling C++ object src/util/libutil.a.p/UTF8.cxx.o
+[13/946] Compiling C++ object src/time/libtime.a.p/Zone.cxx.o
+[14/946] Compiling C++ object src/tag/GenParseName.p/GenParseName.cxx.o
+[15/946] Compiling C++ object src/util/libutil.a.p/StringStrip.cxx.o
+[16/946] Compiling C++ object src/uri/liburi.a.p/Extract.cxx.o
+[17/946] Compiling C++ object src/util/libutil.a.p/Tokenizer.cxx.o
+[18/946] Compiling C++ object src/lib/fmt/libfmt.a.p/RuntimeError.cxx.o
+[19/946] Compiling C++ object src/util/libutil.a.p/Exception.cxx.o
+[20/946] Compiling C++ object src/util/libutil.a.p/SplitString.cxx.o
+[21/946] Compiling C++ object src/lib/fmt/libfmt.a.p/SystemError.cxx.o
+[22/946] Compiling C++ object src/uri/liburi.a.p/QueryParser.cxx.o
+[23/946] Compiling C++ object src/protocol/libprotocol.a.p/Verify.cxx.o
+[24/946] Compiling C++ object src/protocol/libprotocol.a.p/FixString.cxx.o
+[25/946] Compiling C++ object src/uri/liburi.a.p/Util.cxx.o
+[26/946] Compiling C++ object liblog.a.p/src_Log.cxx.o
+[27/946] Compiling C++ object src/cmdline/libcmdline.a.p/OptionParser.cxx.o
+[28/946] Compiling C++ object src/util/libutil.a.p/LazyRandomEngine.cxx.o
+[29/946] Linking target src/tag/GenParseName
+[30/946] Compiling C++ object src/lib/fmt/libfmt.a.p/ExceptionFormatter.cxx.o
+[31/946] Compiling C++ object src/lib/icu/libicu.a.p/Compare.cxx.o
+[32/946] Compiling C++ object src/lib/fmt/libfmt.a.p/SocketAddressFormatter.cxx.o
+[33/946] Compiling C++ object src/util/libutil.a.p/MimeType.cxx.o
+[34/946] Generating src/tag/RunGenParseName with a custom command (wrapped by meson to capture output)
+[35/946] Compiling C++ object src/uri/liburi.a.p/Relative.cxx.o
+[36/946] Compiling C++ object src/lib/icu/libicu.a.p/Init.cxx.o
+[37/946] Compiling C++ object src/io/libio.a.p/PeekReader.cxx.o
+[38/946] Compiling C++ object src/io/libio.a.p/Reader.cxx.o
+[39/946] Compiling C++ object src/io/libio.a.p/Open.cxx.o
+[40/946] Compiling C++ object src/lib/icu/libicu.a.p/Canonicalize.cxx.o
+[41/946] Compiling C++ object src/io/libio.a.p/FileDescriptor.cxx.o
+[42/946] Compiling C++ object src/lib/icu/libicu.a.p/Util.cxx.o
+[43/946] Compiling C++ object src/io/linux/libio_linux.a.p/ProcStatus.cxx.o
+[44/946] Compiling C++ object src/lib/icu/libicu.a.p/Normalize.cxx.o
+[45/946] Compiling C++ object src/fs/libfs_path.a.p/Traits.cxx.o
+[46/946] Compiling C++ object src/fs/libfs.a.p/Path.cxx.o
+[47/946] Compiling C++ object src/fs/libfs.a.p/Glob.cxx.o
+[48/946] Compiling C++ object src/io/libio.a.p/BufferedReader.cxx.o
+[49/946] Compiling C++ object src/system/libsystem.a.p/KernelVersion.cxx.o
+[50/946] Compiling C++ object src/lib/icu/libicu.a.p/Collate.cxx.o
+[51/946] Compiling C++ object src/fs/libfs.a.p/Path2.cxx.o
+[52/946] Compiling C++ object src/lib/icu/libicu.a.p/Transliterator.cxx.o
+[53/946] Compiling C++ object src/lib/icu/libicu.a.p/Converter.cxx.o
+[54/946] Compiling C++ object src/lib/icu/libicu.a.p/FoldCase.cxx.o
+[55/946] Compiling C++ object src/fs/libfs.a.p/NarrowPath.cxx.o
+[56/946] Compiling C++ object src/fs/libfs.a.p/AllocatedPath.cxx.o
+[57/946] Compiling C++ object src/util/libutil.a.p/Serial.cxx.o
+[58/946] Compiling C++ object src/system/libsystem.a.p/PageAllocator.cxx.o
+[59/946] Compiling C++ object src/time/libtime.a.p/Convert.cxx.o
+[60/946] Compiling C++ object src/time/libtime.a.p/Math.cxx.o
+[61/946] Compiling C++ object src/io/libio.a.p/BufferedOutputStream.cxx.o
+[62/946] Compiling C++ object src/fs/libfs.a.p/Charset.cxx.o
+[63/946] Compiling C++ object src/fs/libfs.a.p/Open.cxx.o
+[64/946] Compiling C++ object src/net/libnet.a.p/DscpParser.cxx.o
+[65/946] Compiling C++ object src/time/libtime.a.p/ISO8601.cxx.o
+[66/946] Compiling C++ object src/system/libsystem.a.p/EventPipe.cxx.o
+[67/946] Compiling C++ object src/fs/libfs.a.p/List.cxx.o
+[68/946] Compiling C++ object src/thread/libthread.a.p/Thread.cxx.o
+[69/946] Compiling C++ object src/net/libnet.a.p/IPv4Address.cxx.o
+[70/946] Compiling C++ object src/net/libnet.a.p/IPv6Address.cxx.o
+[71/946] Compiling C++ object src/system/libsystem.a.p/EpollFD.cxx.o
+[72/946] Compiling C++ object src/net/libnet.a.p/HostParser.cxx.o
+[73/946] Compiling C++ object src/system/libsystem.a.p/SignalFD.cxx.o
+[74/946] Compiling C++ object src/thread/libthread.a.p/Util.cxx.o
+[75/946] Compiling C++ object src/system/libsystem.a.p/EventFD.cxx.o
+[76/946] Compiling C++ object src/fs/libfs.a.p/DirectoryReader.cxx.o
+[77/946] Compiling C++ object src/net/libnet.a.p/FormatAddress.cxx.o
+[78/946] Compiling C++ object src/net/libnet.a.p/BareInetAddress.cxx.o
+[79/946] Compiling C++ object src/net/libnet.a.p/MaskedInetAddress.cxx.o
+[80/946] Compiling C++ object src/fs/libfs.a.p/FileSystem.cxx.o
+[81/946] Compiling C++ object liblog.a.p/src_LogBackend.cxx.o
+[82/946] Compiling C++ object src/memory/libmemory.a.p/HugeAllocator.cxx.o
+[83/946] Compiling C++ object src/net/libnet.a.p/ChmodLocalSocket.cxx.o
+[84/946] Compiling C++ object src/net/libnet.a.p/SocketAddress.cxx.o
+[85/946] Compiling C++ object src/net/libnet.a.p/LocalSocketAddress.cxx.o
+[86/946] Compiling C++ object src/net/libnet.a.p/AllocatedSocketAddress.cxx.o
+[87/946] Compiling C++ object src/net/libnet.a.p/SocketDescriptor.cxx.o
+[88/946] Compiling C++ object src/net/libnet.a.p/StaticSocketAddress.cxx.o
+[89/946] Compiling C++ object src/io/fs/libio_fs.a.p/.._FileOutputStream.cxx.o
+[90/946] Compiling C++ object src/net/libnet.a.p/AddressInfo.cxx.o
+[91/946] Compiling C++ object src/net/libnet.a.p/SocketError.cxx.o
+[92/946] Compiling C++ object src/fs/libfs.a.p/Config.cxx.o
+[93/946] Compiling C++ object src/memory/libmemory.a.p/SparseBuffer.cxx.o
+[94/946] Compiling C++ object src/net/libnet.a.p/ToString.cxx.o
+[95/946] Compiling C++ object src/net/libnet.a.p/Resolver.cxx.o
+[96/946] Compiling C++ object src/event/libevent.a.p/SignalMonitor.cxx.o
+[97/946] Compiling C++ object src/event/libevent.a.p/MaskMonitor.cxx.o
+[98/946] Compiling C++ object src/io/fs/libio_fs.a.p/.._FileReader.cxx.o
+[99/946] Compiling C++ object src/fs/libfs.a.p/LookupFile.cxx.o
+[100/946] Compiling C++ object src/net/libnet.a.p/SocketConfig.cxx.o
+[101/946] Compiling C++ object src/event/libevent.a.p/FullyBufferedSocket.cxx.o
+[102/946] Compiling C++ object src/event/libevent.a.p/BufferedSocket.cxx.o
+[103/946] Compiling C++ object src/event/libevent.a.p/InotifyEvent.cxx.o
+[104/946] Compiling C++ object src/event/libevent.a.p/InotifyManager.cxx.o
+[105/946] Compiling C++ object src/config/libfs.a.p/Domain.cxx.o
+[106/946] Compiling C++ object src/fs/glue/libfs_glue.a.p/StandardDirectory.cxx.o
+[107/946] Compiling C++ object src/config/libfs.a.p/Param.cxx.o
+[108/946] Compiling C++ object src/config/libfs.a.p/Path.cxx.o
+[109/946] Compiling C++ object src/pcm/libpcm_basic.a.p/SampleFormat.cxx.o
+[110/946] Compiling C++ object src/pcm/libpcm_basic.a.p/AudioFormat.cxx.o
+[111/946] Compiling C++ object src/pcm/libpcm_basic.a.p/Buffer.cxx.o
+[112/946] Compiling C++ object src/fs/libfs.a.p/FileInfo.cxx.o
+[113/946] Compiling C++ object src/config/libfs.a.p/Net.cxx.o
+[114/946] Compiling C++ object src/config/libfs.a.p/Templates.cxx.o
+[115/946] Compiling C++ object src/event/libevent.a.p/ServerSocket.cxx.o
+[116/946] Compiling C++ object src/event/libevent.a.p/TimerWheel.cxx.o
+[117/946] Compiling C++ object src/pcm/libpcm_basic.a.p/Pack.cxx.o
+[118/946] Compiling C++ object src/pcm/libpcm_basic.a.p/CheckAudioFormat.cxx.o
+[119/946] Compiling C++ object src/pcm/libpcm_basic.a.p/Interleave.cxx.o
+[120/946] Compiling C++ object src/event/libevent.a.p/DeferEvent.cxx.o
+[121/946] Compiling C++ object src/pcm/libpcm_basic.a.p/Dither.cxx.o
+[122/946] Compiling C++ object src/event/libevent.a.p/CoarseTimerEvent.cxx.o
+[123/946] Compiling C++ object src/pcm/libpcm_basic.a.p/AudioParser.cxx.o
+[124/946] Compiling C++ object src/event/libevent.a.p/TimerList.cxx.o
+[125/946] Compiling C++ object src/event/libevent.a.p/FineTimerEvent.cxx.o
+[126/946] Compiling C++ object src/event/libevent.a.p/SocketEvent.cxx.o
+[127/946] Compiling C++ object src/pcm/libpcm_basic.a.p/Silence.cxx.o
+[128/946] Compiling C++ object src/pcm/libpcm_basic.a.p/Mix.cxx.o
+[129/946] Compiling C++ object src/pcm/libpcm_basic.a.p/Order.cxx.o
+[130/946] Compiling C++ object src/pcm/libpcm_basic.a.p/Dsd16.cxx.o
+[131/946] Compiling C++ object src/pcm/libpcm_basic.a.p/Export.cxx.o
+[132/946] Compiling C++ object src/pcm/libpcm_basic.a.p/Dop.cxx.o
+[133/946] Compiling C++ object src/event/libevent.a.p/InjectEvent.cxx.o
+[134/946] Compiling C++ object src/pcm/libpcm_basic.a.p/PcmDsd.cxx.o
+[135/946] Compiling C++ object src/pcm/libpcm_basic.a.p/Dsd2Pcm.cxx.o
+[136/946] Compiling C++ object src/event/libevent.a.p/MultiSocketMonitor.cxx.o
+[137/946] Compiling C++ object src/pcm/libpcm_basic.a.p/Dsd32.cxx.o
+[138/946] Compiling C++ object src/event/libevent.a.p/Loop.cxx.o
+[139/946] Compiling C++ object src/lib/dbus/libdbus.a.p/Connection.cxx.o
+[140/946] Compiling C++ object src/event/libevent.a.p/Call.cxx.o
+[141/946] Compiling C++ object src/pcm/libpcm.a.p/Normalizer.cxx.o
+[142/946] Compiling C++ object src/pcm/libpcm.a.p/PcmFormat.cxx.o
+[143/946] Compiling C++ object src/event/libevent.a.p/Thread.cxx.o
+[144/946] Compiling C++ object src/lib/dbus/libdbus.a.p/FilterHelper.cxx.o
+[145/946] Compiling C++ object src/lib/dbus/libdbus.a.p/ScopeMatch.cxx.o
+[146/946] Compiling C++ object src/fs/glue/libfs_glue.a.p/CheckFile.cxx.o
+[147/946] Compiling C++ object src/pcm/libpcm.a.p/PcmChannels.cxx.o
+[148/946] Compiling C++ object src/config/libfs.a.p/Check.cxx.o
+[149/946] Compiling C++ object src/pcm/libpcm.a.p/FallbackResampler.cxx.o
+[150/946] Compiling C++ object src/config/libfs.a.p/Data.cxx.o
+[151/946] Compiling C++ object src/pcm/libpcm.a.p/Convert.cxx.o
+[152/946] Compiling C++ object src/pcm/libpcm_basic.a.p/Volume.cxx.o
+[153/946] Compiling C++ object src/config/libfs.a.p/Block.cxx.o
+[154/946] Compiling C++ object src/pcm/libpcm.a.p/GlueResampler.cxx.o
+[155/946] Compiling C++ object src/lib/alsa/libalsa.a.p/Version.cxx.o
+[156/946] Compiling C++ object src/config/libfs.a.p/Migrate.cxx.o
+[157/946] Compiling C++ object src/lib/dbus/libdbus.a.p/Error.cxx.o
+[158/946] Compiling C++ object src/config/libfs.a.p/Parser.cxx.o
+[159/946] Compiling C++ object src/lib/dbus/libdbus.a.p/Message.cxx.o
+[160/946] Compiling C++ object src/pcm/libpcm.a.p/FormatConverter.cxx.o
+[161/946] Compiling C++ object src/pcm/libpcm.a.p/ReplayGainAnalyzer.cxx.o
+[162/946] Compiling C++ object src/lib/zlib/libzlib.a.p/GzipOutputStream.cxx.o
+[163/946] Compiling C++ object src/pcm/libpcm.a.p/ChannelsConverter.cxx.o
+[164/946] Compiling C++ object src/lib/alsa/libalsa.a.p/Error.cxx.o
+[165/946] Compiling C++ object src/config/libfs.a.p/File.cxx.o
+[166/946] Compiling C++ object src/lib/dbus/libdbus.a.p/UDisks2.cxx.o
+[167/946] Compiling C++ object src/lib/zlib/libzlib.a.p/GunzipReader.cxx.o
+[168/946] Compiling C++ object src/lib/dbus/libdbus.a.p/Glue.cxx.o
+[169/946] Compiling C++ object src/lib/zlib/libzlib.a.p/AutoGunzipReader.cxx.o
+[170/946] Compiling C++ object src/lib/ffmpeg/libffmpeg.a.p/Init.cxx.o
+[171/946] Compiling C++ object src/lib/alsa/libalsa.a.p/PcmCard.cxx.o
+[172/946] Compiling C++ object src/lib/alsa/libalsa.a.p/ChannelMap.cxx.o
+[173/946] Compiling C++ object src/lib/zlib/libzlib.a.p/AutoGunzipFileLineReader.cxx.o
+[174/946] Compiling C++ object src/lib/curl/libcurl.a.p/Delegate.cxx.o
+[175/946] Compiling C++ object src/lib/alsa/libalsa.a.p/AllowedFormat.cxx.o
+[176/946] Compiling C++ object src/lib/ffmpeg/libffmpeg.a.p/Domain.cxx.o
+[177/946] Compiling C++ object src/lib/expat/libexpat.a.p/ExpatParser.cxx.o
+[178/946] Compiling C++ object src/pcm/libpcm.a.p/MixRampAnalyzer.cxx.o
+[179/946] Compiling C++ object src/lib/curl/libcurl.a.p/Form.cxx.o
+[180/946] Compiling C++ object src/lib/curl/libcurl.a.p/StringHandler.cxx.o
+[181/946] Compiling C++ object src/lib/ffmpeg/libffmpeg_util.a.p/Error.cxx.o
+[182/946] Compiling C++ object src/lib/ffmpeg/libffmpeg.a.p/LogCallback.cxx.o
+[183/946] Compiling C++ object src/lib/alsa/libalsa.a.p/HwSetup.cxx.o
+[184/946] Compiling C++ object src/pcm/libpcm.a.p/ConfiguredResampler.cxx.o
+[185/946] Compiling C++ object src/lib/ffmpeg/libffmpeg_util.a.p/Interleave.cxx.o
+[186/946] Compiling C++ object src/lib/ffmpeg/libffmpeg.a.p/Error.cxx.o
+[187/946] Compiling C++ object src/pcm/libpcm.a.p/MixRampGlue.cxx.o
+[188/946] Compiling C++ object src/pcm/libpcm.a.p/LibsamplerateResampler.cxx.o
+[189/946] Compiling C++ object src/lib/expat/libexpat.a.p/StreamExpatParser.cxx.o
+[190/946] Compiling C++ object src/lib/pulse/libpulse.a.p/Domain.cxx.o
+[191/946] Compiling C++ object src/pcm/libpcm.a.p/SoxrResampler.cxx.o
+[192/946] Compiling C++ object src/lib/ffmpeg/libffmpeg.a.p/Interleave.cxx.o
+[193/946] Compiling C++ object src/lib/nfs/libnfs.a.p/Context.cxx.o
+[194/946] Compiling C++ object src/lib/ffmpeg/libffmpeg.a.p/DetectFilterFormat.cxx.o
+[195/946] Compiling C++ object src/lib/ffmpeg/libffmpeg.a.p/Filter.cxx.o
+[196/946] Compiling C++ object src/lib/nfs/libnfs.a.p/Error.cxx.o
+[197/946] Compiling C++ object src/lib/pulse/libpulse.a.p/LogError.cxx.o
+[198/946] Compiling C++ object src/lib/nfs/libnfs.a.p/Glue.cxx.o
+[199/946] Compiling C++ object src/lib/pcre/libpcre.a.p/Error.cxx.o
+[200/946] Compiling C++ object src/lib/dbus/libdbus.a.p/Watch.cxx.o
+[201/946] Compiling C++ object src/lib/pipewire/libpipewire.a.p/Error.cxx.o
+[202/946] Compiling C++ object src/lib/nfs/libnfs.a.p/Base.cxx.o
+[203/946] Compiling C++ object src/lib/pcre/libpcre.a.p/UniqueRegex.cxx.o
+[204/946] Compiling C++ object src/lib/pulse/libpulse.a.p/Error.cxx.o
+[205/946] Compiling C++ object src/lib/alsa/libalsa.a.p/NonBlock.cxx.o
+[206/946] Compiling C++ object src/lib/sqlite/libsqlite.a.p/Generator.cxx.o
+[207/946] Compiling C++ object src/lib/sqlite/libsqlite.a.p/Database.cxx.o
+[208/946] Compiling C++ object src/lib/curl/libcurl.a.p/Setup.cxx.o
+[209/946] Compiling C++ object src/lib/curl/libcurl.a.p/Escape.cxx.o
+[210/946] Compiling C++ object src/lib/curl/libcurl.a.p/Init.cxx.o
+[211/946] Compiling C++ object src/lib/sqlite/libsqlite.a.p/Error.cxx.o
+[212/946] Compiling C++ object src/lib/crypto/libcrypto_md5.a.p/MD5.cxx.o
+[213/946] Compiling C++ object src/lib/upnp/libupnp.a.p/Init.cxx.o
+[214/946] Compiling C++ object src/lib/curl/libcurl.a.p/AsyncRequest.cxx.o
+[215/946] Compiling C++ object src/lib/curl/libcurl.a.p/Global.cxx.o
+[216/946] Compiling C++ object src/lib/curl/libcurl.a.p/Adapter.cxx.o
+[217/946] Compiling C++ object src/lib/upnp/libupnp.a.p/Util.cxx.o
+[218/946] Compiling C++ object src/tag/libtag.a.p/Settings.cxx.o
+[219/946] Compiling C++ object src/lib/upnp/libupnp.a.p/ClientInit.cxx.o
+[220/946] Compiling C++ object src/tag/libtag.a.p/meson-generated_.._ParseName2.cxx.o
+[221/946] Compiling C++ object src/lib/upnp/libupnp.a.p/Action.cxx.o
+[222/946] Compiling C++ object src/lib/upnp/libupnp.a.p/Device.cxx.o
+[223/946] Compiling C++ object src/zeroconf/avahi/libavahi.a.p/.._.._lib_avahi_Error.cxx.o
+[224/946] Compiling C++ object src/lib/upnp/libupnp.a.p/ContentDirectoryService.cxx.o
+[225/946] Compiling C++ object src/tag/libtag.a.p/ParseName.cxx.o
+[226/946] Compiling C++ object src/lib/upnp/libupnp.a.p/Callback.cxx.o
+[227/946] Compiling C++ object src/lib/crypto/libcrypto_base64.a.p/Base64.cxx.o
+[228/946] Compiling C++ object src/tag/libtag.a.p/Names.cxx.o
+[229/946] Compiling C++ object src/tag/libtag.a.p/Table.cxx.o
+[230/946] Compiling C++ object src/tag/libtag.a.p/VorbisComment.cxx.o
+[231/946] Compiling C++ object src/zeroconf/libzeroconf_avahi.a.p/Helper.cxx.o
+[232/946] Compiling C++ object src/tag/libtag.a.p/ReplayGainInfo.cxx.o
+[233/946] Compiling C++ object src/tag/libtag.a.p/ReplayGainParser.cxx.o
+[234/946] Compiling C++ object src/tag/libtag.a.p/Id3MusicBrainz.cxx.o
+[235/946] Compiling C++ object src/lib/nfs/libnfs.a.p/Connection.cxx.o
+[236/946] Compiling C++ object src/tag/libtag.a.p/MixRampParser.cxx.o
+[237/946] Compiling C++ object src/lib/nfs/libnfs.a.p/FileReader.cxx.o
+[238/946] Compiling C++ object src/tag/libtag.a.p/Pool.cxx.o
+[239/946] Compiling C++ object src/tag/libtag.a.p/Generic.cxx.o
+[240/946] Compiling C++ object src/lib/nfs/libnfs.a.p/Manager.cxx.o
+[241/946] Compiling C++ object src/lib/systemd/libsystemd.a.p/Watchdog.cxx.o
+[242/946] Compiling C++ object src/tag/libtag.a.p/ApeReplayGain.cxx.o
+[243/946] Compiling C++ object src/lib/nfs/libnfs.a.p/Blocking.cxx.o
+[244/946] Compiling C++ object src/zeroconf/avahi/libavahi.a.p/.._.._lib_avahi_Client.cxx.o
+[245/946] Compiling C++ object src/tag/libtag.a.p/ApeLoader.cxx.o
+[246/946] Compiling C++ object src/tag/libtag.a.p/Id3Load.cxx.o
+[247/946] Compiling C++ object src/zeroconf/avahi/libavahi.a.p/Helper.cxx.o
+[248/946] Compiling C++ object src/tag/libtag.a.p/Id3MixRamp.cxx.o
+[249/946] Compiling C++ object src/tag/libtag.a.p/Rva2.cxx.o
+[250/946] Compiling C++ object src/zeroconf/avahi/libavahi.a.p/.._.._lib_avahi_Poll.cxx.o
+[251/946] Compiling C++ object src/tag/libtag.a.p/Sort.cxx.o
+[252/946] Compiling C++ object src/tag/libtag.a.p/Tag.cxx.o
+[253/946] Compiling C++ object src/zeroconf/libzeroconf_avahi.a.p/Glue.cxx.o
+[254/946] Compiling C++ object src/tag/libtag.a.p/Handler.cxx.o
+[255/946] Compiling C++ object src/tag/libtag.a.p/Aiff.cxx.o
+[256/946] Compiling C++ object src/tag/libtag.a.p/Id3ReplayGain.cxx.o
+[257/946] Compiling C++ object src/tag/libtag.a.p/RiffId3.cxx.o
+[258/946] Compiling C++ object src/tag/libtag.a.p/Builder.cxx.o
+[259/946] Compiling C++ object src/neighbor/libneighbor_glue.a.p/Registry.cxx.o
+[260/946] Compiling C++ object src/tag/libtag.a.p/Config.cxx.o
+[261/946] Compiling C++ object src/zeroconf/avahi/libavahi.a.p/.._.._lib_avahi_Publisher.cxx.o
+[262/946] Compiling C++ object src/tag/libtag.a.p/Format.cxx.o
+[263/946] Compiling C++ object src/input/libinput_api.a.p/Error.cxx.o
+[264/946] Compiling C++ object src/lib/upnp/libupnp.a.p/Discovery.cxx.o
+[265/946] Compiling C++ object src/tag/libtag.a.p/Id3Picture.cxx.o
+[266/946] Compiling C++ object src/tag/libtag.a.p/ApeTag.cxx.o
+[267/946] Compiling C++ object src/input/libinput_api.a.p/InputPlugin.cxx.o
+[268/946] Compiling C++ object src/input/libinput_basic.a.p/LimitedInputStream.cxx.o
+[269/946] Compiling C++ object src/input/libinput_basic.a.p/TextInputStream.cxx.o
+[270/946] Compiling C++ object src/tag/libtag.a.p/Id3Scan.cxx.o
+[271/946] Compiling C++ object src/input/libinput_basic.a.p/MemoryInputStream.cxx.o
+[272/946] Compiling C++ object src/input/libinput_basic.a.p/RewindInputStream.cxx.o
+[273/946] Compiling C++ object src/input/libinput_basic.a.p/ThreadInputStream.cxx.o
+[274/946] Compiling C++ object src/neighbor/libneighbor_glue.a.p/Glue.cxx.o
+[275/946] Compiling C++ object src/neighbor/plugins/libneighbor_plugins.a.p/UpnpNeighborPlugin.cxx.o
+[276/946] Compiling C++ object src/input/plugins/libinput_plugins.a.p/FfmpegInputPlugin.cxx.o
+[277/946] Compiling C++ object src/input/plugins/libinput_plugins.a.p/NfsInputPlugin.cxx.o
+[278/946] Compiling C++ object src/input/libinput_api.a.p/InputStream.cxx.o
+[279/946] Compiling C++ object src/input/libinput_basic.a.p/LastInputStream.cxx.o
+[280/946] Compiling C++ object src/input/libinput_glue.a.p/Registry.cxx.o
+[281/946] Compiling C++ object src/neighbor/plugins/libneighbor_plugins.a.p/UdisksNeighborPlugin.cxx.o
+[282/946] Compiling C++ object src/input/libinput_basic.a.p/ProxyInputStream.cxx.o
+[283/946] Compiling C++ object src/input/libinput_glue.a.p/LocalOpen.cxx.o
+[284/946] Compiling C++ object src/input/libinput_glue.a.p/ScanTags.cxx.o
+[285/946] Compiling C++ object src/input/libinput_basic.a.p/AsyncInputStream.cxx.o
+[286/946] Compiling C++ object src/input/plugins/libinput_plugins.a.p/.._.._tag_IcyMetaDataParser.cxx.o
+[287/946] Compiling C++ object src/input/libinput_glue.a.p/Reader.cxx.o
+[288/946] Compiling C++ object src/input/plugins/libinput_plugins.a.p/.._IcyInputStream.cxx.o
+[289/946] Compiling C++ object src/input/plugins/libinput_plugins.a.p/CdioParanoiaInputPlugin.cxx.o
+[290/946] Compiling C++ object src/input/plugins/libinput_plugins.a.p/FileInputPlugin.cxx.o
+[291/946] Compiling C++ object src/input/libinput_glue.a.p/BufferedInputStream.cxx.o
+[292/946] Compiling C++ object src/input/libinput_glue.a.p/BufferingInputStream.cxx.o
+[293/946] Compiling C++ object src/input/libinput_glue.a.p/Init.cxx.o
+[294/946] Compiling C++ object src/input/libinput_glue.a.p/MaybeBufferedInputStream.cxx.o
+[295/946] Compiling C++ object src/input/plugins/libinput_plugins.a.p/QobuzClient.cxx.o
+[296/946] Compiling C++ object src/archive/libarchive_glue.a.p/ArchivePlugin.cxx.o
+[297/946] Compiling C++ object src/input/libinput_glue.a.p/WaitReady.cxx.o
+[298/946] Compiling C++ object src/input/plugins/libinput_plugins.a.p/AlsaInputPlugin.cxx.o
+[299/946] Compiling C++ object src/input/libinput_glue.a.p/Open.cxx.o
+[300/946] Compiling C++ object src/input/libinput_glue.a.p/cache_Manager.cxx.o
+[301/946] Compiling C++ object src/archive/plugins/libarchive_plugins.a.p/Bzip2ArchivePlugin.cxx.o
+[302/946] Compiling C++ object src/input/libinput_glue.a.p/cache_Item.cxx.o
+[303/946] Compiling C++ object src/filter/libfilter_api.a.p/Observer.cxx.o
+[304/946] Compiling C++ object src/filter/plugins/libfilter_plugins.a.p/NullFilterPlugin.cxx.o
+[305/946] Compiling C++ object src/input/plugins/libinput_plugins.a.p/QobuzInputPlugin.cxx.o
+[306/946] Compiling C++ object src/input/libinput_glue.a.p/cache_Stream.cxx.o
+[307/946] Compiling C++ object src/filter/plugins/libfilter_plugins.a.p/AutoConvertFilterPlugin.cxx.o
+[308/946] Compiling C++ object src/archive/libarchive_glue.a.p/.._input_plugins_ArchiveInputPlugin.cxx.o
+[309/946] Compiling C++ object src/input/libinput_glue.a.p/cache_Config.cxx.o
+[310/946] Compiling C++ object src/archive/plugins/libarchive_plugins.a.p/ZzipArchivePlugin.cxx.o
+[311/946] Compiling C++ object src/mixer/libmixer_api.a.p/Control.cxx.o
+[312/946] Compiling C++ object src/filter/plugins/libfilter_plugins.a.p/ConvertFilterPlugin.cxx.o
+[313/946] Compiling C++ object src/archive/plugins/libarchive_plugins.a.p/Iso9660ArchivePlugin.cxx.o
+[314/946] Compiling C++ object src/filter/plugins/libfilter_plugins.a.p/NormalizeFilterPlugin.cxx.o
+[315/946] Compiling C++ object src/mixer/libmixer_api.a.p/Mixer.cxx.o
+[316/946] Compiling C++ object src/mixer/plugins/libmixer_plugins.a.p/NullMixerPlugin.cxx.o
+[317/946] Compiling C++ object src/filter/plugins/libfilter_plugins.a.p/VolumeFilterPlugin.cxx.o
+[318/946] Compiling C++ object src/output/liboutput_api.a.p/OutputPlugin.cxx.o
+[319/946] Compiling C++ object src/filter/plugins/libfilter_plugins.a.p/FfmpegFilter.cxx.o
+[320/946] Compiling C++ object src/filter/libfilter_glue.a.p/Registry.cxx.o
+[321/946] Compiling C++ object src/filter/plugins/libfilter_plugins.a.p/TwoFilters.cxx.o
+[322/946] Compiling C++ object src/archive/libarchive_api.a.p/ArchiveList.cxx.o
+[323/946] Compiling C++ object src/input/plugins/libinput_plugins.a.p/CurlInputPlugin.cxx.o
+[324/946] Compiling C++ object src/filter/plugins/libfilter_plugins.a.p/HdcdFilterPlugin.cxx.o
+[325/946] Compiling C++ object src/mixer/plugins/libmixer_plugins.a.p/VolumeMapping.cxx.o
+[326/946] Compiling C++ object src/filter/plugins/libfilter_plugins.a.p/ReplayGainFilterPlugin.cxx.o
+[327/946] Compiling C++ object src/filter/libfilter_glue.a.p/LoadChain.cxx.o
+[328/946] Compiling C++ object src/mixer/libmixer_glue.a.p/Type.cxx.o
+[329/946] Compiling C++ object src/mixer/plugins/libmixer_plugins.a.p/PipeWireMixerPlugin.cxx.o
+[330/946] Compiling C++ object src/mixer/plugins/libmixer_plugins.a.p/SoftwareMixerPlugin.cxx.o
+[331/946] Compiling C++ object src/filter/plugins/libfilter_plugins.a.p/RouteFilterPlugin.cxx.o
+[332/946] Compiling C++ object src/filter/libfilter_glue.a.p/Factory.cxx.o
+[333/946] Compiling C++ object src/input/plugins/libinput_plugins.a.p/QobuzErrorParser.cxx.o
+[334/946] Compiling C++ object src/filter/libfilter_glue.a.p/LoadOne.cxx.o
+[335/946] Compiling C++ object src/filter/plugins/libfilter_plugins.a.p/FfmpegFilterPlugin.cxx.o
+[336/946] Compiling C++ object src/input/plugins/libinput_plugins.a.p/QobuzLoginRequest.cxx.o
+[337/946] Compiling C++ object src/mixer/plugins/libmixer_plugins.a.p/OssMixerPlugin.cxx.o
+[338/946] Compiling C++ object src/output/liboutput_api.a.p/Interface.cxx.o
+[339/946] Compiling C++ object src/output/liboutput_api.a.p/Timer.cxx.o
+[340/946] Compiling C++ object src/output/plugins/liboutput_plugins.a.p/NullOutputPlugin.cxx.o
+[341/946] Compiling C++ object src/mixer/plugins/libmixer_plugins.a.p/PulseMixerPlugin.cxx.o
+[342/946] Compiling C++ object src/input/plugins/libinput_plugins.a.p/QobuzTagScanner.cxx.o
+[343/946] Compiling C++ object src/mixer/libmixer_glue.a.p/All.cxx.o
+[344/946] Compiling C++ object src/input/plugins/libinput_plugins.a.p/QobuzTrackRequest.cxx.o
+[345/946] Compiling C++ object src/output/plugins/liboutput_plugins.a.p/AoOutputPlugin.cxx.o
+[346/946] Compiling C++ object src/output/plugins/liboutput_plugins.a.p/PipeOutputPlugin.cxx.o
+[347/946] Compiling C++ object src/output/liboutput_glue.a.p/Domain.cxx.o
+[348/946] Compiling C++ object src/output/plugins/liboutput_plugins.a.p/httpd_IcyMetaDataServer.cxx.o
+[349/946] Compiling C++ object src/output/plugins/liboutput_plugins.a.p/OpenALOutputPlugin.cxx.o
+[350/946] Compiling C++ object src/output/plugins/liboutput_plugins.a.p/OssOutputPlugin.cxx.o
+[351/946] Compiling C++ object src/output/plugins/liboutput_plugins.a.p/FifoOutputPlugin.cxx.o
+[352/946] Compiling C++ object src/mixer/plugins/libmixer_plugins.a.p/AlsaMixerPlugin.cxx.o
+[353/946] Compiling C++ object src/output/plugins/liboutput_plugins.a.p/JackOutputPlugin.cxx.o
+[354/946] Compiling C++ object src/lib/xiph/libxiph.a.p/XiphTags.cxx.o
+[355/946] Compiling C++ object src/output/plugins/liboutput_plugins.a.p/PulseOutputPlugin.cxx.o
+[356/946] Compiling C++ object src/output/plugins/liboutput_plugins.a.p/AlsaOutputPlugin.cxx.o
+[357/946] Compiling C++ object src/lib/xiph/libxiph.a.p/VorbisPicture.cxx.o
+[358/946] Compiling C++ object src/output/plugins/liboutput_plugins.a.p/httpd_HttpdClient.cxx.o
+[359/946] Compiling C++ object src/output/plugins/liboutput_plugins.a.p/httpd_HttpdOutputPlugin.cxx.o
+[360/946] Compiling C++ object src/lib/xiph/libogg.a.p/OggPacket.cxx.o
+[361/946] Compiling C++ object src/lib/xiph/libogg.a.p/OggSyncState.cxx.o
+[362/946] Compiling C++ object src/output/plugins/liboutput_plugins.a.p/ShoutOutputPlugin.cxx.o
+[363/946] Compiling C++ object src/lib/xiph/libogg.a.p/OggVisitor.cxx.o
+[364/946] Compiling C++ object src/output/plugins/liboutput_plugins.a.p/PipeWireOutputPlugin.cxx.o
+[365/946] Compiling C++ object src/output/plugins/liboutput_plugins.a.p/RecorderOutputPlugin.cxx.o
+[366/946] Compiling C++ object src/decoder/libdecoder_api.a.p/Domain.cxx.o
+[367/946] Compiling C++ object src/output/liboutput_glue.a.p/Defaults.cxx.o
+[368/946] Compiling C++ object src/output/plugins/liboutput_plugins.a.p/SolarisOutputPlugin.cxx.o
+[369/946] Compiling C++ object src/output/liboutput_glue.a.p/SharedPipeConsumer.cxx.o
+[370/946] Compiling C++ object src/output/liboutput_registry.a.p/Registry.cxx.o
+[371/946] Compiling C++ object src/lib/xiph/libogg.a.p/OggFind.cxx.o
+[372/946] Compiling C++ object src/lib/xiph/libflac.a.p/FlacIOHandle.cxx.o
+[373/946] Compiling C++ object src/output/plugins/liboutput_plugins.a.p/snapcast_Client.cxx.o
+[374/946] Compiling C++ object src/lib/xiph/libflac.a.p/FlacMetadataChain.cxx.o
+[375/946] Compiling C++ object src/output/liboutput_glue.a.p/AllOutputs.cxx.o
+[376/946] Compiling C++ object src/output/liboutput_glue.a.p/MultipleOutputs.cxx.o
+[377/946] Compiling C++ object src/lib/xiph/libxiph.a.p/ScanVorbisComment.cxx.o
+[378/946] Compiling C++ object src/decoder/libdecoder_api.a.p/DecoderPlugin.cxx.o
+[379/946] Compiling C++ object src/decoder/plugins/libdecoder_plugins.a.p/FlacDomain.cxx.o
+[380/946] Compiling C++ object src/output/liboutput_glue.a.p/Filtered.cxx.o
+[381/946] Compiling C++ object src/output/liboutput_glue.a.p/Source.cxx.o
+[382/946] Compiling C++ object src/output/liboutput_glue.a.p/State.cxx.o
+[383/946] Compiling C++ object src/decoder/plugins/libdecoder_plugins.a.p/VorbisDomain.cxx.o
+[384/946] Compiling C++ object src/decoder/plugins/libdecoder_plugins.a.p/OpusDomain.cxx.o
+[385/946] Compiling C++ object src/output/liboutput_glue.a.p/Control.cxx.o
+[386/946] Compiling C++ object src/lib/xiph/libxiph.a.p/VorbisComments.cxx.o
+[387/946] Compiling C++ object src/decoder/plugins/libdecoder_plugins.a.p/OpusHead.cxx.o
+[388/946] Compiling C++ object src/decoder/plugins/libdecoder_plugins.a.p/FlacPcm.cxx.o
+[389/946] Compiling C++ object src/output/liboutput_glue.a.p/Print.cxx.o
+[390/946] Compiling C++ object src/output/liboutput_glue.a.p/Init.cxx.o
+[391/946] Compiling C++ object src/output/liboutput_glue.a.p/Thread.cxx.o
+[392/946] Compiling C++ object src/lib/xiph/libvorbis.a.p/VorbisComments.cxx.o
+[393/946] Compiling C++ object src/lib/xiph/libflac.a.p/FlacStreamMetadata.cxx.o
+[394/946] Compiling C++ object src/output/liboutput_glue.a.p/OutputCommand.cxx.o
+[395/946] Compiling C++ object src/decoder/libdecoder_api.a.p/DecoderAPI.cxx.o
+[396/946] Compiling C++ object src/decoder/plugins/libdecoder_plugins.a.p/OggDecoder.cxx.o
+[397/946] Compiling C++ object src/decoder/libdecoder_api.a.p/Reader.cxx.o
+[398/946] Compiling C++ object src/decoder/libdecoder_api.a.p/DecoderBuffer.cxx.o
+[399/946] Compiling C++ object src/decoder/plugins/libdecoder_plugins.a.p/FfmpegMetaData.cxx.o
+[400/946] Compiling C++ object src/decoder/plugins/libdecoder_plugins.a.p/DsfDecoderPlugin.cxx.o
+[401/946] Compiling C++ object src/decoder/plugins/libdecoder_plugins.a.p/DsdLib.cxx.o
+[402/946] Compiling C++ object src/decoder/plugins/libdecoder_plugins.a.p/FfmpegIo.cxx.o
+[403/946] Compiling C++ object src/decoder/plugins/libdecoder_plugins.a.p/DsdiffDecoderPlugin.cxx.o
+[404/946] Compiling C++ object src/decoder/plugins/libdecoder_plugins.a.p/PcmDecoderPlugin.cxx.o
+[405/946] Compiling C++ object src/decoder/plugins/libdecoder_plugins.a.p/FlacInput.cxx.o
+[406/946] Compiling C++ object src/decoder/plugins/libdecoder_plugins.a.p/FlacDecoderPlugin.cxx.o
+[407/946] Compiling C++ object src/decoder/plugins/libdecoder_plugins.a.p/FlacCommon.cxx.o
+[408/946] Compiling C++ object src/decoder/plugins/libdecoder_plugins.a.p/OggCodec.cxx.o
+[409/946] Compiling C++ object src/decoder/plugins/libdecoder_plugins.a.p/OpusTags.cxx.o
+[410/946] Compiling C++ object src/output/plugins/liboutput_plugins.a.p/snapcast_SnapcastOutputPlugin.cxx.o
+[411/946] Compiling C++ object src/decoder/plugins/libdecoder_plugins.a.p/VorbisDecoderPlugin.cxx.o
+[412/946] Compiling C++ object src/decoder/plugins/libdecoder_plugins.a.p/FfmpegDecoderPlugin.cxx.o
+[413/946] Compiling C++ object src/decoder/plugins/libdecoder_plugins.a.p/FluidsynthDecoderPlugin.cxx.o
+[414/946] Compiling C++ object src/decoder/plugins/libdecoder_plugins.a.p/OpusDecoderPlugin.cxx.o
+[415/946] Compiling C++ object src/encoder/libencoder_glue.a.p/ToOutputStream.cxx.o
+[416/946] Compiling C++ object src/decoder/plugins/libdecoder_plugins.a.p/FaadDecoderPlugin.cxx.o
+[417/946] Compiling C++ object src/decoder/plugins/libdecoder_plugins.a.p/MadDecoderPlugin.cxx.o
+[418/946] Compiling C++ object src/decoder/plugins/libdecoder_plugins.a.p/ModCommon.cxx.o
+[419/946] Compiling C++ object src/decoder/plugins/libdecoder_plugins.a.p/ModplugDecoderPlugin.cxx.o
+[420/946] Compiling C++ object src/decoder/plugins/libdecoder_plugins.a.p/MikmodDecoderPlugin.cxx.o
+[421/946] Compiling C++ object src/decoder/plugins/libdecoder_plugins.a.p/GmeDecoderPlugin.cxx.o
+[422/946] Compiling C++ object src/encoder/libencoder_glue.a.p/EncoderList.cxx.o
+[423/946] Compiling C++ object src/decoder/plugins/libdecoder_plugins.a.p/OpenmptDecoderPlugin.cxx.o
+[424/946] Compiling C++ object src/decoder/plugins/libdecoder_plugins.a.p/MpcdecDecoderPlugin.cxx.o
+[425/946] Compiling C++ object src/decoder/plugins/libdecoder_plugins.a.p/SndfileDecoderPlugin.cxx.o
+[426/946] Compiling C++ object src/song/libsong.a.p/Escape.cxx.o
+[427/946] Compiling C++ object src/encoder/plugins/libencoder_plugins.a.p/OggEncoder.cxx.o
+[428/946] Compiling C++ object src/decoder/plugins/libdecoder_plugins.a.p/Mpg123DecoderPlugin.cxx.o
+[429/946] Compiling C++ object src/encoder/plugins/libencoder_plugins.a.p/NullEncoderPlugin.cxx.o
+[430/946] Compiling C++ object src/song/libsong.a.p/StringFilter.cxx.o
+[431/946] Compiling C++ object src/encoder/plugins/libencoder_plugins.a.p/OpusEncoderPlugin.cxx.o
+[432/946] Compiling C++ object src/decoder/plugins/libdecoder_plugins.a.p/WavpackDecoderPlugin.cxx.o
+[433/946] Compiling C++ object src/encoder/plugins/libencoder_plugins.a.p/FlacEncoderPlugin.cxx.o
+[434/946] Compiling C++ object src/decoder/libdecoder_glue.a.p/DecoderList.cxx.o
+[435/946] Compiling C++ object src/decoder/plugins/libdecoder_plugins.a.p/WildmidiDecoderPlugin.cxx.o
+[436/946] Compiling C++ object src/encoder/plugins/libencoder_plugins.a.p/VorbisEncoderPlugin.cxx.o
+[437/946] Compiling C++ object src/song/libsong.a.p/AndSongFilter.cxx.o
+[438/946] Compiling C++ object src/encoder/libencoder_glue.a.p/Configured.cxx.o
+[439/946] Compiling C++ object src/encoder/plugins/libencoder_plugins.a.p/LameEncoderPlugin.cxx.o
+[440/946] Compiling C++ object src/playlist/libplaylist_api.a.p/PlaylistPlugin.cxx.o
+[441/946] Compiling C++ object src/song/libsong.a.p/DetachedSong.cxx.o
+[442/946] Compiling C++ object src/encoder/plugins/libencoder_plugins.a.p/WaveEncoderPlugin.cxx.o
+[443/946] Compiling C++ object src/encoder/plugins/libencoder_plugins.a.p/TwolameEncoderPlugin.cxx.o
+[444/946] Compiling C++ object src/song/libsong.a.p/OptimizeFilter.cxx.o
+[445/946] Compiling C++ object src/decoder/plugins/libdecoder_plugins.a.p/SidplayDecoderPlugin.cxx.o
+[446/946] Compiling C++ object src/song/libsong.a.p/BaseSongFilter.cxx.o
+[447/946] Compiling C++ object libbasic.a.p/src_ReplayGainMode.cxx.o
+[448/946] Compiling C++ object libbasic.a.p/src_ConsumeMode.cxx.o
+[449/946] Compiling C++ object libbasic.a.p/src_SingleMode.cxx.o
+[450/946] Compiling C++ object src/song/libsong.a.p/ModifiedSinceSongFilter.cxx.o
+[451/946] Compiling C++ object src/storage/libstorage_api.a.p/StorageInterface.cxx.o
+[452/946] Compiling C++ object src/song/libsong.a.p/AddedSinceSongFilter.cxx.o
+[453/946] Compiling C++ object src/song/libsong.a.p/UriSongFilter.cxx.o
+[454/946] Compiling C++ object src/song/libsong.a.p/PrioritySongFilter.cxx.o
+[455/946] Compiling C++ object src/storage/libstorage_api.a.p/StoragePlugin.cxx.o
+[456/946] Compiling C++ object src/song/libsong.a.p/TagSongFilter.cxx.o
+[457/946] Compiling C++ object src/song/libsong.a.p/AudioFormatSongFilter.cxx.o
+[458/946] Compiling C++ object src/playlist/libplaylist_api.a.p/MemorySongEnumerator.cxx.o
+[459/946] Compiling C++ object src/db/libdb_api.a.p/DatabaseLock.cxx.o
+[460/946] Compiling C++ object src/song/libsong.a.p/LightSong.cxx.o
+[461/946] Compiling C++ object src/playlist/plugins/libplaylist_plugins.a.p/M3uPlaylistPlugin.cxx.o
+[462/946] Compiling C++ object src/playlist/plugins/libplaylist_plugins.a.p/EmbeddedCuePlaylistPlugin.cxx.o
+[463/946] Compiling C++ object src/playlist/plugins/libplaylist_plugins.a.p/CuePlaylistPlugin.cxx.o
+[464/946] Compiling C++ object src/playlist/plugins/libplaylist_plugins.a.p/ExtM3uPlaylistPlugin.cxx.o
+[465/946] Compiling C++ object src/storage/libstorage_glue.a.p/Registry.cxx.o
+[466/946] Compiling C++ object src/playlist/plugins/libplaylist_plugins.a.p/.._cue_CueParser.cxx.o
+[467/946] Compiling C++ object src/song/libsong.a.p/Filter.cxx.o
+[468/946] Compiling C++ object src/db/libdb_api.a.p/Selection.cxx.o
+[469/946] Compiling C++ object src/playlist/plugins/libplaylist_plugins.a.p/XspfPlaylistPlugin.cxx.o
+[470/946] Compiling C++ object src/playlist/plugins/libplaylist_plugins.a.p/RssPlaylistPlugin.cxx.o
+[471/946] Compiling C++ object src/playlist/plugins/libplaylist_plugins.a.p/PlsPlaylistPlugin.cxx.o
+[472/946] Compiling C++ object src/playlist/plugins/libplaylist_plugins.a.p/AsxPlaylistPlugin.cxx.o
+[473/946] Compiling C++ object src/playlist/plugins/libplaylist_plugins.a.p/FlacPlaylistPlugin.cxx.o
+[474/946] Compiling C++ object src/db/plugins/libdb_plugins.a.p/upnp_Tags.cxx.o
+[475/946] Compiling C++ object src/playlist/libplaylist_glue.a.p/PlaylistRegistry.cxx.o
+[476/946] Compiling C++ object src/db/libdb_glue.a.p/update_UpdateDomain.cxx.o
+[477/946] Compiling C++ object src/storage/libstorage_api.a.p/MemoryDirectoryReader.cxx.o
+[478/946] Compiling C++ object src/storage/plugins/libstorage_plugins.a.p/LocalStorage.cxx.o
+[479/946] Compiling C++ object src/db/plugins/libdb_plugins.a.p/simple_DatabaseSave.cxx.o
+[480/946] Compiling C++ object src/storage/libstorage_glue.a.p/Configured.cxx.o
+[481/946] Compiling C++ object src/db/plugins/libdb_plugins.a.p/.._.._PlaylistDatabase.cxx.o
+[482/946] Compiling C++ object src/db/plugins/libdb_plugins.a.p/.._Registry.cxx.o
+[483/946] Compiling C++ object src/db/libdb_glue.a.p/update_Queue.cxx.o
+[484/946] Compiling C++ object src/storage/libstorage_glue.a.p/CompositeStorage.cxx.o
+[485/946] Compiling C++ object src/db/plugins/libdb_plugins.a.p/.._Helpers.cxx.o
+[486/946] Compiling C++ object src/storage/plugins/libstorage_plugins.a.p/CurlStorage.cxx.o
+[487/946] Compiling C++ object src/storage/plugins/libstorage_plugins.a.p/NfsStorage.cxx.o
+[488/946] Compiling C++ object src/db/plugins/libdb_plugins.a.p/.._VHelper.cxx.o
+[489/946] Compiling C++ object src/db/plugins/libdb_plugins.a.p/.._UniqueTags.cxx.o
+[490/946] Compiling C++ object src/db/plugins/libdb_plugins.a.p/simple_SongSort.cxx.o
+[491/946] Compiling C++ object src/db/plugins/libdb_plugins.a.p/simple_Mount.cxx.o
+[492/946] Compiling C++ object src/storage/plugins/libstorage_plugins.a.p/UdisksStorage.cxx.o
+[493/946] Compiling C++ object src/db/plugins/libdb_plugins.a.p/simple_Directory.cxx.o
+[494/946] Compiling C++ object src/db/plugins/libdb_plugins.a.p/simple_Song.cxx.o
+[495/946] Compiling C++ object src/db/plugins/libdb_plugins.a.p/upnp_Object.cxx.o
+[496/946] Compiling C++ object src/db/libdb_glue.a.p/update_InotifyDomain.cxx.o
+[497/946] Compiling C++ object src/db/plugins/libdb_plugins.a.p/upnp_Directory.cxx.o
+[498/946] Compiling C++ object src/db/libdb_glue.a.p/update_Config.cxx.o
+[499/946] Linking static target src/lib/fmt/libfmt.a
+[500/946] Linking static target liblog.a
+[501/946] Linking static target src/util/libutil.a
+[502/946] Compiling C++ object src/db/plugins/libdb_plugins.a.p/upnp_ContentDirectoryService.cxx.o
+[503/946] Linking static target src/uri/liburi.a
+[504/946] Linking static target src/protocol/libprotocol.a
+[505/946] Linking static target src/cmdline/libcmdline.a
+[506/946] Linking static target src/time/libtime.a
+[507/946] Linking static target src/io/libio.a
+[508/946] Linking static target src/lib/icu/libicu.a
+[509/946] Linking static target src/fs/libfs_path.a
+[510/946] Linking static target src/io/linux/libio_linux.a
+[511/946] Compiling C++ object src/db/libdb_glue.a.p/update_Remove.cxx.o
+[512/946] Linking static target src/io/fs/libio_fs.a
+[513/946] Linking static target src/fs/libfs.a
+[514/946] Linking static target src/system/libsystem.a
+[515/946] Linking static target src/thread/libthread.a
+[516/946] Linking static target src/memory/libmemory.a
+[517/946] Linking static target src/event/libevent.a
+[518/946] Linking static target src/net/libnet.a
+[519/946] Linking static target src/fs/glue/libfs_glue.a
+[520/946] Linking static target src/config/libfs.a
+[521/946] Linking static target src/pcm/libpcm_basic.a
+[522/946] Linking static target src/lib/zlib/libzlib.a
+[523/946] Linking static target src/pcm/libpcm.a
+[524/946] Linking static target src/lib/dbus/libdbus.a
+[525/946] Linking static target src/lib/alsa/libalsa.a
+[526/946] Linking static target src/lib/expat/libexpat.a
+[527/946] Linking static target src/lib/ffmpeg/libffmpeg_util.a
+[528/946] Linking static target src/lib/ffmpeg/libffmpeg.a
+[529/946] Linking static target src/lib/curl/libcurl.a
+[530/946] Linking static target src/lib/nfs/libnfs.a
+[531/946] Linking static target src/lib/pcre/libpcre.a
+[532/946] Linking static target src/lib/pipewire/libpipewire.a
+[533/946] Compiling C++ object src/db/plugins/libdb_plugins.a.p/simple_DirectorySave.cxx.o
+[534/946] Linking static target src/lib/pulse/libpulse.a
+[535/946] Linking static target src/lib/systemd/libsystemd.a
+[536/946] Linking static target src/lib/crypto/libcrypto_md5.a
+[537/946] Linking static target src/lib/sqlite/libsqlite.a
+[538/946] Linking static target src/lib/crypto/libcrypto_base64.a
+[539/946] Linking static target src/lib/upnp/libupnp.a
+[540/946] Linking static target src/zeroconf/avahi/libavahi.a
+[541/946] Linking static target src/zeroconf/libzeroconf_avahi.a
+[542/946] Linking static target src/neighbor/plugins/libneighbor_plugins.a
+[543/946] Compiling C++ object src/db/libdb_glue.a.p/update_ExcludeList.cxx.o
+[544/946] Linking static target src/neighbor/libneighbor_glue.a
+[545/946] Linking static target src/tag/libtag.a
+[546/946] Linking static target src/input/libinput_api.a
+[547/946] Linking static target src/input/libinput_basic.a
+[548/946] Linking static target src/input/libinput_glue.a
+[549/946] Linking static target src/archive/libarchive_glue.a
+[550/946] Linking static target src/input/plugins/libinput_plugins.a
+[551/946] Linking static target src/archive/plugins/libarchive_plugins.a
+[552/946] Linking static target src/archive/libarchive_api.a
+[553/946] Linking static target src/filter/libfilter_api.a
+[554/946] Linking static target src/filter/plugins/libfilter_plugins.a
+[555/946] Linking static target src/filter/libfilter_glue.a
+[556/946] Linking static target src/mixer/libmixer_api.a
+[557/946] Linking static target src/mixer/plugins/libmixer_plugins.a
+[558/946] Linking static target src/output/liboutput_api.a
+[559/946] Linking static target src/mixer/libmixer_glue.a
+[560/946] Linking static target src/output/liboutput_glue.a
+[561/946] Linking static target src/output/plugins/liboutput_plugins.a
+[562/946] Linking static target src/output/liboutput_registry.a
+[563/946] Linking static target src/lib/xiph/libxiph.a
+[564/946] Linking static target src/lib/xiph/libogg.a
+[565/946] Linking static target src/lib/xiph/libvorbis.a
+[566/946] Linking static target src/lib/xiph/libflac.a
+[567/946] Linking static target src/decoder/libdecoder_api.a
+[568/946] Linking static target src/decoder/libdecoder_glue.a
+[569/946] Linking static target src/encoder/plugins/libencoder_plugins.a
+[570/946] Linking static target src/song/libsong.a
+[571/946] Linking static target src/encoder/libencoder_glue.a
+[572/946] Linking static target src/playlist/libplaylist_api.a
+[573/946] Linking static target src/decoder/plugins/libdecoder_plugins.a
+[574/946] Linking static target src/playlist/plugins/libplaylist_plugins.a
+[575/946] Linking static target libbasic.a
+[576/946] Linking static target src/storage/libstorage_api.a
+[577/946] Linking static target src/playlist/libplaylist_glue.a
+[578/946] Linking static target src/storage/plugins/libstorage_plugins.a
+[579/946] Linking static target src/storage/libstorage_glue.a
+[580/946] Linking static target src/db/libdb_api.a
+[581/946] Compiling C++ object mpd.p/meson-generated_.._GitVersion.cxx.o
+[582/946] Compiling C++ object src/db/plugins/libdb_plugins.a.p/upnp_UpnpDatabasePlugin.cxx.o
+[583/946] Compiling C++ object src/db/plugins/libdb_plugins.a.p/simple_SimpleDatabasePlugin.cxx.o
+[584/946] Compiling C++ object mpd.p/src_protocol_IdleFlags.cxx.o
+[585/946] Compiling C++ object src/db/libdb_glue.a.p/update_Editor.cxx.o
+[586/946] Compiling C++ object src/db/libdb_glue.a.p/update_Service.cxx.o
+[587/946] Compiling C++ object src/db/libdb_glue.a.p/Count.cxx.o
+[588/946] Compiling C++ object src/db/libdb_glue.a.p/update_UpdateIO.cxx.o
+[589/946] Compiling C++ object src/db/plugins/libdb_plugins.a.p/ProxyDatabasePlugin.cxx.o
+[590/946] Linking static target src/db/plugins/libdb_plugins.a
+[591/946] Compiling C++ object mpd.p/src_command_CommandError.cxx.o
+[592/946] Compiling C++ object mpd.p/src_command_PositionArg.cxx.o
+[593/946] Compiling C++ object src/db/libdb_glue.a.p/DatabaseGlue.cxx.o
+[594/946] Compiling C++ object src/db/libdb_glue.a.p/update_VirtualDirectory.cxx.o
+[595/946] Compiling C++ object src/db/libdb_glue.a.p/DatabaseSong.cxx.o
+[596/946] Compiling C++ object src/db/libdb_glue.a.p/update_Container.cxx.o
+[597/946] Compiling C++ object src/db/libdb_glue.a.p/update_UpdateSong.cxx.o
+[598/946] Compiling C++ object src/db/libdb_glue.a.p/DatabasePlaylist.cxx.o
+[599/946] Compiling C++ object src/db/libdb_glue.a.p/update_SpecialDirectory.cxx.o
+[600/946] Compiling C++ object src/db/libdb_glue.a.p/Configured.cxx.o
+[601/946] Compiling C++ object src/db/libdb_glue.a.p/update_Walk.cxx.o
+[602/946] Compiling C++ object src/db/libdb_glue.a.p/update_Playlist.cxx.o
+[603/946] Compiling C++ object src/db/libdb_glue.a.p/update_InotifyQueue.cxx.o
+[604/946] Compiling C++ object mpd.p/src_protocol_ArgParser.cxx.o
+[605/946] Compiling C++ object src/db/libdb_glue.a.p/DatabasePrint.cxx.o
+[606/946] Compiling C++ object src/db/libdb_glue.a.p/DatabaseQueue.cxx.o
+[607/946] Compiling C++ object src/db/libdb_glue.a.p/update_InotifyUpdate.cxx.o
+[608/946] Linking static target src/db/libdb_glue.a
+[609/946] Compiling C++ object mpd.p/src_client_Domain.cxx.o
+[610/946] Compiling C++ object mpd.p/src_config_PartitionConfig.cxx.o
+[611/946] Compiling C++ object mpd.p/src_command_CommandListBuilder.cxx.o
+[612/946] Compiling C++ object mpd.p/src_decoder_DecoderPrint.cxx.o
+[613/946] Compiling C++ object mpd.p/src_command_TagCommands.cxx.o
+[614/946] Compiling C++ object mpd.p/src_command_MessageCommands.cxx.o
+[615/946] Compiling C++ object mpd.p/src_config_ReplayGainConfig.cxx.o
+[616/946] Compiling C++ object mpd.p/src_command_OutputCommands.cxx.o
+[617/946] Compiling C++ object mpd.p/src_command_ClientCommands.cxx.o
+[618/946] Compiling C++ object mpd.p/src_config_PlayerConfig.cxx.o
+[619/946] Compiling C++ object mpd.p/src_command_FileCommands.cxx.o
+[620/946] Compiling C++ object mpd.p/src_Idle.cxx.o
+[621/946] Compiling C++ object mpd.p/src_config_PermissionConfig.cxx.o
+[622/946] Compiling C++ object mpd.p/src_decoder_Control.cxx.o
+[623/946] Compiling C++ object mpd.p/src_command_AllCommands.cxx.o
+[624/946] Compiling C++ object mpd.p/src_command_QueueCommands.cxx.o
+[625/946] Compiling C++ object mpd.p/src_client_Message.cxx.o
+[626/946] Compiling C++ object mpd.p/src_command_PlaylistCommands.cxx.o
+[627/946] Compiling C++ object mpd.p/src_client_Config.cxx.o
+[628/946] Compiling C++ object mpd.p/src_command_PlayerCommands.cxx.o
+[629/946] Compiling C++ object mpd.p/src_Main.cxx.o
+[630/946] Compiling C++ object mpd.p/src_decoder_Thread.cxx.o
+[631/946] Compiling C++ object mpd.p/src_client_Listener.cxx.o
+[632/946] Compiling C++ object mpd.p/src_command_PartitionCommands.cxx.o
+[633/946] Compiling C++ object mpd.p/src_decoder_Bridge.cxx.o
+[634/946] Compiling C++ object mpd.p/src_client_Event.cxx.o
+[635/946] Compiling C++ object mpd.p/src_command_OtherCommands.cxx.o
+[636/946] Compiling C++ object mpd.p/src_client_Expire.cxx.o
+[637/946] Compiling C++ object mpd.p/src_client_List.cxx.o
+[638/946] Compiling C++ object mpd.p/src_client_Client.cxx.o
+[639/946] Compiling C++ object mpd.p/src_client_Write.cxx.o
+[640/946] Compiling C++ object mpd.p/src_client_Idle.cxx.o
+[641/946] Compiling C++ object mpd.p/src_ls.cxx.o
+[642/946] Compiling C++ object mpd.p/src_client_Process.cxx.o
+[643/946] Compiling C++ object mpd.p/src_PlaylistError.cxx.o
+[644/946] Compiling C++ object mpd.p/src_client_ThreadBackgroundCommand.cxx.o
+[645/946] Compiling C++ object mpd.p/src_Permissions.cxx.o
+[646/946] Compiling C++ object mpd.p/src_client_File.cxx.o
+[647/946] Compiling C++ object mpd.p/src_MusicBuffer.cxx.o
+[648/946] Compiling C++ object mpd.p/src_client_Read.cxx.o
+[649/946] Compiling C++ object mpd.p/src_client_Response.cxx.o
+[650/946] Compiling C++ object mpd.p/src_MusicPipe.cxx.o
+[651/946] Compiling C++ object mpd.p/src_client_ProtocolFeature.cxx.o
+[652/946] Compiling C++ object mpd.p/src_MusicChunkPtr.cxx.o
+[653/946] Compiling C++ object mpd.p/src_playlist_PlaylistStream.cxx.o
+[654/946] Compiling C++ object mpd.p/src_client_Subscribe.cxx.o
+[655/946] Compiling C++ object mpd.p/src_MusicChunk.cxx.o
+[656/946] Compiling C++ object mpd.p/src_playlist_PlaylistAny.cxx.o
+[657/946] Compiling C++ object mpd.p/src_PlaylistPrint.cxx.o
+[658/946] Compiling C++ object mpd.p/src_client_StringNormalization.cxx.o
+[659/946] Compiling C++ object mpd.p/src_Listen.cxx.o
+[660/946] Compiling C++ object mpd.p/src_client_New.cxx.o
+[661/946] Compiling C++ object mpd.p/src_LogInit.cxx.o
+[662/946] Compiling C++ object mpd.p/src_Mapper.cxx.o
+[663/946] Compiling C++ object mpd.p/src_player_CrossFade.cxx.o
+[664/946] Compiling C++ object mpd.p/src_LocateUri.cxx.o
+[665/946] Compiling C++ object mpd.p/src_player_Control.cxx.o
+[666/946] Compiling C++ object mpd.p/src_playlist_PlaylistSong.cxx.o
+[667/946] Compiling C++ object mpd.p/src_playlist_PlaylistMapper.cxx.o
+[668/946] Compiling C++ object mpd.p/src_player_Thread.cxx.o
+[669/946] Compiling C++ object mpd.p/src_Instance.cxx.o
+[670/946] Compiling C++ object mpd.p/src_PlaylistSave.cxx.o
+[671/946] Compiling C++ object mpd.p/src_db_PlaylistVector.cxx.o
+[672/946] Compiling C++ object mpd.p/src_queue_Selection.cxx.o
+[673/946] Compiling C++ object mpd.p/src_playlist_PlaylistQueue.cxx.o
+[674/946] Compiling C++ object mpd.p/src_queue_Queue.cxx.o
+[675/946] Compiling C++ object mpd.p/src_Partition.cxx.o
+[676/946] Compiling C++ object mpd.p/src_queue_Playlist.cxx.o
+[677/946] Compiling C++ object mpd.p/src_queue_PlaylistTag.cxx.o
+[678/946] Compiling C++ object mpd.p/src_SongUpdate.cxx.o
+[679/946] Compiling C++ object mpd.p/src_SongPrint.cxx.o
+[680/946] Compiling C++ object mpd.p/src_queue_Print.cxx.o
+[681/946] Compiling C++ object mpd.p/src_queue_PlaylistEdit.cxx.o
+[682/946] Compiling C++ object mpd.p/src_SongLoader.cxx.o
+[683/946] Compiling C++ object mpd.p/src_queue_Save.cxx.o
+[684/946] Compiling C++ object mpd.p/src_playlist_Length.cxx.o
+[685/946] Compiling C++ object mpd.p/src_queue_PlaylistControl.cxx.o
+[686/946] Compiling C++ object mpd.p/src_StateFileConfig.cxx.o
+[687/946] Compiling C++ object mpd.p/src_queue_PlaylistState.cxx.o
+[688/946] Compiling C++ object mpd.p/src_sticker_AllowedTags.cxx.o
+[689/946] Compiling C++ object mpd.p/src_PlaylistDirectory.cxx.o
+[690/946] Compiling C++ object mpd.p/src_CommandLine.cxx.o
+[691/946] Compiling C++ object mpd.p/src_playlist_Print.cxx.o
+[692/946] Compiling C++ object mpd.p/src_TagPrint.cxx.o
+[693/946] Compiling C++ object mpd.p/src_TagFile.cxx.o
+[694/946] Compiling C++ object mpd.p/src_SongSave.cxx.o
+[695/946] Compiling C++ object mpd.p/src_sticker_Print.cxx.o
+[696/946] Compiling C++ object mpd.p/src_StateFile.cxx.o
+[697/946] Compiling C++ object mpd.p/src_TagStream.cxx.o
+[698/946] Compiling C++ object mpd.p/src_TagSave.cxx.o
+[699/946] Compiling C++ object mpd.p/src_TimePrint.cxx.o
+[700/946] Compiling C++ object mpd.p/src_sticker_Database.cxx.o
+[701/946] Compiling C++ object mpd.p/src_mixer_Memento.cxx.o
+[702/946] Compiling C++ object mpd.p/src_TagArchive.cxx.o
+[703/946] Compiling C++ object mpd.p/src_TagAny.cxx.o
+[704/946] Compiling C++ object mpd.p/src_Stats.cxx.o
+[705/946] Compiling C++ object mpd.p/src_PlaylistFile.cxx.o
+[706/946] Compiling C++ object mpd.p/src_unix_SignalHandlers.cxx.o
+[707/946] Compiling C++ object mpd.p/src_queue_PlaylistUpdate.cxx.o
+[708/946] Compiling C++ object mpd.p/src_sticker_SongSticker.cxx.o
+[709/946] Compiling C++ object mpd.p/src_RemoteTagCache.cxx.o
+[710/946] Compiling C++ object mpd.p/src_sticker_TagSticker.cxx.o
+[711/946] Compiling C++ object mpd.p/src_lib_chromaprint_DecoderClient.cxx.o
+[712/946] Compiling C++ object mpd.p/src_storage_StorageState.cxx.o
+[713/946] Compiling C++ object mpd.p/src_sticker_CleanupService.cxx.o
+[714/946] Compiling C++ object mpd.p/src_db_update_Archive.cxx.o
+[715/946] Compiling C++ object mpd.p/src_command_StorageCommands.cxx.o
+[716/946] Compiling C++ object mpd.p/src_command_NeighborCommands.cxx.o
+[717/946] Compiling C++ object test/util/TestUtil.p/TestIntOverflow.cxx.o
+[718/946] Compiling C++ object mpd.p/src_command_DatabaseCommands.cxx.o
+[719/946] Compiling C++ object test/util/TestUtil.p/TestException.cxx.o
+[720/946] Compiling C++ object mpd.p/src_command_FingerprintCommands.cxx.o
+[721/946] Compiling C++ object test/util/TestUtil.p/TestCircularBuffer.cxx.o
+[722/946] Compiling C++ object test/util/TestUtil.p/TestIntrusiveForwardList.cxx.o
+[723/946] Compiling C++ object mpd.p/src_command_StickerCommands.cxx.o
+[724/946] Compiling C++ object test/util/TestUtil.p/TestMimeType.cxx.o
+[725/946] Compiling C++ object test/util/TestUtil.p/TestIntrusiveHashSet.cxx.o
+[726/946] Compiling C++ object test/util/TestUtil.p/TestSplitString.cxx.o
+[727/946] Compiling C++ object test/util/TestUtil.p/TestStringStrip.cxx.o
+[728/946] Compiling C++ object test/util/TestUtil.p/TestStaticVector.cxx.o
+[729/946] Compiling C++ object test/util/TestUtil.p/TestRingBuffer.cxx.o
+[730/946] Compiling C++ object test/util/TestUtil.p/TestTemplateString.cxx.o
+[731/946] Compiling C++ object test/util/TestUtil.p/TestTerminatedArray.cxx.o
+[732/946] Compiling C++ object test/util/TestUtil.p/test_byte_reverse.cxx.o
+[733/946] Compiling C++ object test/uri/TestUri.p/TestUriExtract.cxx.o
+[734/946] Compiling C++ object test/util/TestUtil.p/TestUTF8.cxx.o
+[735/946] Compiling C++ object test/util/TestUtil.p/TestIntrusiveList.cxx.o
+[736/946] Compiling C++ object test/uri/TestUri.p/TestUriQueryParser.cxx.o
+[737/946] Compiling C++ object test/uri/TestUri.p/TestUriRelative.cxx.o
+[738/946] Compiling C++ object test/util/TestUtil.p/TestIntrusiveTreeSet.cxx.o
+[739/946] Compiling C++ object test/uri/TestUri.p/TestUriUtil.cxx.o
+[740/946] Compiling C++ object test/decoder/TestDecoderPlugins.p/FfmpegFixture.cxx.o
+[741/946] Compiling C++ object test/co/TestCo.p/TestGenerator.cxx.o
+[742/946] Compiling C++ object test/io/TestIo.p/TestBufferedReader.cxx.o
+[743/946] Compiling C++ object test/protocol/TestProtocol.p/.._.._src_protocol_ArgParser.cxx.o
+[744/946] Compiling C++ object test/net/TestNet.p/TestBareInetAddress.cxx.o
+[745/946] Compiling C++ object test/config/TestConfig.p/.._.._src_config_Parser.cxx.o
+[746/946] Compiling C++ object test/net/TestNet.p/TestIPv4Address.cxx.o
+[747/946] Compiling C++ object test/net/TestNet.p/TestIPv6Address.cxx.o
+[748/946] Compiling C++ object test/net/TestNet.p/TestLocalSocketAddress.cxx.o
+[749/946] Compiling C++ object test/upnp/TestUpnp.p/.._.._src_db_plugins_upnp_Tags.cxx.o
+[750/946] Compiling C++ object test/net/TestNet.p/TestMaskedInetAddress.cxx.o
+[751/946] Compiling C++ object test/alsa/TestAlsa.p/.._.._src_mixer_plugins_VolumeMapping.cxx.o
+[752/946] Compiling C++ object test/decoder/TestDecoderPlugins.p/DecoderUtil.cxx.o
+[753/946] Compiling C++ object test/playlist/TestPlaylistPlugins.p/PlaylistUtil.cxx.o
+[754/946] Compiling C++ object test/tag/TestMixRamp.p/TestMixRampParser.cxx.o
+[755/946] Compiling C++ object test/time/TestTime.p/TestISO8601.cxx.o
+[756/946] Compiling C++ object test/filter/TestFilter.p/ChunkedFilter.cxx.o
+[757/946] Compiling C++ object test/filter/TestFilter.p/BufferingFilter.cxx.o
+[758/946] Compiling C++ object test/playlist/TestPlaylistPlugins.p/.._.._src_TagSave.cxx.o
+[759/946] Compiling C++ object test/playlist/TestPlaylistPlugins.p/.._.._src_TagFile.cxx.o
+[760/946] Compiling C++ object test/filter/TestFilter.p/PreparedPassFilter.cxx.o
+[761/946] Compiling C++ object test/playlist/TestPlaylistPlugins.p/TestXspfPlaylistPlugin.cxx.o
+[762/946] Compiling C++ object test/playlist/TestPlaylistPlugins.p/TestPlsPlaylistPlugin.cxx.o
+[763/946] Compiling C++ object test/upnp/TestUpnp.p/.._.._src_db_plugins_upnp_Object.cxx.o
+[764/946] Compiling C++ object test/time/TestTime.p/TestConvert.cxx.o
+[765/946] Compiling C++ object test/decoder/TestDecoderPlugins.p/TestPcmDecoder.cxx.o
+[766/946] Compiling C++ object test/playlist/TestPlaylistPlugins.p/.._.._src_SongSave.cxx.o
+[767/946] Compiling C++ object test/protocol/TestProtocol.p/TestArgParser.cxx.o
+[768/946] Compiling C++ object test/upnp/TestUpnp.p/.._.._src_db_plugins_upnp_Directory.cxx.o
+[769/946] Compiling C++ object test/tag/TestTagBuilder.p/TestTagBuilder.cxx.o
+[770/946] Compiling C++ object test/config/TestConfig.p/TestParser.cxx.o
+[771/946] Compiling C++ object test/tag/TestMixRamp.p/TestMixRampInterpolate.cxx.o
+[772/946] Compiling C++ object test/upnp/TestUpnp.p/TestUpnpCallback.cxx.o
+[773/946] Compiling C++ object test/upnp/TestUpnp.p/TestUpnpDirectory.cxx.o
+[774/946] Compiling C++ object test/WriteFile.p/WriteFile.cxx.o
+[775/946] Compiling C++ object test/upnp/TestUpnp.p/TestUpnpDevice.cxx.o
+[776/946] Compiling C++ object test/run_resolver.p/run_resolver.cxx.o
+[777/946] Compiling C++ object test/read_conf.p/read_conf.cxx.o
+[778/946] Compiling C++ object test/run_gzip.p/run_gzip.cxx.o
+[779/946] Compiling C++ object test/alsa/TestAlsa.p/TestPcmCard.cxx.o
+[780/946] Compiling C++ object test/decoder/TestDecoderPlugins.p/TestFfmpegDecoder.cxx.o
+[781/946] Compiling C++ object test/alsa/TestAlsa.p/TestVolumeMapping.cxx.o
+[782/946] Compiling C++ object test/run_gunzip.p/run_gunzip.cxx.o
+[783/946] Compiling C++ object test/sqlite/TestSqlite.p/TestGenerator.cxx.o
+[784/946] Compiling C++ object test/ParseSongFilter.p/ParseSongFilter.cxx.o
+[785/946] Compiling C++ object test/run_inotify.p/run_inotify.cxx.o
+[786/946] Compiling C++ object test/RunZeroconf.p/RunZeroconf.cxx.o
+[787/946] Compiling C++ object test/TestBufferingInputStream.p/TestBufferingInputStream.cxx.o
+[788/946] Compiling C++ object test/run_inotify.p/ShutdownHandler.cxx.o
+[789/946] Compiling C++ object test/TestQueue.p/.._src_queue_Queue.cxx.o
+[790/946] Compiling C++ object test/DumpDatabase.p/.._src_db_DatabaseLock.cxx.o
+[791/946] Compiling C++ object test/RunZeroconf.p/ShutdownHandler.cxx.o
+[792/946] Compiling C++ object test/TestQueue.p/TestIdTable.cxx.o
+[793/946] Compiling C++ object test/DumpDatabase.p/.._src_db_Selection.cxx.o
+[794/946] Compiling C++ object test/TestRewindInputStream.p/TestRewindInputStream.cxx.o
+[795/946] Compiling C++ object test/TestIcu.p/TestIcu.cxx.o
+[796/946] Compiling C++ object test/dump_text_file.p/dump_text_file.cxx.o
+[797/946] Compiling C++ object test/filter/TestFilter.p/TestTwoFilters.cxx.o
+[798/946] Compiling C++ object test/run_neighbor_explorer.p/run_neighbor_explorer.cxx.o
+[799/946] Compiling C++ object test/run_neighbor_explorer.p/ShutdownHandler.cxx.o
+[800/946] Compiling C++ object test/run_storage.p/ShutdownHandler.cxx.o
+[801/946] Compiling C++ object test/TestQueue.p/test_queue_priority.cxx.o
+[802/946] Compiling C++ object test/DumpDatabase.p/.._src_db_Registry.cxx.o
+[803/946] Compiling C++ object test/run_storage.p/run_storage.cxx.o
+[804/946] Compiling C++ object test/DumpDatabase.p/.._src_db_Configured.cxx.o
+[805/946] Compiling C++ object test/run_storage.p/.._src_TagSave.cxx.o
+[806/946] Compiling C++ object test/TestThreadInputStream.p/TestThreadInputStream.cxx.o
+[807/946] Compiling C++ object test/DumpDatabase.p/DumpDatabase.cxx.o
+[808/946] Compiling C++ object test/DumpDatabase.p/.._src_db_PlaylistVector.cxx.o
+[809/946] Compiling C++ object test/TestSongFilter.p/TestStringFilter.cxx.o
+[810/946] Compiling C++ object test/DumpDatabase.p/.._src_db_DatabaseGlue.cxx.o
+[811/946] Compiling C++ object test/TestAsyncInputStream.p/TestAsyncInputStream.cxx.o
+[812/946] Compiling C++ object test/test_translate_song.p/.._src_LocateUri.cxx.o
+[813/946] Compiling C++ object test/LoadDatabase.p/LoadDatabase.cxx.o
+[814/946] Compiling C++ object test/LoadDatabase.p/.._src_TagSave.cxx.o
+[815/946] Compiling C++ object test/TestDatabaseLoad.p/.._src_db_PlaylistVector.cxx.o
+[816/946] Compiling C++ object test/LoadDatabase.p/.._src_db_PlaylistVector.cxx.o
+[817/946] Compiling C++ object test/DumpDatabase.p/.._src_TagSave.cxx.o
+[818/946] Compiling C++ object test/TestSongFilter.p/TestTagSongFilter.cxx.o
+[819/946] Compiling C++ object test/DumpDatabase.p/.._src_SongSave.cxx.o
+[820/946] Compiling C++ object test/LoadDatabase.p/.._src_SongSave.cxx.o
+[821/946] Compiling C++ object test/test_translate_song.p/.._src_playlist_PlaylistSong.cxx.o
+[822/946] Compiling C++ object test/TestDatabaseLoad.p/.._src_TagSave.cxx.o
+[823/946] Compiling C++ object test/TestDatabaseLoad.p/TestDatabaseLoad.cxx.o
+[824/946] Compiling C++ object test/RunCurl.p/RunCurl.cxx.o
+[825/946] Compiling C++ object test/RunCurl.p/ShutdownHandler.cxx.o
+[826/946] Compiling C++ object test/TestDatabaseLoad.p/.._src_SongSave.cxx.o
+[827/946] Compiling C++ object test/visit_archive.p/visit_archive.cxx.o
+[828/946] Compiling C++ object test/run_input.p/.._src_TagSave.cxx.o
+[829/946] Compiling C++ object test/test_translate_song.p/.._src_SongLoader.cxx.o
+[830/946] Compiling C++ object test/ReadApeTags.p/ReadApeTags.cxx.o
+[831/946] Compiling C++ object test/run_input.p/run_input.cxx.o
+[832/946] Compiling C++ object test/dump_rva2.p/dump_rva2.cxx.o
+[833/946] Compiling C++ object test/dump_playlist.p/.._src_TagSave.cxx.o
+[834/946] Compiling C++ object test/test_translate_song.p/test_translate_song.cxx.o
+[835/946] Compiling C++ object test/dump_playlist.p/.._src_TagFile.cxx.o
+[836/946] Compiling C++ object test/software_volume.p/software_volume.cxx.o
+[837/946] Compiling C++ object test/RunChromaprint.p/.._src_lib_chromaprint_DecoderClient.cxx.o
+[838/946] Compiling C++ object test/RunChromaprint.p/RunChromaprint.cxx.o
+[839/946] Compiling C++ object test/dump_playlist.p/dump_playlist.cxx.o
+[840/946] Compiling C++ object test/run_normalize.p/run_normalize.cxx.o
+[841/946] Compiling C++ object test/run_filter.p/ReadFrames.cxx.o
+[842/946] Compiling C++ object test/run_decoder.p/run_decoder.cxx.o
+[843/946] Compiling C++ object test/ContainerScan.p/ContainerScan.cxx.o
+[844/946] Compiling C++ object test/run_decoder.p/DumpDecoderClient.cxx.o
+[845/946] Compiling C++ object test/ContainerScan.p/.._src_TagSave.cxx.o
+[846/946] Compiling C++ object test/ContainerScan.p/.._src_SongSave.cxx.o
+[847/946] Compiling C++ object test/RunReplayGainAnalyzer.p/RunReplayGainAnalyzer.cxx.o
+[848/946] Compiling C++ object test/RunReplayGainAnalyzer.p/ReadFrames.cxx.o
+[849/946] Compiling C++ object test/DumpOgg.p/DumpOgg.cxx.o
+[850/946] Compiling C++ object test/RunMixRampAnalyzer.p/ReadFrames.cxx.o
+[851/946] Compiling C++ object test/read_tags.p/read_tags.cxx.o
+[852/946] Compiling C++ object test/test_icy_parser.p/test_icy_parser.cxx.o
+[853/946] Compiling C++ object test/fs/TestReservedName.p/.._.._src_fs_ReservedName.cxx.o
+[854/946] Compiling C++ object test/test_pcm.p/TestAudioFormat.cxx.o
+[855/946] Compiling C++ object test/run_convert.p/run_convert.cxx.o
+[856/946] Compiling C++ object test/fs/TestParsePath.p/.._.._src_config_Path.cxx.o
+[857/946] Compiling C++ object test/test_pcm.p/test_pcm_dither.cxx.o
+[858/946] Compiling C++ object test/test_pcm.p/test_pcm_resampler.cxx.o
+[859/946] Compiling C++ object test/test_pcm.p/test_pcm_pack.cxx.o
+[860/946] Compiling C++ object test/run_filter.p/run_filter.cxx.o
+[861/946] Compiling C++ object test/run_encoder.p/run_encoder.cxx.o
+[862/946] Compiling C++ object test/RunMixRampAnalyzer.p/RunMixRampAnalyzer.cxx.o
+[863/946] Compiling C++ object test/test_pcm.p/test_pcm_mix.cxx.o
+[864/946] Compiling C++ object test/test_vorbis_encoder.p/test_vorbis_encoder.cxx.o
+[865/946] Compiling C++ object test/test_pcm.p/test_pcm_channels.cxx.o
+[866/946] Compiling C++ object test/test_pcm.p/test_pcm_interleave.cxx.o
+[867/946] Compiling C++ object test/read_mixer.p/read_mixer.cxx.o
+[868/946] Compiling C++ object test/fs/TestFs.p/TestLookupFile.cxx.o
+[869/946] Compiling C++ object test/test_pcm.p/test_pcm_format.cxx.o
+[870/946] Compiling C++ object test/test_pcm.p/test_pcm_volume.cxx.o
+[871/946] Linking target test/co/TestCo
+[872/946] Compiling C++ object test/fs/TestFs.p/TestGlob.cxx.o
+[873/946] Linking target test/tag/TestTagBuilder
+[874/946] Compiling C++ object test/TestOggEncoder.p/TestOggEncoder.cxx.o
+[875/946] Compiling C++ object test/fs/TestFs.p/TestPath.cxx.o
+[876/946] Compiling C++ object test/test_pcm.p/test_pcm_export.cxx.o
+[877/946] Compiling C++ object test/run_output.p/run_output.cxx.o
+[878/946] Linking target test/io/TestIo
+[879/946] Generating doc/Manpage documentation with a custom command
+[880/946] Compiling C++ object test/fs/TestReservedName.p/TestReservedName.cxx.o
+[881/946] Compiling C++ object test/fs/TestFs.p/TestTraits.cxx.o
+[882/946] Compiling C++ object test/fs/TestParsePath.p/TestParsePath.cxx.o
+[883/946] Linking target test/uri/TestUri
+[884/946] Linking target test/tag/TestMixRamp
+[885/946] Linking target test/TestIcu
+[886/946] Linking target test/TestBufferingInputStream
+[887/946] Linking target test/alsa/TestAlsa
+[888/946] Linking target test/run_gzip
+[889/946] Linking target test/protocol/TestProtocol
+[890/946] Linking target test/run_gunzip
+[891/946] Linking target test/run_resolver
+[892/946] Generating doc/HTML documentation with a custom command
+WARNING: unsupported theme option 'github_url' given
+/build/mpd-git/src/MPD/doc/user.rst:1405: WARNING: unknown option: '--verbose' [ref.option]
+/build/mpd-git/src/MPD/doc/user.rst:1502: WARNING: unknown option: '--verbose' [ref.option]
+[893/946] Linking target test/TestQueue
+[894/946] Linking target test/filter/TestFilter
+[895/946] Linking target test/sqlite/TestSqlite
+[896/946] Linking target test/net/TestNet
+[897/946] Linking target test/time/TestTime
+[898/946] Linking target test/TestThreadInputStream
+[899/946] Linking target test/config/TestConfig
+[900/946] Linking target test/WriteFile
+[901/946] Linking target test/TestRewindInputStream
+[902/946] Linking target test/util/TestUtil
+[903/946] Linking target test/test_icy_parser
+[904/946] Linking target test/upnp/TestUpnp
+[905/946] Linking target test/RunCurl
+[906/946] Linking target test/TestAsyncInputStream
+[907/946] Linking target test/RunZeroconf
+[908/946] Linking target test/run_inotify
+[909/946] Linking target test/ParseSongFilter
+[910/946] Linking target test/TestDatabaseLoad
+[911/946] Linking target test/LoadDatabase
+[912/946] Linking target test/TestSongFilter
+[913/946] Linking target test/run_normalize
+[914/946] Linking target test/decoder/TestDecoderPlugins
+[915/946] Linking target test/read_conf
+[916/946] Linking target test/playlist/TestPlaylistPlugins
+[917/946] Linking target test/RunMixRampAnalyzer
+[918/946] Linking target test/RunReplayGainAnalyzer
+[919/946] Linking target test/software_volume
+[920/946] Linking target test/test_translate_song
+[921/946] Linking target test/run_neighbor_explorer
+[922/946] Linking target test/fs/TestReservedName
+[923/946] Linking target test/dump_text_file
+[924/946] Linking target test/DumpDatabase
+[925/946] Linking target test/fs/TestParsePath
+[926/946] Linking target test/test_pcm
+[927/946] Linking target test/run_input
+[928/946] Linking target test/dump_rva2
+[929/946] Linking target test/run_storage
+[930/946] Linking target test/ReadApeTags
+[931/946] Linking target test/visit_archive
+[932/946] Linking target test/ContainerScan
+[933/946] Linking target test/run_encoder
+[934/946] Linking target test/fs/TestFs
+[935/946] Linking target test/run_filter
+[936/946] Linking target test/test_vorbis_encoder
+[937/946] Linking target test/run_convert
+[938/946] Linking target test/read_mixer
+[939/946] Linking target test/DumpOgg
+[940/946] Linking target test/TestOggEncoder
+[941/946] Linking target test/dump_playlist
+[942/946] Linking target test/run_decoder
+[943/946] Linking target test/read_tags
+[944/946] Linking target test/RunChromaprint
+[945/946] Linking target test/run_output
+[946/946] Linking target mpd
