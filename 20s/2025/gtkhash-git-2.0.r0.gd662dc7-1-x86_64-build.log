@@ -1,0 +1,217 @@
+gtkhash has no wrap files
++ exec meson setup --prefix /usr --libexecdir lib --sbindir bin --buildtype plain --auto-features enabled --wrap-mode nodownload -D b_pie=true -D python.bytecompile=1 gtkhash build
+The Meson build system
+Version: 1.12.1
+Source dir: /build/gtkhash-git/src/gtkhash
+Build dir: /build/gtkhash-git/src/build
+Build type: native build
+Project name: gtkhash
+Project version: 2.0
+C compiler for the host machine: cc (gcc 16.2.1 "cc (GCC) 16.2.1 20260810")
+C linker for the host machine: cc ld.bfd 2.47
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Compiler for C supports arguments -fno-common: YES 
+Compiler for C supports arguments -fvisibility=hidden: YES 
+Compiler for C supports arguments -Wbad-function-cast: YES 
+Compiler for C supports arguments -Wcast-align: YES 
+Compiler for C supports arguments -Werror=implicit-function-declaration: YES 
+Compiler for C supports arguments -Wfloat-equal: YES 
+Compiler for C supports arguments -Wformat-nonliteral: YES 
+Compiler for C supports arguments -Wformat-security: YES 
+Compiler for C supports arguments -Wformat-signedness: YES 
+Compiler for C supports arguments -Wformat: YES 
+Compiler for C supports arguments -Wlogical-op: YES 
+Compiler for C supports arguments -Wmissing-declarations: YES 
+Compiler for C supports arguments -Wmissing-noreturn: YES 
+Compiler for C supports arguments -Wno-parentheses-equality: NO 
+Compiler for C supports arguments -Wredundant-decls: YES 
+Compiler for C supports arguments -Wshadow: YES 
+Compiler for C supports arguments -Wswitch-default: YES 
+Compiler for C supports arguments -Wundef: YES 
+Compiler for C supports arguments -Wwrite-strings: YES 
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Run-time dependency gio-2.0 found: YES 2.90.2
+Run-time dependency glib-2.0 found: YES 2.90.2
+Run-time dependency libb2 found: YES 0.98.1
+Run-time dependency libblake3 found: YES 1.8.7
+Run-time dependency libgcrypt found: YES 1.12.4
+Header "gcrypt.h" has symbol "GCRY_MD_BLAKE2B_512" : YES 
+Header "gcrypt.h" has symbol "GCRY_MD_SHA3_512" : YES 
+Header "gcrypt.h" has symbol "GCRY_MD_SM3" : YES 
+Header "gcrypt.h" has symbol "GCRY_MD_STRIBOG512" : YES 
+Header "mbedtls/md.h" has symbol "MBEDTLS_MD_CAN_SHA3_512" : NO 
+Has header "nettle/sm3.h" : YES 
+Has header "nettle/streebog.h" : YES 
+Run-time dependency libxxhash found: YES 0.8.4
+Run-time dependency zlib found: YES 1.4
+Run-time dependency gtk+-3.0 found: YES 3.24.52
+Configuring config.h using configuration
+Program msgfmt found: YES (/usr/bin/msgfmt)
+Program msginit found: YES (/usr/bin/msginit)
+Program msgmerge found: YES (/usr/bin/msgmerge)
+Program xgettext found: YES (/usr/bin/xgettext)
+Program desktop-file-validate found: YES (/usr/bin/desktop-file-validate)
+Program appstreamcli found: YES (/usr/bin/appstreamcli)
+Program appstreamcli found: YES 1.2.3 1.2.3 (/usr/bin/appstreamcli)
+Configuring org.gtkhash.gtkhash.metainfo.xml.in-config using configuration
+Dependency gio-2.0 for host machine found: YES 2.90.2 (cached)
+Program /usr/bin/glib-compile-schemas found: YES (/usr/bin/glib-compile-schemas)
+Found pkg-config: YES (/usr/bin/pkg-config) 3.0.11
+Dependency gio-2.0 for host machine found: YES 2.90.2 (cached)
+Program /usr/bin/glib-compile-resources found: YES (/usr/bin/glib-compile-resources)
+Configuring test.md5sum using configuration
+Program sh found: YES (/usr/bin/sh)
+Dependency gio-2.0 for host machine found: YES 2.90.2 (cached)
+Program /usr/bin/glib-compile-schemas found: YES (/usr/bin/glib-compile-schemas)
+Program gtk4-update-icon-cache found: YES (/usr/bin/gtk4-update-icon-cache)
+Program update-desktop-database found: YES (/usr/bin/update-desktop-database)
+Program update-mime-database found: YES (/usr/bin/update-mime-database)
+Build targets in project: 63
+
+gtkhash 2.0
+
+  Interfaces
+    gtkhash           : true
+    gtkhash-caja      : false
+    gtkhash-nautilus  : false
+    gtkhash-nemo      : false
+    gtkhash-thunar    : false
+
+  Libraries
+    Hash Function     : Preferred Implementation
+    ADLER32           : zlib
+    BLAKE2b           : gcrypt, blake2
+    BLAKE2s           : gcrypt, blake2
+    BLAKE2bp          : blake2
+    BLAKE2sp          : blake2
+    BLAKE3            : blake3
+    CRC32             : gcrypt, zlib
+    GOST94            : gcrypt
+    MD2               : 
+    MD4               : gcrypt
+    MD5               : gcrypt, glib
+    MDC2              : 
+    RIPEMD160         : gcrypt
+    SHA1              : gcrypt, glib
+    SHA224            : gcrypt
+    SHA256            : gcrypt, glib
+    SHA384            : gcrypt, glib
+    SHA512            : gcrypt, glib
+    SHA3-224          : gcrypt
+    SHA3-256          : gcrypt
+    SHA3-384          : gcrypt
+    SHA3-512          : gcrypt
+    SM3               : gcrypt
+    STREEBOG256       : gcrypt
+    STREEBOG512       : gcrypt
+    TIGER             : gcrypt
+    WHIRLPOOL         : gcrypt
+    XXH32             : xxhash
+    XXH64             : xxhash
+    XXH3              : xxhash
+    XXH128            : xxhash
+
+  User defined options
+    auto_features     : enabled
+    b_pie             : true
+    buildtype         : plain
+    libexecdir        : lib
+    prefix            : /usr
+    python.bytecompile: 1
+    sbindir           : bin
+    wrap_mode         : nodownload
+
+Found ninja-1.13.2 at /usr/bin/ninja
+Generating targets:   0%|          | 0/63 eta ?                                               Writing build.ninja:   0%|          | 0/124 eta ?                                                 ninja: Entering directory `/build/gtkhash-git/src/build'
+[1/89] Building translation po/bn_BD/LC_MESSAGES/gtkhash-bn_BD.mo
+[2/89] Building translation po/ar/LC_MESSAGES/gtkhash-ar.mo
+[3/89] Building translation po/bn/LC_MESSAGES/gtkhash-bn.mo
+[4/89] Building translation po/ca/LC_MESSAGES/gtkhash-ca.mo
+[5/89] Building translation po/cs/LC_MESSAGES/gtkhash-cs.mo
+[6/89] Building translation po/da/LC_MESSAGES/gtkhash-da.mo
+[7/89] Building translation po/de/LC_MESSAGES/gtkhash-de.mo
+[8/89] Building translation po/el/LC_MESSAGES/gtkhash-el.mo
+[9/89] Building translation po/en_GB/LC_MESSAGES/gtkhash-en_GB.mo
+[10/89] Building translation po/eo/LC_MESSAGES/gtkhash-eo.mo
+[11/89] Building translation po/en_US/LC_MESSAGES/gtkhash-en_US.mo
+[12/89] Building translation po/et/LC_MESSAGES/gtkhash-et.mo
+[13/89] Generating data/metainfo/org.gtkhash.gtkhash.metainfo.xml.in with a custom command
+[14/89] Building translation po/es/LC_MESSAGES/gtkhash-es.mo
+[15/89] Building translation po/fa/LC_MESSAGES/gtkhash-fa.mo
+[16/89] Building translation po/fi/LC_MESSAGES/gtkhash-fi.mo
+[17/89] Building translation po/fr/LC_MESSAGES/gtkhash-fr.mo
+[18/89] Generating src/ui/resources_h with a custom command
+[19/89] Building translation po/gl/LC_MESSAGES/gtkhash-gl.mo
+[20/89] Building translation po/he/LC_MESSAGES/gtkhash-he.mo
+[21/89] Generating src/ui/resources_c with a custom command
+[22/89] Building translation po/hr/LC_MESSAGES/gtkhash-hr.mo
+[23/89] Building translation po/hi/LC_MESSAGES/gtkhash-hi.mo
+[24/89] Building translation po/hu/LC_MESSAGES/gtkhash-hu.mo
+[25/89] Building translation po/id/LC_MESSAGES/gtkhash-id.mo
+[26/89] Building translation po/ie/LC_MESSAGES/gtkhash-ie.mo
+[27/89] Building translation po/it/LC_MESSAGES/gtkhash-it.mo
+[28/89] Building translation po/ja/LC_MESSAGES/gtkhash-ja.mo
+[29/89] Building translation po/ka/LC_MESSAGES/gtkhash-ka.mo
+[30/89] Compiling C object src/hash/libhash.a.p/hash-string.c.o
+[31/89] Compiling C object src/hash/libhash.a.p/digest-format.c.o
+[32/89] Compiling C object src/hash/libhash.a.p/hash-lib-glib.c.o
+[33/89] Compiling C object src/hash/libhash.a.p/hash-lib-blake3.c.o
+[34/89] Compiling C object src/hash/libhash.a.p/hash-lib-zlib.c.o
+[35/89] Compiling C object src/hash/libhash.a.p/digest.c.o
+[36/89] Compiling C object src/hash/libhash.a.p/hash-lib.c.o
+[37/89] Compiling C object src/hash/libhash.a.p/hash-lib-blake2.c.o
+[38/89] Compiling C object src/util/libutil.a.p/util.c.o
+[39/89] Compiling C object src/gtkhash.p/uri-digest.c.o
+[40/89] Compiling C object src/hash/libhash.a.p/hash-lib-xxhash.c.o
+[41/89] Compiling C object src/hash/libhash.a.p/hmac.c.o
+[42/89] Building translation po/ko/LC_MESSAGES/gtkhash-ko.mo
+[43/89] Linking static target src/util/libutil.a
+[44/89] Building translation po/lt/LC_MESSAGES/gtkhash-lt.mo
+[45/89] Compiling C object src/hash/libhash.a.p/hash-func.c.o
+[46/89] Building translation po/ml/LC_MESSAGES/gtkhash-ml.mo
+[47/89] Compiling C object src/hash/libhash.a.p/hash-lib-gcrypt.c.o
+[48/89] Building translation po/nb_NO/LC_MESSAGES/gtkhash-nb_NO.mo
+[49/89] Building translation po/nl_BE/LC_MESSAGES/gtkhash-nl_BE.mo
+[50/89] Building translation po/nl/LC_MESSAGES/gtkhash-nl.mo
+[51/89] Building translation po/pl/LC_MESSAGES/gtkhash-pl.mo
+[52/89] Building translation po/pt/LC_MESSAGES/gtkhash-pt.mo
+[53/89] Building translation po/pt_BR/LC_MESSAGES/gtkhash-pt_BR.mo
+[54/89] Building translation po/ro/LC_MESSAGES/gtkhash-ro.mo
+[55/89] Building translation po/ro_MD/LC_MESSAGES/gtkhash-ro_MD.mo
+[56/89] Building translation po/ru/LC_MESSAGES/gtkhash-ru.mo
+[57/89] Building translation po/sr/LC_MESSAGES/gtkhash-sr.mo
+[58/89] Building translation po/sv/LC_MESSAGES/gtkhash-sv.mo
+[59/89] Building translation po/ta/LC_MESSAGES/gtkhash-ta.mo
+[60/89] Building translation po/tok/LC_MESSAGES/gtkhash-tok.mo
+[61/89] Building translation po/tr/LC_MESSAGES/gtkhash-tr.mo
+[62/89] Building translation po/zh_CN/LC_MESSAGES/gtkhash-zh_CN.mo
+[63/89] Building translation po/vi/LC_MESSAGES/gtkhash-vi.mo
+[64/89] Building translation po/zh_TW/LC_MESSAGES/gtkhash-zh_TW.mo
+[65/89] Compiling gschemas data/schemas/gsettings-compile-data_schemas
+[66/89] Compiling C object tests/gtkhash-test.p/.._src_uri-digest.c.o
+[67/89] Compiling C object tests/gtkhash-test.p/meson-generated_.._.._src_ui_resources.c.o
+[68/89] Compiling C object src/gtkhash.p/meson-generated_.._ui_resources.c.o
+[69/89] Merging translations for data/applications/org.gtkhash.gtkhash.desktop
+[70/89] Compiling C object src/hash/libhash.a.p/hash-file.c.o
+[71/89] Merging translations for data/metainfo/org.gtkhash.gtkhash.metainfo.xml
+[72/89] Linking static target src/hash/libhash.a
+[73/89] Compiling C object src/gtkhash.p/opts.c.o
+[74/89] Compiling C object src/gtkhash.p/hash.c.o
+[75/89] Compiling C object src/gtkhash.p/prefs.c.o
+[76/89] Compiling C object tests/gtkhash-test.p/.._src_opts.c.o
+[77/89] Compiling C object src/gtkhash.p/main.c.o
+[78/89] Compiling C object src/gtkhash.p/callbacks.c.o
+[79/89] Compiling C object tests/gtkhash-test.p/.._src_callbacks.c.o
+[80/89] Compiling C object tests/gtkhash-test.p/.._src_hash.c.o
+[81/89] Compiling C object tests/gtkhash-test.p/.._src_list.c.o
+[82/89] Compiling C object src/gtkhash.p/check.c.o
+[83/89] Compiling C object src/gtkhash.p/list.c.o
+[84/89] Compiling C object src/gtkhash.p/gui.c.o
+[85/89] Compiling C object tests/gtkhash-test.p/.._src_gui.c.o
+[86/89] Compiling C object tests/gtkhash-test.p/test-check.c.o
+[87/89] Compiling C object tests/gtkhash-test.p/test.c.o
+[88/89] Linking target tests/gtkhash-test
+[89/89] Linking target src/gtkhash
+INFO: autodetecting backend as ninja
+INFO: calculating backend command to run: /usr/bin/ninja -C /build/gtkhash-git/src/build

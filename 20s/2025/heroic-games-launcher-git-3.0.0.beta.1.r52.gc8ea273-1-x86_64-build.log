@@ -1,0 +1,148 @@
+$ pnpm run build && electron-builder --linux --dir --x64 -c.electronDist=/usr/lib/electron44/ -c.electronVersion=44.11.2
+$ rm -rf build
+$ electron-vite build
+vite v6.4.6 building SSR bundle for production...
+transforming...
+✓ 1009 modules transformed.
+rendering chunks...
+[plugin vite:reporter] 
+(!) /build/heroic-games-launcher-git/src/HeroicGamesLauncher/src/backend/downloadmanager/downloadqueue.ts is dynamically imported by /build/heroic-games-launcher-git/src/HeroicGamesLauncher/src/backend/storeManagers/steam/games.ts, /build/heroic-games-launcher-git/src/HeroicGamesLauncher/src/backend/storeManagers/steam/games.ts but also statically imported by /build/heroic-games-launcher-git/src/HeroicGamesLauncher/src/backend/downloadmanager/ipc_handler.ts, /build/heroic-games-launcher-git/src/HeroicGamesLauncher/src/backend/importExport/apply.ts, /build/heroic-games-launcher-git/src/HeroicGamesLauncher/src/backend/main.ts, /build/heroic-games-launcher-git/src/HeroicGamesLauncher/src/backend/storeManagers/gog/redist.ts, /build/heroic-games-launcher-git/src/HeroicGamesLauncher/src/backend/storeManagers/index.ts, /build/heroic-games-launcher-git/src/HeroicGamesLauncher/src/backend/utils.ts, dynamic import will not move module into another chunk.
+
+[plugin vite:reporter] 
+(!) /build/heroic-games-launcher-git/src/HeroicGamesLauncher/src/backend/save_sync.ts is dynamically imported by /build/heroic-games-launcher-git/src/HeroicGamesLauncher/src/backend/launcher.ts but also statically imported by /build/heroic-games-launcher-git/src/HeroicGamesLauncher/src/backend/main.ts, dynamic import will not move module into another chunk.
+
+build/main/chunks/windows2.js       1.20 kB │ map:     0.59 kB
+build/main/chunks/linux2.js         1.94 kB │ map:     0.99 kB
+build/main/chunks/index2.js         3.58 kB │ map:     1.97 kB
+build/main/chunks/unix.js           3.93 kB │ map:     2.08 kB
+build/main/chunks/macos.js          4.17 kB │ map:     2.14 kB
+build/main/chunks/windows3.js       4.23 kB │ map:     1.49 kB
+build/main/chunks/linux3.js         5.53 kB │ map:     2.96 kB
+build/main/chunks/linux.js          8.60 kB │ map:     4.06 kB
+build/main/chunks/windows4.js       9.33 kB │ map:     4.31 kB
+build/main/chunks/windows.js       10.61 kB │ map:     4.87 kB
+build/main/chunks/index.js        764.62 kB │ map:   417.83 kB
+build/main/main.js             14,837.32 kB │ map: 7,965.62 kB
+✓ built in 5.54s
+vite v6.4.6 building SSR bundle for production...
+transforming...
+✓ 15 modules transformed.
+rendering chunks...
+build/preload/webviewPreload.js   3.07 kB
+build/preload/index.js           15.17 kB
+✓ built in 37ms
+vite v6.4.6 building for production...
+transforming...
+✓ 15137 modules transformed.
+rendering chunks...
+build/index.html                                    0.51 kB
+build/assets/SteamDeck_X.png                        4.22 kB
+build/assets/Switch_Left_Stick.png                  4.30 kB
+build/assets/PS5_Square.png                         4.32 kB
+build/assets/SteamDeck_R1.png                       4.32 kB
+build/assets/PS4_Left_Stick.png                     4.43 kB
+build/assets/PS5_Cross.png                          4.54 kB
+build/assets/PS4_Circle.png                         4.56 kB
+build/assets/PS4_Right_Stick.png                    4.68 kB
+build/assets/PS5_Triangle.png                       4.72 kB
+build/assets/PS5_Left_Stick.png                     5.13 kB
+build/assets/SteamDeck_Left_Stick.png               5.18 kB
+build/assets/XboxSeriesX_Left_Stick.png             5.20 kB
+build/assets/PS5_Circle.png                         5.36 kB
+build/assets/PS5_Right_Stick.png                    5.43 kB
+build/assets/XboxSeriesX_Right_Stick.png            5.51 kB
+build/assets/SteamDeck_Right_Stick.png              5.62 kB
+build/assets/PS5_Dpad.png                           6.14 kB
+build/assets/outfit-latin-ext-500-normal.woff2      6.24 kB
+build/assets/outfit-latin-ext-400-normal.woff2      6.38 kB
+build/assets/outfit-latin-ext-300-normal.woff2      6.38 kB
+build/assets/outfit-latin-ext-700-normal.woff2      6.48 kB
+build/assets/outfit-latin-ext-600-normal.woff2      6.53 kB
+build/assets/outfit-latin-ext-500-normal.woff       8.49 kB
+build/assets/outfit-latin-ext-300-normal.woff       8.55 kB
+build/assets/outfit-latin-ext-400-normal.woff       8.64 kB
+build/assets/outfit-latin-ext-600-normal.woff       8.75 kB
+build/assets/outfit-latin-ext-700-normal.woff       8.78 kB
+build/assets/zen-dots-latin-400-normal.woff        11.52 kB
+build/assets/outfit-latin-500-normal.woff2         13.53 kB
+build/assets/zen-dots-latin-400-normal.woff2       13.86 kB
+build/assets/outfit-latin-300-normal.woff2         13.96 kB
+build/assets/outfit-latin-400-normal.woff2         14.03 kB
+build/assets/outfit-latin-700-normal.woff2         14.06 kB
+build/assets/outfit-latin-600-normal.woff2         14.14 kB
+build/assets/outfit-latin-500-normal.woff          17.69 kB
+build/assets/outfit-latin-300-normal.woff          18.20 kB
+build/assets/outfit-latin-400-normal.woff          18.23 kB
+build/assets/outfit-latin-700-normal.woff          18.34 kB
+build/assets/outfit-latin-600-normal.woff          18.41 kB
+build/assets/straw-hat.png                        129.49 kB
+build/assets/heroic_card.jpg                      747.21 kB
+build/assets/NotoColorEmoji.subset.ttf            847.88 kB
+build/assets/index12.css                            0.09 kB
+build/assets/index9.css                             1.30 kB
+build/assets/index13.css                            1.32 kB
+build/assets/index6.css                             2.02 kB
+build/assets/index3.css                             2.54 kB
+build/assets/index10.css                            2.67 kB
+build/assets/index11.css                            7.26 kB
+build/assets/index4.css                             8.78 kB
+build/assets/index7.css                             9.33 kB
+build/assets/index8.css                            13.97 kB
+build/assets/index5.css                            16.58 kB
+build/assets/index2.css                            32.66 kB
+build/assets/index.css                             76.34 kB
+build/assets/index14.css                          160.76 kB
+build/assets/App.css                              341.84 kB
+build/assets/hasHelp.js                             0.19 kB
+build/assets/useControllerBattery.js                0.30 kB
+build/assets/brush.js                               0.50 kB
+build/assets/layout-grid.js                         0.54 kB
+build/assets/clipboard-paste.js                     0.58 kB
+build/assets/layers.js                              0.64 kB
+build/assets/index20.js                             0.66 kB
+build/assets/constants.js                           0.69 kB
+build/assets/play.js                                0.93 kB
+build/assets/index17.js                             1.00 kB
+build/assets/index18.js                             1.00 kB
+build/assets/shield-check.js                        1.04 kB
+build/assets/tiny-invariant.js                      1.08 kB
+build/assets/gog-logo.js                            1.25 kB
+build/assets/index15.js                             1.33 kB
+build/assets/humble-logo.js                         2.00 kB
+build/assets/index14.js                             2.09 kB
+build/assets/index19.js                             2.49 kB
+build/assets/hasStatus.js                           2.88 kB
+build/assets/index16.js                             4.79 kB
+build/assets/index9.js                              5.49 kB
+build/assets/index10.js                             6.46 kB
+build/assets/index13.js                             7.68 kB
+build/assets/index7.js                             10.35 kB
+build/assets/index12.js                            10.90 kB
+build/assets/index3.js                             15.50 kB
+build/assets/Slider.js                             20.51 kB
+build/assets/index11.js                            24.10 kB
+build/assets/index5.js                             27.30 kB
+build/assets/index2.js                             37.51 kB
+build/assets/index.js                              67.75 kB
+build/assets/index6.js                            108.85 kB
+build/assets/index4.js                            345.46 kB
+build/assets/index-DR51wWZS.js                    394.40 kB
+build/assets/index8.js                            396.80 kB
+build/assets/App.js                             1,471.70 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 12.44s
+  • electron-builder  version=26.18.0 os=7.3.6-arch1-1
+  • loaded configuration  file=/build/heroic-games-launcher-git/src/HeroicGamesLauncher/electron-builder.yml
+  • detected workspace root for project using packageManager field  pm=pnpm config=pnpm@12.5.1 resolved=/build/heroic-games-launcher-git/src/HeroicGamesLauncher projectDir=/build/heroic-games-launcher-git/src/HeroicGamesLauncher
+  • executing @electron/rebuild  electronVersion=44.11.2 arch=x64 buildFromSource=false workspaceRoot=/build/heroic-games-launcher-git/src/HeroicGamesLauncher projectDir=./ appDir=./
+  • installing native dependencies  arch=x64
+  • completed installing native dependencies
+  • packaging       platform=linux arch=x64 electron=44.11.2 appOutDir=dist/linux-unpacked
+  • using custom unpacked Electron distribution  electronDist=/usr/lib/electron44/
+  • copying unpacked Electron  source=/usr/lib/electron44 destination=/build/heroic-games-launcher-git/src/HeroicGamesLauncher/dist/linux-unpacked
+  • searching for node modules  pm=pnpm searchDir=/build/heroic-games-launcher-git/src/HeroicGamesLauncher
+  • duplicate dependency references  dependencies=["unified@10.1.2","unist-util-visit@4.1.2","vfile@5.3.7","loose-envify@1.4.0","unist-util-stringify-position@3.0.3","unist-util-position@4.0.4","micromark-util-decode-numeric-character-reference@1.1.0","micromark-util-normalize-identifier@1.1.0","uvu@0.5.6","micromark-util-sanitize-uri@1.2.0","micromark-factory-space@1.1.0","micromark-util-character@1.2.0","micromark-util-chunked@1.1.0","micromark-util-resolve-all@1.1.0","micromark-util-subtokenize@1.1.0"]

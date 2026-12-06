@@ -1,0 +1,113 @@
+ninja: Entering directory `build'
+[1/21] Automatic MOC for target test_pseudocolormenu
+[2/21] Automatic MOC for target test_shortcutsmodel
+[3/21] Automatic MOC for target test_batch_paste
+[4/21] Automatic MOC for target tests_core
+[5/21] Building CXX object tests/integration/CMakeFiles/test_shortcutsmodel.dir/test_shortcutsmodel_autogen/mocs_compilation.cpp.o
+[6/21] Building CXX object tests/unit/CMakeFiles/tests_core.dir/tests_core_autogen/mocs_compilation.cpp.o
+[7/21] Building CXX object tests/integration/CMakeFiles/test_batch_paste.dir/test_batch_paste_autogen/mocs_compilation.cpp.o
+[8/21] Building CXX object tests/integration/CMakeFiles/test_pseudocolormenu.dir/test_pseudocolormenu_autogen/mocs_compilation.cpp.o
+[9/21] Building CXX object tests/unit/CMakeFiles/tests_core.dir/DkFileInfo_test.cpp.o
+[10/21] Building CXX object tests/unit/CMakeFiles/tests_core.dir/DkNativeImage_test.cpp.o
+In file included from /build/nomacs-git/src/nomacs/ImageLounge/tests/unit/DkNativeImage_test.cpp:1:
+/build/nomacs-git/src/nomacs/ImageLounge/src/DkCore/DkImageProc.h:236:23: warning: ‘QImage::Format nmc::nativeFormatToQtFormat(ImgFmt)’ defined but not used [-Wunused-function]
+  236 | static QImage::Format nativeFormatToQtFormat(ImgFmt fmt)
+      |                       ^~~~~~~~~~~~~~~~~~~~~~
+[11/21] Building CXX object tests/unit/CMakeFiles/tests_core.dir/DkUtils_test.cpp.o
+[12/21] Building CXX object tests/unit/CMakeFiles/tests_core.dir/DkMetaData_test.cpp.o
+[13/21] Building CXX object tests/unit/CMakeFiles/tests_core.dir/DkBaseViewPort_test.cpp.o
+[14/21] Building CXX object tests/integration/CMakeFiles/test_pseudocolormenu.dir/DkPseudocolorMenu_test.cpp.o
+[15/21] Building CXX object tests/integration/CMakeFiles/test_shortcutsmodel.dir/DkShortcutsModel_test.cpp.o
+[16/21] Building CXX object tests/integration/CMakeFiles/test_batch_paste.dir/DkBatchPaste_test.cpp.o
+[17/21] Linking CXX executable tests/integration/test_pseudocolormenu
+[18/21] Linking CXX executable tests/integration/test_shortcutsmodel
+[19/21] Linking CXX executable tests/unit/tests_core
+[20/21] Linking CXX executable tests/integration/test_batch_paste
+[21/21] cd /build/nomacs-git/src/build && /usr/bin/ctest --output-on-failure
+Test project /build/nomacs-git/src/build
+      Start  1: DkFileInfo.OpensOrdinaryFilesInDirectoriesEndingInHash
+ 1/39 Test  #1: DkFileInfo.OpensOrdinaryFilesInDirectoriesEndingInHash ........................................   Passed    0.13 sec
+      Start  2: DkFileInfo.OpensZipMembersInDirectoriesEndingInHash
+ 2/39 Test  #2: DkFileInfo.OpensZipMembersInDirectoriesEndingInHash ...........................................   Passed    0.15 sec
+      Start  3: DkMetadata.SetExifValueOnEmptyMetadata
+ 3/39 Test  #3: DkMetadata.SetExifValueOnEmptyMetadata ........................................................   Passed    0.12 sec
+      Start  4: DkMetaData.RatingInitializesAndClearsEmptyMetadata
+ 4/39 Test  #4: DkMetaData.RatingInitializesAndClearsEmptyMetadata ............................................   Passed    0.15 sec
+      Start  5: DkMetaData.ClearExifStateResetsDirtyFlagAfterRatingChange
+ 5/39 Test  #5: DkMetaData.ClearExifStateResetsDirtyFlagAfterRatingChange .....................................   Passed    0.13 sec
+      Start  6: ImageToMat.Default
+ 6/39 Test  #6: ImageToMat.Default ............................................................................   Passed    0.17 sec
+      Start  7: ImageToMat.Mapped
+ 7/39 Test  #7: ImageToMat.Mapped .............................................................................   Passed    0.16 sec
+      Start  8: ImageToMat.ChannelOrder
+ 8/39 Test  #8: ImageToMat.ChannelOrder .......................................................................   Passed    0.11 sec
+      Start  9: ImageToMat.AllocateLike
+ 9/39 Test  #9: ImageToMat.AllocateLike .......................................................................   Passed    0.12 sec
+      Start 10: ImageToMat.Scaled
+10/39 Test #10: ImageToMat.Scaled .............................................................................   Passed    0.44 sec
+      Start 11: ImageFilter.Chained
+11/39 Test #11: ImageFilter.Chained ...........................................................................   Passed    0.20 sec
+      Start 12: MatToImage.Default
+12/39 Test #12: MatToImage.Default ............................................................................   Passed    0.12 sec
+      Start 13: LinkedVersionTest.Test
+13/39 Test #13: LinkedVersionTest.Test ........................................................................   Passed    0.12 sec
+      Start 14: DkFileNameConverterTest.Test
+14/39 Test #14: DkFileNameConverterTest.Test ..................................................................   Passed    0.15 sec
+      Start 15: DkFileNameConverterTest.OldIndex
+15/39 Test #15: DkFileNameConverterTest.OldIndex ..............................................................   Passed    0.09 sec
+      Start 16: DkNaturalCompareTest.NumericPrefixes
+16/39 Test #16: DkNaturalCompareTest.NumericPrefixes ..........................................................   Passed    0.13 sec
+      Start 17: DkNaturalCompareTest.EarlierRegressions
+17/39 Test #17: DkNaturalCompareTest.EarlierRegressions .......................................................   Passed    0.09 sec
+      Start 18: DkNaturalCompareTest.CaseInsensitivePrefixes
+18/39 Test #18: DkNaturalCompareTest.CaseInsensitivePrefixes ..................................................   Passed    0.09 sec
+      Start 19: DkNaturalCompareTest.LargeNumericPrefixes
+19/39 Test #19: DkNaturalCompareTest.LargeNumericPrefixes .....................................................   Passed    0.13 sec
+      Start 20: DkNaturalCompareTest.LeadingZeros
+20/39 Test #20: DkNaturalCompareTest.LeadingZeros .............................................................   Passed    0.12 sec
+      Start 21: DkNaturalCompareTest.DecimalFilenames
+21/39 Test #21: DkNaturalCompareTest.DecimalFilenames .........................................................   Passed    0.11 sec
+      Start 22: DkNaturalCompareTest.EmptyAndTextFilenames
+22/39 Test #22: DkNaturalCompareTest.EmptyAndTextFilenames ....................................................   Passed    0.07 sec
+      Start 23: DkNaturalCompareTest.StrictWeakOrdering
+23/39 Test #23: DkNaturalCompareTest.StrictWeakOrdering .......................................................   Passed    0.11 sec
+      Start 24: DkUtilsTest.FilterLoadableUrls
+24/39 Test #24: DkUtilsTest.FilterLoadableUrls ................................................................   Passed    0.15 sec
+      Start 25: DkUtilsTest.FilterLoadableUrlsKeepsZipMembers
+25/39 Test #25: DkUtilsTest.FilterLoadableUrlsKeepsZipMembers .................................................   Passed    0.14 sec
+      Start 26: Test/ScaleKeepAspectRatioAndCenterTest.Test/src: QSizeF(400, 300) , tgt: QSizeF(200, 150)
+26/39 Test #26: Test/ScaleKeepAspectRatioAndCenterTest.Test/src: QSizeF(400, 300) , tgt: QSizeF(200, 150) .....   Passed    0.14 sec
+      Start 27: Test/ScaleKeepAspectRatioAndCenterTest.Test/src: QSizeF(400, 300) , tgt: QSizeF(200, 100)
+27/39 Test #27: Test/ScaleKeepAspectRatioAndCenterTest.Test/src: QSizeF(400, 300) , tgt: QSizeF(200, 100) .....   Passed    0.09 sec
+      Start 28: Test/ScaleKeepAspectRatioAndCenterTest.Test/src: QSizeF(400, 300) , tgt: QSizeF(200, 200)
+28/39 Test #28: Test/ScaleKeepAspectRatioAndCenterTest.Test/src: QSizeF(400, 300) , tgt: QSizeF(200, 200) .....   Passed    0.14 sec
+      Start 29: Test/ScaleKeepAspectRatioAndCenterTest.Test/src: QSizeF(400, 300) , tgt: QSizeF(800, 600)
+29/39 Test #29: Test/ScaleKeepAspectRatioAndCenterTest.Test/src: QSizeF(400, 300) , tgt: QSizeF(800, 600) .....   Passed    0.12 sec
+      Start 30: Test/ScaleKeepAspectRatioAndCenterTest.Test/src: QSizeF(400, 300) , tgt: QSizeF(700, 600)
+30/39 Test #30: Test/ScaleKeepAspectRatioAndCenterTest.Test/src: QSizeF(400, 300) , tgt: QSizeF(700, 600) .....   Passed    0.11 sec
+      Start 31: Test/ScaleKeepAspectRatioAndCenterTest.Test/src: QSizeF(400, 300) , tgt: QSizeF(800, 700)
+31/39 Test #31: Test/ScaleKeepAspectRatioAndCenterTest.Test/src: QSizeF(400, 300) , tgt: QSizeF(800, 700) .....   Passed    0.13 sec
+      Start 32: Test/ScaleKeepAspectRatioAndCenterTest.Test/src: QSizeF(1024, 2048) , tgt: QSizeF(553, 339)
+32/39 Test #32: Test/ScaleKeepAspectRatioAndCenterTest.Test/src: QSizeF(1024, 2048) , tgt: QSizeF(553, 339) ...   Passed    0.13 sec
+      Start 33: ShortcutsModel.Init
+33/39 Test #33: ShortcutsModel.Init ...........................................................................   Passed    0.27 sec
+      Start 34: PseudocolorMenu.ToolbarPopupForwardsToPanelsAction
+34/39 Test #34: PseudocolorMenu.ToolbarPopupForwardsToPanelsAction ............................................   Passed    0.35 sec
+      Start 35: BatchPasteTest.BatchPasteAcceptsOnlyExistingLocalUrlsOnce
+35/39 Test #35: BatchPasteTest.BatchPasteAcceptsOnlyExistingLocalUrlsOnce .....................................   Passed    0.15 sec
+      Start 36: BatchPasteTest.BatchPasteParsesMixedPlainTextPaths
+36/39 Test #36: BatchPasteTest.BatchPasteParsesMixedPlainTextPaths ............................................   Passed    0.18 sec
+      Start 37: BatchPasteTest.BatchPastePrefersUrlsOverTheirTextRepresentation
+37/39 Test #37: BatchPasteTest.BatchPastePrefersUrlsOverTheirTextRepresentation ...............................   Passed    0.19 sec
+      Start 38: BatchPasteTest.BatchInputAcceptsClipboardThroughPasteShortcut
+38/39 Test #38: BatchPasteTest.BatchInputAcceptsClipboardThroughPasteShortcut .................................   Passed    0.22 sec
+      Start 39: BatchPasteTest.DropStillFiltersUnsupportedFiles
+39/39 Test #39: BatchPasteTest.DropStillFiltersUnsupportedFiles ...............................................   Passed    0.12 sec
+
+100% tests passed out of 39
+
+Label Time Summary:
+integration    =   1.49 sec*proc (7 tests)
+unit           =   4.36 sec*proc (32 tests)
+
+Total Test time (real) =   6.70 sec
