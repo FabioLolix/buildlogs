@@ -1,0 +1,123 @@
+running build
+running build_ext
+building 'cups' extension
+creating build
+creating build/temp.linux-x86_64-2.7
+gcc -fno-strict-aliasing -march=x86-64 -mtune=generic -O2 -pipe -fno-plt -fexceptions -Wp,-D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -fstack-clash-protection -fcf-protection -g -ffile-prefix-map=/build/python2/src=/usr/src/debug/python2 -flto=auto -DNDEBUG -march=x86-64 -mtune=generic -O2 -pipe -fno-plt -fexceptions -Wp,-D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -fstack-clash-protection -fcf-protection -g -ffile-prefix-map=/build/python2/src=/usr/src/debug/python2 -flto=auto -march=x86-64 -mtune=generic -O2 -pipe -fno-plt -fexceptions -Wp,-D_FORTIFY_SOURCE=3 -Wformat -Werror=format-security -fstack-clash-protection -fcf-protection -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -g -ffile-prefix-map=/build/python2-pycups/src=/usr/src/debug/python2-pycups -flto=auto -Wno-implicit-function-declaration -Wno-int-conversion -Wno-incompatible-pointer-types -fPIC -DVERSION="2.0.4" -I/usr/include/python2.7 -c cupsmodule.c -o build/temp.linux-x86_64-2.7/cupsmodule.o
+<command-line>: warning: ‘_FORTIFY_SOURCE’ redefined
+<command-line>: note: this is the location of the previous definition
+cupsmodule.c: In function ‘cups_ppdSetConformance’:
+cupsmodule.c:378:3: warning: ‘ppdSetConformance’ is deprecated: Use cupsCopyDestInfo and friends instead. [-Wdeprecated-declarations]
+  378 |   ppdSetConformance (level);
+      |   ^~~~~~~~~~~~~~~~~
+In file included from cupsppd.h:24,
+                 from cupsmodule.c:35:
+/usr/include/cups/ppd.h:407:25: note: declared here
+  407 | extern void             ppdSetConformance(ppd_conform_t c) _CUPS_DEPRECATED_1_6_MSG("Use cupsCopyDestInfo and friends instead.");
+      |                         ^~~~~~~~~~~~~~~~~
+In file included from /usr/include/python2.7/Python.h:84,
+                 from cupsmodule.c:23:
+cupsmodule.c: In function ‘cups_traverse’:
+cupsmodule.c:602:22: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]
+  602 | #define GETSTATE(m) ((struct module_state*)PyModule_GetState(m))
+      |                      ^
+/usr/include/python2.7/objimpl.h:341:13: note: in definition of macro ‘Py_VISIT’
+  341 |         if (op) {                                                       \
+      |             ^~
+cupsmodule.c:741:14: note: in expansion of macro ‘GETSTATE’
+  741 |     Py_VISIT(GETSTATE(m)->error);
+      |              ^~~~~~~~
+cupsmodule.c:602:22: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]
+  602 | #define GETSTATE(m) ((struct module_state*)PyModule_GetState(m))
+      |                      ^
+/usr/include/python2.7/objimpl.h:342:43: note: in definition of macro ‘Py_VISIT’
+  342 |             int vret = visit((PyObject *)(op), arg);                    \
+      |                                           ^~
+cupsmodule.c:741:14: note: in expansion of macro ‘GETSTATE’
+  741 |     Py_VISIT(GETSTATE(m)->error);
+      |              ^~~~~~~~
+In file included from /usr/include/python2.7/Python.h:83:
+cupsmodule.c: In function ‘cups_clear’:
+cupsmodule.c:602:22: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]
+  602 | #define GETSTATE(m) ((struct module_state*)PyModule_GetState(m))
+      |                      ^
+/usr/include/python2.7/object.h:816:13: note: in definition of macro ‘Py_CLEAR’
+  816 |         if (op) {                               \
+      |             ^~
+cupsmodule.c:746:14: note: in expansion of macro ‘GETSTATE’
+  746 |     Py_CLEAR(GETSTATE(m)->error);
+      |              ^~~~~~~~
+cupsmodule.c:602:22: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]
+  602 | #define GETSTATE(m) ((struct module_state*)PyModule_GetState(m))
+      |                      ^
+/usr/include/python2.7/object.h:817:46: note: in definition of macro ‘Py_CLEAR’
+  817 |             PyObject *_py_tmp = (PyObject *)(op);               \
+      |                                              ^~
+cupsmodule.c:746:14: note: in expansion of macro ‘GETSTATE’
+  746 |     Py_CLEAR(GETSTATE(m)->error);
+      |              ^~~~~~~~
+cupsmodule.c:602:22: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]
+  602 | #define GETSTATE(m) ((struct module_state*)PyModule_GetState(m))
+      |                      ^
+/usr/include/python2.7/object.h:818:14: note: in definition of macro ‘Py_CLEAR’
+  818 |             (op) = NULL;                        \
+      |              ^~
+cupsmodule.c:746:14: note: in expansion of macro ‘GETSTATE’
+  746 |     Py_CLEAR(GETSTATE(m)->error);
+      |              ^~~~~~~~
+cupsmodule.c: At top level:
+cupsmodule.c:751:15: error: variable ‘moduledef’ has initializer but incomplete type
+  751 | static struct PyModuleDef moduledef = {
+      |               ^~~~~~~~~~~
+cupsmodule.c:752:9: error: ‘PyModuleDef_HEAD_INIT’ undeclared here (not in a function); did you mean ‘PyObject_HEAD_INIT’?
+  752 |         PyModuleDef_HEAD_INIT,
+      |         ^~~~~~~~~~~~~~~~~~~~~
+      |         PyObject_HEAD_INIT
+cupsmodule.c:752:9: warning: excess elements in struct initializer
+cupsmodule.c:752:9: note: (near initialization for ‘moduledef’)
+cupsmodule.c:753:9: warning: excess elements in struct initializer
+  753 |         "cups",
+      |         ^~~~~~
+cupsmodule.c:753:9: note: (near initialization for ‘moduledef’)
+cupsmodule.c:754:9: warning: excess elements in struct initializer
+  754 |         NULL,
+      |         ^~~~
+cupsmodule.c:754:9: note: (near initialization for ‘moduledef’)
+cupsmodule.c:755:9: warning: excess elements in struct initializer
+  755 |         sizeof(struct module_state),
+      |         ^~~~~~
+cupsmodule.c:755:9: note: (near initialization for ‘moduledef’)
+cupsmodule.c:756:9: warning: excess elements in struct initializer
+  756 |         cups_methods,
+      |         ^~~~~~~~~~~~
+cupsmodule.c:756:9: note: (near initialization for ‘moduledef’)
+cupsmodule.c:757:9: warning: excess elements in struct initializer
+  757 |         NULL,
+      |         ^~~~
+cupsmodule.c:757:9: note: (near initialization for ‘moduledef’)
+cupsmodule.c:758:9: warning: excess elements in struct initializer
+  758 |         cups_traverse,
+      |         ^~~~~~~~~~~~~
+cupsmodule.c:758:9: note: (near initialization for ‘moduledef’)
+cupsmodule.c:759:9: warning: excess elements in struct initializer
+  759 |         cups_clear,
+      |         ^~~~~~~~~~
+cupsmodule.c:759:9: note: (near initialization for ‘moduledef’)
+cupsmodule.c:760:9: warning: excess elements in struct initializer
+  760 |         NULL
+      |         ^~~~
+cupsmodule.c:760:9: note: (near initialization for ‘moduledef’)
+cupsmodule.c: In function ‘PyInit_cups’:
+cupsmodule.c:602:22: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]
+  602 | #define GETSTATE(m) ((struct module_state*)PyModule_GetState(m))
+      |                      ^
+cupsmodule.c:772:29: note: in expansion of macro ‘GETSTATE’
+  772 |   struct module_state *st = GETSTATE(m);
+      |                             ^~~~~~~~
+cupsmodule.c: At top level:
+cupsmodule.c:751:27: error: storage size of ‘moduledef’ isn’t known
+  751 | static struct PyModuleDef moduledef = {
+      |                           ^~~~~~~~~
+error: command 'gcc' failed with exit status 1
+[1m[31m==> ERROR:(B[m[1m A failure occurred in build().(B[m
+[1m    Aborting...(B[m
