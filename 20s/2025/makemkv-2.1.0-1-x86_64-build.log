@@ -121,7 +121,6 @@ mkdir -p tmp
 mkdir -p tmp/libabi/src/
 mkdir -p tmp/libabi/src/
 mkdir -p tmp/libabi/src/
-mkdir -p tmp/libabi/src/
 echo "#define BUILDINFO_ARCH_NAME \"x86_64-pc-linux-gnu\"" >> tmp/gen_buildinfo.h
 mkdir -p tmp/libabi/src/
 gcc -c -march=x86-64 -mtune=generic -O2 -pipe -fno-plt -fexceptions         -Wp,-D_FORTIFY_SOURCE=3 -Wformat -Werror=format-security         -fstack-clash-protection -fcf-protection         -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -g -ffile-prefix-map=/build/makemkv/src=/usr/src/debug/makemkv -flto=auto -fno-strict-aliasing -D_linux_ -Wno-deprecated-declarations  -D_GNU_SOURCE -D_REENTRANT -otmp/libabi/src/ossl_aes.c.o -I./libabi/inc -I./libffabi/inc \
@@ -130,14 +129,15 @@ gcc -c -march=x86-64 -mtune=generic -O2 -pipe -fno-plt -fexceptions         -Wp,
 -DHAVE_BUILDINFO_H -Itmp  -fPIC libabi/src/ossl_sha.c
 gcc -c -march=x86-64 -mtune=generic -O2 -pipe -fno-plt -fexceptions         -Wp,-D_FORTIFY_SOURCE=3 -Wformat -Werror=format-security         -fstack-clash-protection -fcf-protection         -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -g -ffile-prefix-map=/build/makemkv/src=/usr/src/debug/makemkv -flto=auto -fno-strict-aliasing -D_linux_ -Wno-deprecated-declarations  -D_GNU_SOURCE -D_REENTRANT -otmp/libabi/src/ossl_ec.c.o -I./libabi/inc -I./libffabi/inc \
 -DHAVE_BUILDINFO_H -Itmp  -fPIC libabi/src/ossl_ec.c
+mkdir -p tmp/libabi/src/
 gcc -c -march=x86-64 -mtune=generic -O2 -pipe -fno-plt -fexceptions         -Wp,-D_FORTIFY_SOURCE=3 -Wformat -Werror=format-security         -fstack-clash-protection -fcf-protection         -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -g -ffile-prefix-map=/build/makemkv/src=/usr/src/debug/makemkv -flto=auto -fno-strict-aliasing -D_linux_ -Wno-deprecated-declarations  -D_GNU_SOURCE -D_REENTRANT -otmp/libabi/src/zlib.c.o -I./libabi/inc -I./libffabi/inc \
 -DHAVE_BUILDINFO_H -Itmp  -fPIC libabi/src/zlib.c
 mkdir -p tmp/libabi/src/
+mkdir -p tmp/libffabi/src/
+mkdir -p tmp/libffabi/src/
+echo "#define BUILDINFO_BUILD_DATE \"Sun Dec 20 18:08:48 UTC 2026\"" >> tmp/gen_buildinfo.h
 gcc -c -march=x86-64 -mtune=generic -O2 -pipe -fno-plt -fexceptions         -Wp,-D_FORTIFY_SOURCE=3 -Wformat -Werror=format-security         -fstack-clash-protection -fcf-protection         -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -g -ffile-prefix-map=/build/makemkv/src=/usr/src/debug/makemkv -flto=auto -fno-strict-aliasing -D_linux_ -Wno-deprecated-declarations  -D_GNU_SOURCE -D_REENTRANT -otmp/libabi/src/xpat.c.o -I./libabi/inc -I./libffabi/inc \
 -DHAVE_BUILDINFO_H -Itmp  -fPIC libabi/src/xpat.c
-mkdir -p tmp/libffabi/src/
-echo "#define BUILDINFO_BUILD_DATE \"Sat Dec 19 18:15:40 UTC 2026\"" >> tmp/gen_buildinfo.h
-mkdir -p tmp/libffabi/src/
 gcc -c -march=x86-64 -mtune=generic -O2 -pipe -fno-plt -fexceptions         -Wp,-D_FORTIFY_SOURCE=3 -Wformat -Werror=format-security         -fstack-clash-protection -fcf-protection         -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -g -ffile-prefix-map=/build/makemkv/src=/usr/src/debug/makemkv -flto=auto -fno-strict-aliasing -D_linux_ -Wno-deprecated-declarations  -D_GNU_SOURCE -D_REENTRANT -otmp/libabi/src/libm.c.o -I./libabi/inc -I./libffabi/inc \
 -DHAVE_BUILDINFO_H -Itmp  -fPIC libabi/src/libm.c
 mkdir -p tmp/libffabi/src/
@@ -146,9 +146,9 @@ gcc -c -march=x86-64 -mtune=generic -O2 -pipe -fno-plt -fexceptions         -Wp,
 gcc -c -march=x86-64 -mtune=generic -O2 -pipe -fno-plt -fexceptions         -Wp,-D_FORTIFY_SOURCE=3 -Wformat -Werror=format-security         -fstack-clash-protection -fcf-protection         -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -g -ffile-prefix-map=/build/makemkv/src=/usr/src/debug/makemkv -flto=auto -fno-strict-aliasing -D_linux_ -Wno-deprecated-declarations  -D_GNU_SOURCE -D_REENTRANT -otmp/libffabi/src/mlp.c.o -I./libabi/inc -I./libffabi/inc \
 -DHAVE_BUILDINFO_H -Itmp  -fPIC libffabi/src/mlp.c
 mkdir -p tmp/libffabi/src/
+mkdir -p tmp/libffabi/src/
 gcc -c -march=x86-64 -mtune=generic -O2 -pipe -fno-plt -fexceptions         -Wp,-D_FORTIFY_SOURCE=3 -Wformat -Werror=format-security         -fstack-clash-protection -fcf-protection         -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -g -ffile-prefix-map=/build/makemkv/src=/usr/src/debug/makemkv -flto=auto -fno-strict-aliasing -D_linux_ -Wno-deprecated-declarations  -D_GNU_SOURCE -D_REENTRANT -otmp/libffabi/src/log.c.o -I./libabi/inc -I./libffabi/inc \
 -DHAVE_BUILDINFO_H -Itmp  -fPIC libffabi/src/log.c
-mkdir -p tmp/libffabi/src/
 mkdir -p tmp/libffabi/src/
 gcc -c -march=x86-64 -mtune=generic -O2 -pipe -fno-plt -fexceptions         -Wp,-D_FORTIFY_SOURCE=3 -Wformat -Werror=format-security         -fstack-clash-protection -fcf-protection         -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -g -ffile-prefix-map=/build/makemkv/src=/usr/src/debug/makemkv -flto=auto -fno-strict-aliasing -D_linux_ -Wno-deprecated-declarations  -D_GNU_SOURCE -D_REENTRANT -otmp/libffabi/src/audio_convert.c.o -I./libabi/inc -I./libffabi/inc \
 -DHAVE_BUILDINFO_H -Itmp  -fPIC libffabi/src/audio_convert.c
@@ -158,23 +158,23 @@ gcc -c -march=x86-64 -mtune=generic -O2 -pipe -fno-plt -fexceptions         -Wp,
 gcc -c -march=x86-64 -mtune=generic -O2 -pipe -fno-plt -fexceptions         -Wp,-D_FORTIFY_SOURCE=3 -Wformat -Werror=format-security         -fstack-clash-protection -fcf-protection         -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -g -ffile-prefix-map=/build/makemkv/src=/usr/src/debug/makemkv -flto=auto -fno-strict-aliasing -D_linux_ -Wno-deprecated-declarations  -D_GNU_SOURCE -D_REENTRANT -otmp/libffabi/src/audio_mix_matrix.c.o -I./libabi/inc -I./libffabi/inc \
 -DHAVE_BUILDINFO_H -Itmp  -fPIC libffabi/src/audio_mix_matrix.c
 mkdir -p tmp
-mkdir -p tmp
 gcc -c -march=x86-64 -mtune=generic -O2 -pipe -fno-plt -fexceptions         -Wp,-D_FORTIFY_SOURCE=3 -Wformat -Werror=format-security         -fstack-clash-protection -fcf-protection         -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -g -ffile-prefix-map=/build/makemkv/src=/usr/src/debug/makemkv -flto=auto -fno-strict-aliasing -D_linux_ -Wno-deprecated-declarations  -D_GNU_SOURCE -D_REENTRANT -otmp/libffabi/src/mpegaudiodecheader.c.o -I./libabi/inc -I./libffabi/inc \
 -DHAVE_BUILDINFO_H -Itmp  -fPIC libffabi/src/mpegaudiodecheader.c
 mkdir -p tmp
+mkdir -p tmp
 /usr/bin/moc -o tmp/moc_mainwnd.cpp makemkvgui/src/mainwnd.h
+mkdir -p tmp
 /usr/bin/moc -o tmp/moc_logtext.cpp makemkvgui/src/logtext.h
 mkdir -p tmp
 /usr/bin/moc -o tmp/moc_dirselectbox.cpp makemkvgui/src/dirselectbox.h
-mkdir -p tmp
-mkdir -p tmp
 /usr/bin/moc -o tmp/moc_aboutbox.cpp makemkvgui/src/aboutbox.h
 /usr/bin/moc -o tmp/moc_settingdlg.cpp makemkvgui/src/settingdlg.h
+mkdir -p tmp
+mkdir -p tmp
 /usr/bin/moc -o tmp/moc_backupdlg.cpp makemkvgui/src/backupdlg.h
 mkdir -p tmp
 mkdir -p tmp
 /usr/bin/moc -o tmp/moc_lineeditk.cpp makemkvgui/src/lineeditk.h
-mkdir -p tmp
 /usr/bin/moc -o tmp/moc_dvdbox.cpp makemkvgui/src/dvdbox.h
 /usr/bin/moc -o tmp/moc_drivebox.cpp makemkvgui/src/drivebox.h
 mkdir -p tmp
