@@ -121,31 +121,31 @@ mkdir -p tmp
 mkdir -p tmp/libabi/src/
 mkdir -p tmp/libabi/src/
 mkdir -p tmp/libabi/src/
-echo "#define BUILDINFO_ARCH_NAME \"x86_64-pc-linux-gnu\"" >> tmp/gen_buildinfo.h
 mkdir -p tmp/libabi/src/
+echo "#define BUILDINFO_ARCH_NAME \"x86_64-pc-linux-gnu\"" >> tmp/gen_buildinfo.h
 gcc -c -march=x86-64 -mtune=generic -O2 -pipe -fno-plt -fexceptions         -Wp,-D_FORTIFY_SOURCE=3 -Wformat -Werror=format-security         -fstack-clash-protection -fcf-protection         -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -g -ffile-prefix-map=/build/makemkv-qt6/src=/usr/src/debug/makemkv-qt6 -flto=auto -D_linux_ -Wno-deprecated-declarations  -D_GNU_SOURCE -D_REENTRANT -otmp/libabi/src/ossl_aes.c.o -I./libabi/inc -I./libffabi/inc \
 -DHAVE_BUILDINFO_H -Itmp  -fPIC libabi/src/ossl_aes.c
 gcc -c -march=x86-64 -mtune=generic -O2 -pipe -fno-plt -fexceptions         -Wp,-D_FORTIFY_SOURCE=3 -Wformat -Werror=format-security         -fstack-clash-protection -fcf-protection         -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -g -ffile-prefix-map=/build/makemkv-qt6/src=/usr/src/debug/makemkv-qt6 -flto=auto -D_linux_ -Wno-deprecated-declarations  -D_GNU_SOURCE -D_REENTRANT -otmp/libabi/src/ossl_sha.c.o -I./libabi/inc -I./libffabi/inc \
 -DHAVE_BUILDINFO_H -Itmp  -fPIC libabi/src/ossl_sha.c
+mkdir -p tmp/libabi/src/
 gcc -c -march=x86-64 -mtune=generic -O2 -pipe -fno-plt -fexceptions         -Wp,-D_FORTIFY_SOURCE=3 -Wformat -Werror=format-security         -fstack-clash-protection -fcf-protection         -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -g -ffile-prefix-map=/build/makemkv-qt6/src=/usr/src/debug/makemkv-qt6 -flto=auto -D_linux_ -Wno-deprecated-declarations  -D_GNU_SOURCE -D_REENTRANT -otmp/libabi/src/ossl_ec.c.o -I./libabi/inc -I./libffabi/inc \
 -DHAVE_BUILDINFO_H -Itmp  -fPIC libabi/src/ossl_ec.c
-mkdir -p tmp/libabi/src/
 gcc -c -march=x86-64 -mtune=generic -O2 -pipe -fno-plt -fexceptions         -Wp,-D_FORTIFY_SOURCE=3 -Wformat -Werror=format-security         -fstack-clash-protection -fcf-protection         -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -g -ffile-prefix-map=/build/makemkv-qt6/src=/usr/src/debug/makemkv-qt6 -flto=auto -D_linux_ -Wno-deprecated-declarations  -D_GNU_SOURCE -D_REENTRANT -otmp/libabi/src/zlib.c.o -I./libabi/inc -I./libffabi/inc \
 -DHAVE_BUILDINFO_H -Itmp  -fPIC libabi/src/zlib.c
 mkdir -p tmp/libabi/src/
 mkdir -p tmp/libffabi/src/
-echo "#define BUILDINFO_BUILD_DATE \"Sun Dec 20 17:17:24 UTC 2026\"" >> tmp/gen_buildinfo.h
 gcc -c -march=x86-64 -mtune=generic -O2 -pipe -fno-plt -fexceptions         -Wp,-D_FORTIFY_SOURCE=3 -Wformat -Werror=format-security         -fstack-clash-protection -fcf-protection         -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -g -ffile-prefix-map=/build/makemkv-qt6/src=/usr/src/debug/makemkv-qt6 -flto=auto -D_linux_ -Wno-deprecated-declarations  -D_GNU_SOURCE -D_REENTRANT -otmp/libabi/src/xpat.c.o -I./libabi/inc -I./libffabi/inc \
 -DHAVE_BUILDINFO_H -Itmp  -fPIC libabi/src/xpat.c
 mkdir -p tmp/libffabi/src/
+echo "#define BUILDINFO_BUILD_DATE \"Sun Dec 20 18:24:37 UTC 2026\"" >> tmp/gen_buildinfo.h
 gcc -c -march=x86-64 -mtune=generic -O2 -pipe -fno-plt -fexceptions         -Wp,-D_FORTIFY_SOURCE=3 -Wformat -Werror=format-security         -fstack-clash-protection -fcf-protection         -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -g -ffile-prefix-map=/build/makemkv-qt6/src=/usr/src/debug/makemkv-qt6 -flto=auto -D_linux_ -Wno-deprecated-declarations  -D_GNU_SOURCE -D_REENTRANT -otmp/libabi/src/libm.c.o -I./libabi/inc -I./libffabi/inc \
 -DHAVE_BUILDINFO_H -Itmp  -fPIC libabi/src/libm.c
 gcc -c -march=x86-64 -mtune=generic -O2 -pipe -fno-plt -fexceptions         -Wp,-D_FORTIFY_SOURCE=3 -Wformat -Werror=format-security         -fstack-clash-protection -fcf-protection         -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -g -ffile-prefix-map=/build/makemkv-qt6/src=/usr/src/debug/makemkv-qt6 -flto=auto -D_linux_ -Wno-deprecated-declarations  -D_GNU_SOURCE -D_REENTRANT -otmp/libffabi/src/ffabi.c.o -I./libabi/inc -I./libffabi/inc \
 -DHAVE_BUILDINFO_H -Itmp  -fPIC libffabi/src/ffabi.c
-mkdir -p tmp/libffabi/src/
-mkdir -p tmp/libffabi/src/
 gcc -c -march=x86-64 -mtune=generic -O2 -pipe -fno-plt -fexceptions         -Wp,-D_FORTIFY_SOURCE=3 -Wformat -Werror=format-security         -fstack-clash-protection -fcf-protection         -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -g -ffile-prefix-map=/build/makemkv-qt6/src=/usr/src/debug/makemkv-qt6 -flto=auto -D_linux_ -Wno-deprecated-declarations  -D_GNU_SOURCE -D_REENTRANT -otmp/libffabi/src/mlp.c.o -I./libabi/inc -I./libffabi/inc \
 -DHAVE_BUILDINFO_H -Itmp  -fPIC libffabi/src/mlp.c
+mkdir -p tmp/libffabi/src/
+mkdir -p tmp/libffabi/src/
 mkdir -p tmp/libffabi/src/
 mkdir -p tmp/libffabi/src/
 gcc -c -march=x86-64 -mtune=generic -O2 -pipe -fno-plt -fexceptions         -Wp,-D_FORTIFY_SOURCE=3 -Wformat -Werror=format-security         -fstack-clash-protection -fcf-protection         -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -g -ffile-prefix-map=/build/makemkv-qt6/src=/usr/src/debug/makemkv-qt6 -flto=auto -D_linux_ -Wno-deprecated-declarations  -D_GNU_SOURCE -D_REENTRANT -otmp/libffabi/src/log.c.o -I./libabi/inc -I./libffabi/inc \
@@ -161,24 +161,24 @@ mkdir -p tmp
 gcc -c -march=x86-64 -mtune=generic -O2 -pipe -fno-plt -fexceptions         -Wp,-D_FORTIFY_SOURCE=3 -Wformat -Werror=format-security         -fstack-clash-protection -fcf-protection         -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -g -ffile-prefix-map=/build/makemkv-qt6/src=/usr/src/debug/makemkv-qt6 -flto=auto -D_linux_ -Wno-deprecated-declarations  -D_GNU_SOURCE -D_REENTRANT -otmp/libffabi/src/mpegaudiodecheader.c.o -I./libabi/inc -I./libffabi/inc \
 -DHAVE_BUILDINFO_H -Itmp  -fPIC libffabi/src/mpegaudiodecheader.c
 mkdir -p tmp
+mkdir -p tmp
+mkdir -p tmp
 /usr/lib/qt6/moc -o tmp/moc_mainwnd.cpp makemkvgui/src/mainwnd.h
 /usr/lib/qt6/moc -o tmp/moc_logtext.cpp makemkvgui/src/logtext.h
-mkdir -p tmp
-mkdir -p tmp
 /usr/lib/qt6/moc -o tmp/moc_dirselectbox.cpp makemkvgui/src/dirselectbox.h
 /usr/lib/qt6/moc -o tmp/moc_aboutbox.cpp makemkvgui/src/aboutbox.h
 mkdir -p tmp
-mkdir -p tmp
 /usr/lib/qt6/moc -o tmp/moc_settingdlg.cpp makemkvgui/src/settingdlg.h
 mkdir -p tmp
+mkdir -p tmp
 /usr/lib/qt6/moc -o tmp/moc_backupdlg.cpp makemkvgui/src/backupdlg.h
+mkdir -p tmp
 /usr/lib/qt6/moc -o tmp/moc_lineeditk.cpp makemkvgui/src/lineeditk.h
+mkdir -p tmp
 mkdir -p tmp
 /usr/lib/qt6/moc -o tmp/moc_dvdbox.cpp makemkvgui/src/dvdbox.h
 mkdir -p tmp
-mkdir -p tmp
 /usr/lib/qt6/moc -o tmp/moc_drivebox.cpp makemkvgui/src/drivebox.h
-mkdir -p tmp
 /usr/lib/qt6/moc -o tmp/moc_toolbuttonp.cpp makemkvgui/src/toolbuttonp.h
 /usr/lib/qt6/moc -o tmp/moc_regbox.cpp makemkvgui/src/regbox.h
 mkdir -p tmp
