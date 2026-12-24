@@ -22,30 +22,937 @@ The no-dev option is deprecated.  Use -Wno-author instead.
 -- Performing Test HAVE_STDATOMIC
 -- Performing Test HAVE_STDATOMIC - Success
 -- Found WrapAtomic: TRUE
--- Could NOT find Qt6Core5Compat (missing: Qt6Core5Compat_DIR)
-CMake Error at CMakeLists.txt:145 (find_package):
-  Found package configuration file:
+-- Found OpenGL: /usr/lib/libOpenGL.so
+-- Found WrapOpenGL: TRUE
+-- Could NOT find WrapVulkanHeaders (missing: Vulkan_INCLUDE_DIR) 
+-- Checking for module 'libssh2>=1.11'
+--   Found libssh2, version 1.11.1
+-- Performing Test HAVE_STRUCT_STAT_ST_MTIM
+-- Performing Test HAVE_STRUCT_STAT_ST_MTIM - Failed
+-- Performing Test HAVE_STRUCT_STAT_ST_MTIMESPEC
+-- Performing Test HAVE_STRUCT_STAT_ST_MTIMESPEC - Failed
+-- Performing Test HAVE_STRUCT_STAT_MTIME_NSEC
+-- Performing Test HAVE_STRUCT_STAT_MTIME_NSEC - Failed
+-- Looking for futimens
+-- Looking for futimens - found
+-- Performing Test IS_WALL_SUPPORTED
+-- Performing Test IS_WALL_SUPPORTED - Success
+-- Performing Test IS_WEXTRA_SUPPORTED
+-- Performing Test IS_WEXTRA_SUPPORTED - Success
+-- Performing Test IS_WDOCUMENTATION_SUPPORTED
+-- Performing Test IS_WDOCUMENTATION_SUPPORTED - Failed
+-- Performing Test IS_WNO_DOCUMENTATION_DEPRECATED_SYNC_SUPPORTED
+-- Performing Test IS_WNO_DOCUMENTATION_DEPRECATED_SYNC_SUPPORTED - Success
+-- Performing Test IS_WNO_MISSING_FIELD_INITIALIZERS_SUPPORTED
+-- Performing Test IS_WNO_MISSING_FIELD_INITIALIZERS_SUPPORTED - Success
+-- Performing Test IS_WMISSING_DECLARATIONS_SUPPORTED
+-- Performing Test IS_WMISSING_DECLARATIONS_SUPPORTED - Success
+-- Performing Test IS_WSTRICT_ALIASING_SUPPORTED
+-- Performing Test IS_WSTRICT_ALIASING_SUPPORTED - Success
+-- Performing Test IS_WSTRICT_PROTOTYPES_SUPPORTED
+-- Performing Test IS_WSTRICT_PROTOTYPES_SUPPORTED - Success
+-- Performing Test IS_WDECLARATION_AFTER_STATEMENT_SUPPORTED
+-- Performing Test IS_WDECLARATION_AFTER_STATEMENT_SUPPORTED - Success
+-- Performing Test IS_WSHIFT_COUNT_OVERFLOW_SUPPORTED
+-- Performing Test IS_WSHIFT_COUNT_OVERFLOW_SUPPORTED - Success
+-- Performing Test IS_WUNUSED_CONST_VARIABLE_SUPPORTED
+-- Performing Test IS_WUNUSED_CONST_VARIABLE_SUPPORTED - Success
+-- Performing Test IS_WUNUSED_FUNCTION_SUPPORTED
+-- Performing Test IS_WUNUSED_FUNCTION_SUPPORTED - Success
+-- Performing Test IS_WINT_CONVERSION_SUPPORTED
+-- Performing Test IS_WINT_CONVERSION_SUPPORTED - Success
+-- Performing Test IS_WC11_EXTENSIONS_SUPPORTED
+-- Performing Test IS_WC11_EXTENSIONS_SUPPORTED - Failed
+-- Performing Test IS_WC99_C11_COMPAT_SUPPORTED
+-- Performing Test IS_WC99_C11_COMPAT_SUPPORTED - Success
+-- Performing Test IS_WFORMAT_SUPPORTED
+-- Performing Test IS_WFORMAT_SUPPORTED - Success
+-- Performing Test IS_WFORMAT_SECURITY_SUPPORTED
+-- Performing Test IS_WFORMAT_SECURITY_SUPPORTED - Success
+CMake Warning at dep/libgit2/libgit2/cmake/SelectNsec.cmake:15 (message):
+  nanosecond timestamp precision was not detected
+Call Stack (most recent call first):
+  dep/libgit2/libgit2/src/CMakeLists.txt:40 (include)
 
-    /usr/lib/cmake/Qt6/Qt6Config.cmake
 
-  but it set Qt6_FOUND to FALSE so package "Qt6" is considered to be NOT
-  FOUND.  Reason given by package:
+-- Found OpenSSL: /usr/lib/libcrypto.so (found version "4.1.1")
+-- Found PCRE: /usr/lib/libpcre.so
+-- Looking for regcomp_l
+-- Looking for regcomp_l - not found
+-- Checking for module 'libssh2'
+--   Found libssh2, version 1.11.1
+--   Resolved libraries: /usr/lib/libssh2.so
+-- Looking for libssh2_userauth_publickey_frommemory in /usr/lib/libssh2.so
+-- Looking for libssh2_userauth_publickey_frommemory in /usr/lib/libssh2.so - found
+-- Found ZLIB: /usr/lib/libz.so (found version "1.4")
+-- Looking for iconv_open
+-- Looking for iconv_open - found
+-- Found Iconv: provided by libc
+-- Performing Test IS_WNO_IMPLICIT_FALLTHROUGH_SUPPORTED
+-- Performing Test IS_WNO_IMPLICIT_FALLTHROUGH_SUPPORTED - Success
+-- Found GSSAPI: /usr/lib/libgssapi_krb5.so
+-- Performing Test IS_WNO_UNUSED_FUNCTION_SUPPORTED
+-- Performing Test IS_WNO_UNUSED_FUNCTION_SUPPORTED - Success
+-- Performing Test IS_WNO_UNUSED_PARAMETER_SUPPORTED
+-- Performing Test IS_WNO_UNUSED_PARAMETER_SUPPORTED - Success
+-- Checking prototype qsort_r for GIT_QSORT_BSD
+-- Checking prototype qsort_r for GIT_QSORT_BSD - False
+-- Checking prototype qsort_r for GIT_QSORT_GNU
+-- Checking prototype qsort_r for GIT_QSORT_GNU - True
+-- Checking prototype qsort_s for GIT_QSORT_C11
+-- Checking prototype qsort_s for GIT_QSORT_C11 - False
+-- Checking prototype qsort_s for GIT_QSORT_MSC
+-- Checking prototype qsort_s for GIT_QSORT_MSC - False
+-- Looking for getentropy
+-- Looking for getentropy - found
+-- Looking for getloadavg
+-- Looking for getloadavg - found
+-- Looking for poll
+-- Looking for poll - found
+-- Looking for select
+-- Looking for select - found
+-- Looking for clock_gettime in rt
+-- Looking for clock_gettime in rt - found
+fatal: not a git repository (or any of the parent directories): .git
+-- Enabled features:
+ * Threads, using pthreads
+ * HTTPS, using OpenSSL
+ * SHA1, using bundled collision detection implementation
+ * SHA256, using OpenSSL
+ * HTTP Parser, using bundled parser
+ * Regular expressions, using system PCRE
+ * Xdiff, using bundled provider
+ * SSH, using libssh2
+ * Compression, using system zlib
+ * NTLM authentication, using bundled ntlmclient
+ * Negotiate authentication, using GSSAPI
 
-  Failed to find required Qt component "Core5Compat".
+-- Disabled features:
+ * SHA256 API, experimental SHA256 APIs
+ * Debug pool, debug-mode struct pool allocators
+ * Debug alloc, debug-mode strict allocators
+ * Debug open, strict path validation in open
+ * Nanosecond support, Nanosecond timestamp resolution is disabled
+ * Internationalization, internationalization support is disabled
 
-  Expected Config file at
-  "/usr/lib/cmake/Qt6Core5Compat/Qt6Core5CompatConfig.cmake" does NOT exist
-
-
-
-  Configuring with --debug-find-pkg=Qt6Core5Compat might reveal details why
-  the package was not found.
-
-  Configuring with -DQT_DEBUG_FIND_PACKAGE=ON will print the values of some
-  of the path variables that find_package uses to try and find the package.
-
-
-
--- Configuring incomplete, errors occurred!
-[1m[31m==> ERROR:(B[m[1m A failure occurred in build().(B[m
-[1m    Aborting...(B[m
+-- Checking for module 'libcmark>=0.30.2'
+--   Found libcmark, version 0.31.2
+-- Found Lua: /usr/lib/liblua5.5.so;/usr/lib/libm.so (found suitable version "5.5.1", minimum required is "5.3")
+-- Checking for module 'hunspell>=1.7'
+--   Found hunspell, version 1.7.6
+-- Configuring done (4.6s)
+-- Generating done (0.3s)
+-- Build files have been written to: /build/gittyup-git/src/build
+ninja: Entering directory `build'
+[1/639] Automatic MOC for target gittyupUtil
+[2/639] Building C object dep/libgit2/libgit2/deps/ntlmclient/CMakeFiles/ntlmclient.dir/util.c.o
+[3/639] Building C object dep/libgit2/libgit2/deps/llhttp/CMakeFiles/llhttp.dir/http.c.o
+[4/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/buf.c.o
+[5/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/annotated_commit.c.o
+[6/639] Building C object dep/libgit2/libgit2/deps/ntlmclient/CMakeFiles/ntlmclient.dir/crypt_openssl.c.o
+[7/639] Building C object dep/libgit2/libgit2/deps/llhttp/CMakeFiles/llhttp.dir/api.c.o
+[8/639] Building C object dep/libgit2/libgit2/deps/xdiff/CMakeFiles/xdiff.dir/xpatience.c.o
+[9/639] Building C object dep/libgit2/libgit2/deps/xdiff/CMakeFiles/xdiff.dir/xhistogram.c.o
+[10/639] Building C object dep/libgit2/libgit2/deps/xdiff/CMakeFiles/xdiff.dir/xprepare.c.o
+[11/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/cherrypick.c.o
+[12/639] Building C object dep/libgit2/libgit2/deps/ntlmclient/CMakeFiles/ntlmclient.dir/unicode_builtin.c.o
+In function ‘ConvertUTF8toUTF16’,
+    inlined from ‘unicode_builtin_encoding_convert’ at /build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/deps/ntlmclient/unicode_builtin.c:340:13,
+    inlined from ‘ntlm_unicode_utf8_to_16’ at /build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/deps/ntlmclient/unicode_builtin.c:417:9:
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/deps/ntlmclient/unicode_builtin.c:237:30: warning: array subscript 6 is above array bounds of ‘const UTF32[6]’ {aka ‘const unsigned int[6]’} [-Warray-bounds=]
+  237 |         ch -= offsetsFromUTF8[extraBytesToRead];
+      |               ~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/deps/ntlmclient/unicode_builtin.c: In function ‘ntlm_unicode_utf8_to_16’:
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/deps/ntlmclient/unicode_builtin.c:80:20: note: while referencing ‘offsetsFromUTF8’
+   80 | static const UTF32 offsetsFromUTF8[6] = {
+      |                    ^~~~~~~~~~~~~~~
+At top level:
+cc1: note: unrecognized command-line option ‘-Wno-documentation-deprecated-sync’ may have been intended to silence earlier diagnostics
+[13/639] Building C object dep/libgit2/libgit2/deps/xdiff/CMakeFiles/xdiff.dir/xemit.c.o
+[14/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/blob.c.o
+[15/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/clone.c.o
+[16/639] Building C object dep/libgit2/libgit2/deps/xdiff/CMakeFiles/xdiff.dir/xutils.c.o
+[17/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/blame.c.o
+[18/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/commit_list.c.o
+[19/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/config_cache.c.o
+[20/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/branch.c.o
+[21/639] Building C object dep/libgit2/libgit2/deps/xdiff/CMakeFiles/xdiff.dir/xmerge.c.o
+[22/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/config_mem.c.o
+[23/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/config_snapshot.c.o
+[24/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/blame_git.c.o
+[25/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/config_parse.c.o
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/libgit2/config_parse.c: In function ‘unescape_line’:
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/libgit2/config_parse.c:311:34: warning: assignment discards ‘const’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+  311 |                         if ((esc = strchr(git_config_escapes, *ptr)) != NULL) {
+      |                                  ^
+At top level:
+cc1: note: unrecognized command-line option ‘-Wno-documentation-deprecated-sync’ may have been intended to silence earlier diagnostics
+[26/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/attr_file.c.o
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/libgit2/attr_file.c: In function ‘git_attr_fnmatch__parse’:
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/libgit2/attr_file.c:814:31: warning: initialization discards ‘const’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+  814 |                 char *slash = strrchr(context, '/');
+      |                               ^~~~~~~
+At top level:
+cc1: note: unrecognized command-line option ‘-Wno-documentation-deprecated-sync’ may have been intended to silence earlier diagnostics
+[27/639] Building C object dep/libgit2/libgit2/deps/xdiff/CMakeFiles/xdiff.dir/xdiffi.c.o
+[28/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/cache.c.o
+[29/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/attr.c.o
+[30/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/diff_parse.c.o
+[31/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/crlf.c.o
+[32/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/apply.c.o
+[33/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/diff.c.o
+[34/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/diff_file.c.o
+[35/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/attrcache.c.o
+[36/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/diff_stats.c.o
+[37/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/email.c.o
+[38/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/fetchhead.c.o
+[39/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/graph.c.o
+[40/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/fetch.c.o
+[41/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/config_list.c.o
+[42/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/delta.c.o
+[43/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/diff_print.c.o
+[44/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/ident.c.o
+[45/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/diff_xdiff.c.o
+[46/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/hashsig.c.o
+[47/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/config_file.c.o
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/libgit2/config_file.c: In function ‘config_file_write’:
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/libgit2/config_file.c:1164:14: warning: assignment discards ‘const’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 1164 |         ldot = strrchr(key, '.');
+      |              ^
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/libgit2/config_file.c:1169:14: warning: assignment discards ‘const’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 1169 |         ldot = strrchr(orig_key, '.');
+      |              ^
+At top level:
+cc1: note: unrecognized command-line option ‘-Wno-documentation-deprecated-sync’ may have been intended to silence earlier diagnostics
+[48/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/describe.c.o
+[49/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/message.c.o
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/libgit2/message.c: In function ‘git_message__prettify’:
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/libgit2/message.c:39:30: warning: assignment discards ‘const’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+   39 |                 next_newline = memchr(message + i, '\n', message_len - i);
+      |                              ^
+At top level:
+cc1: note: unrecognized command-line option ‘-Wno-documentation-deprecated-sync’ may have been intended to silence earlier diagnostics
+[50/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/commit.c.o
+[51/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/config.c.o
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/libgit2/config.c: In function ‘git_config_lookup_map_value’:
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/libgit2/config.c:1450:59: warning: ‘%s’ directive argument is null [-Wformat-overflow=]
+ 1450 |         git_error_set(GIT_ERROR_CONFIG, "failed to parse '%s' as a boolean value", value);
+      |                                                           ^~
+At top level:
+cc1: note: unrecognized command-line option ‘-Wno-documentation-deprecated-sync’ may have been intended to silence earlier diagnostics
+[52/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/merge_driver.c.o
+[53/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/grafts.c.o
+[54/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/merge_file.c.o
+[55/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/ignore.c.o
+[56/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/commit_graph.c.o
+[57/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/mailmap.c.o
+[58/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/diff_driver.c.o
+In function ‘git_diff_driver_load’,
+    inlined from ‘git_diff_driver_lookup’ at /build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/libgit2/diff_driver.c:373:20:
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/libgit2/diff_driver.c:343:17: warning: ‘drv’ may be used uninitialized [-Wmaybe-uninitialized]
+  343 |         if (drv && drv != *out)
+      |             ~~~~^~~~~~~~~~~~~~
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/libgit2/diff_driver.c: In function ‘git_diff_driver_lookup’:
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/libgit2/diff_driver.c:228:26: note: ‘drv’ was declared here
+  228 |         git_diff_driver *drv;
+      |                          ^~~
+At top level:
+cc1: note: unrecognized command-line option ‘-Wno-documentation-deprecated-sync’ may have been intended to silence earlier diagnostics
+[59/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/filter.c.o
+[60/639] Building C object dep/libgit2/libgit2/deps/ntlmclient/CMakeFiles/ntlmclient.dir/ntlm.c.o
+[61/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/object_api.c.o
+[62/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/oidarray.c.o
+[63/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/libgit2.c.o
+[64/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/diff_tform.c.o
+[65/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/parse.c.o
+[66/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/midx.c.o
+[67/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/mwindow.c.o
+[68/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/patch.c.o
+[69/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/index_map.c.o
+[70/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/proxy.c.o
+[71/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/object.c.o
+[72/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/oid.c.o
+[73/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/odb_pack.c.o
+[74/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/reader.c.o
+[75/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/diff_generate.c.o
+[76/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/indexer.c.o
+[77/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/odb_mempack.c.o
+[78/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/patch_generate.c.o
+[79/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/notes.c.o
+[80/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/checkout.c.o
+[81/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/odb_loose.c.o
+[82/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/reflog.c.o
+[83/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/path.c.o
+[84/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/refdb.c.o
+[85/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/push.c.o
+[86/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/refspec.c.o
+[87/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/iterator.c.o
+[88/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/strarray.c.o
+[89/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/streams/mbedtls.c.o
+[90/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/revert.c.o
+[91/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/reset.c.o
+[92/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/signature.c.o
+[93/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/patch_parse.c.o
+[94/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/streams/schannel.c.o
+[95/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/streams/stransport.c.o
+[96/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/streams/openssl_dynamic.c.o
+[97/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/pathspec.c.o
+[98/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/settings.c.o
+[99/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/streams/openssl_legacy.c.o
+[100/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/streams/registry.c.o
+[101/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/odb.c.o
+[102/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/streams/tls.c.o
+[103/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/streams/socket.c.o
+[104/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/revparse.c.o
+[105/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/rebase.c.o
+[106/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/trace.c.o
+[107/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/status.c.o
+[108/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/transports/auth.c.o
+[109/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/transport.c.o
+[110/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/sysdir.c.o
+[111/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/stash.c.o
+[112/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/transports/auth_sspi.c.o
+[113/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/transports/auth_ntlmclient.c.o
+[114/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/streams/openssl.c.o
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/libgit2/streams/openssl.c: In function ‘verify_server_cert’:
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/libgit2/streams/openssl.c:417:25: warning: ‘ASN1_STRING_length’ is deprecated: Since OpenSSL 4.1; use ASN1_STRING_get_length() [-Wdeprecated-declarations]
+  417 |                         size_t namelen = (size_t) ASN1_STRING_length(gn->d.ia5);
+      |                         ^~~~~~
+In file included from /usr/include/openssl/objects.h:21,
+                 from /usr/include/openssl/evp.h:48,
+                 from /usr/include/openssl/x509.h:31,
+                 from /usr/include/openssl/ssl.h:34,
+                 from /build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/libgit2/streams/openssl_legacy.h:13,
+                 from /build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/libgit2/streams/openssl.h:11,
+                 from /build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/libgit2/streams/openssl.c:8:
+/usr/include/openssl/asn1.h:794:5: note: declared here
+  794 | int ASN1_STRING_length(const ASN1_STRING *x);
+      |     ^~~~~~~~~~~~~~~~~~
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/libgit2/streams/openssl.c:445:19: warning: assignment discards ‘const’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+  445 |         peer_name = X509_get_subject_name(cert);
+      |                   ^
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/libgit2/streams/openssl.c:458:13: warning: assignment discards ‘const’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+  458 |         str = X509_NAME_ENTRY_get_data(X509_NAME_get_entry(peer_name, i));
+      |             ^
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/libgit2/streams/openssl.c:464:17: warning: ‘ASN1_STRING_length’ is deprecated: Since OpenSSL 4.1; use ASN1_STRING_get_length() [-Wdeprecated-declarations]
+  464 |                 int size = ASN1_STRING_length(str);
+      |                 ^~~
+/usr/include/openssl/asn1.h:794:5: note: declared here
+  794 | int ASN1_STRING_length(const ASN1_STRING *x);
+      |     ^~~~~~~~~~~~~~~~~~
+At top level:
+cc1: note: unrecognized command-line option ‘-Wno-documentation-deprecated-sync’ may have been intended to silence earlier diagnostics
+[115/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/pack.c.o
+[116/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/transports/credential_helpers.c.o
+[117/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/tag.c.o
+[118/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/transports/auth_gssapi.c.o
+[119/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/transports/httpparser.c.o
+[120/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/revwalk.c.o
+[121/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/transports/git.c.o
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/libgit2/transports/git.c: In function ‘gen_proto’:
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/libgit2/transports/git.c:46:15: warning: assignment discards ‘const’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+   46 |         delim = strchr(url, '/');
+      |               ^
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/libgit2/transports/git.c:56:15: warning: assignment discards ‘const’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+   56 |         delim = strchr(url, ':');
+      |               ^
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/libgit2/transports/git.c:58:23: warning: assignment discards ‘const’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+   58 |                 delim = strchr(url, '/');
+      |                       ^
+At top level:
+cc1: note: unrecognized command-line option ‘-Wno-documentation-deprecated-sync’ may have been intended to silence earlier diagnostics
+[122/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/trailer.c.o
+[123/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/transports/ssh_exec.c.o
+[124/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/refs.c.o
+[125/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/transports/credential.c.o
+[126/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/transports/ssh.c.o
+[127/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/transports/winhttp.c.o
+[128/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/transports/http.c.o
+[129/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/refdb_fs.c.o
+[130/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/alloc.c.o
+[131/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/allocators/debugalloc.c.o
+[132/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/allocators/failalloc.c.o
+[133/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/transports/smart.c.o
+[134/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/transaction.c.o
+[135/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/allocators/stdalloc.c.o
+[136/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/transports/local.c.o
+[137/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/allocators/win32_leakcheck.c.o
+[138/639] Building C object dep/libgit2/libgit2/deps/llhttp/CMakeFiles/llhttp.dir/llhttp.c.o
+[139/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/pack-objects.c.o
+[140/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/posix.c.o
+[141/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/index.c.o
+[142/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/hash.c.o
+[143/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/pqueue.c.o
+[144/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/rand.c.o
+[145/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/runtime.c.o
+[146/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/transports/smart_pkt.c.o
+[147/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/transports/ssh_libssh2.c.o
+[148/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/errors.c.o
+[149/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/tree-cache.c.o
+[150/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/pool.c.o
+[151/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/merge.c.o
+[152/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/filebuf.c.o
+[153/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/regexp.c.o
+[154/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/thread.c.o
+[155/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/varint.c.o
+[156/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/worktree.c.o
+[157/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/utf8.c.o
+[158/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/strlist.c.o
+[159/639] Building CXX object src/util/CMakeFiles/gittyupUtil.dir/gittyupUtil_autogen/mocs_compilation.cpp.o
+[160/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/unix/realpath.c.o
+[161/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/transports/httpclient.c.o
+[162/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/transports/smart_protocol.c.o
+[163/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/unix/map.c.o
+[164/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/hash/collisiondetect.c.o
+[165/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/hash/openssl.c.o
+[166/639] Building C object dep/lpeg/CMakeFiles/lpeg.dir/lpeg-1.1.0/lpprint.c.o
+[167/639] Building C object dep/lpeg/CMakeFiles/lpeg.dir/lpeg-1.1.0/lpcset.c.o
+[168/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/vector.c.o
+[169/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/zstream.c.o
+[170/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/net.c.o
+[171/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/tsort.c.o
+[172/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/util.c.o
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/util/util.c: In function ‘git__linenlen’:
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/util/util.c:326:20: warning: initialization discards ‘const’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+  326 |         char *nl = memchr(buffer, '\n', buffer_len);
+      |                    ^~~~~~
+At top level:
+cc1: note: unrecognized command-line option ‘-Wno-documentation-deprecated-sync’ may have been intended to silence earlier diagnostics
+[173/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/remote.c.o
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/libgit2/remote.c: In function ‘git_remote_connect_ext’:
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/libgit2/remote.c:966:5: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+  966 |     if (given_opts && given_opts->callbacks.connected)
+      |     ^~
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/libgit2/remote.c:969:9: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+  969 |         remote->transport = t;
+      |         ^~~~~~
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/libgit2/remote.c: In function ‘git_remote_disconnect’:
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/libgit2/remote.c:2191:5: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+ 2191 |     if (cb && cb->about_to_disconnect)
+      |     ^~
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/libgit2/remote.c:2194:9: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+ 2194 |         if (git_remote_connected(remote))
+      |         ^~
+At top level:
+cc1: note: unrecognized command-line option ‘-Wno-documentation-deprecated-sync’ may have been intended to silence earlier diagnostics
+[174/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/wildmatch.c.o
+[175/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/date.c.o
+[176/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/unix/process.c.o
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/util/unix/process.c: In function ‘is_delete_env’:
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/util/unix/process.c:45:19: warning: initialization discards ‘const’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+   45 |         char *c = strchr(env, '=');
+      |                   ^~~~~~
+At top level:
+cc1: note: unrecognized command-line option ‘-Wno-documentation-deprecated-sync’ may have been intended to silence earlier diagnostics
+[177/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/sortedcache.c.o
+[178/639] Building C object dep/lpeg/CMakeFiles/lpeg.dir/lpeg-1.1.0/lpcap.c.o
+[179/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/futils.c.o
+[180/639] Building C object dep/lpeg/CMakeFiles/lpeg.dir/lpeg-1.1.0/lpvm.c.o
+[181/639] Building CXX object dep/scintilla/CMakeFiles/lexilla.dir/lexilla/lexlib/CharacterSet.cxx.o
+[182/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/fs_path.c.o
+[183/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/repository.c.o
+[184/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/hash/sha1dc/ubc_check.c.o
+[185/639] Building C object dep/lpeg/CMakeFiles/lpeg.dir/lpeg-1.1.0/lpcode.c.o
+[186/639] Generating ../../docs/changelog.html, ../../docs/acknowledgments.html, ../../docs/privacy.html, ../../docs/plugin.html
+[187/639] Generating gittyup_de.qm
+Updating '/build/gittyup-git/src/build/l10n/gittyup_de.qm'...
+    Generated 880 translation(s) (851 finished and 29 unfinished)
+    Ignored 200 untranslated source text(s)
+[188/639] Building CXX object dep/scintilla/CMakeFiles/lexilla.dir/lexilla/lexlib/LexerModule.cxx.o
+[189/639] Building CXX object dep/scintilla/CMakeFiles/lexilla.dir/lexilla/src/Lexilla.cxx.o
+[190/639] Generating gittyup_en.qm
+Updating '/build/gittyup-git/src/build/l10n/gittyup_en.qm'...
+    Generated 0 translation(s) (0 finished and 0 unfinished)
+    Ignored 1080 untranslated source text(s)
+[191/639] Generating gittyup_ja.qm
+Updating '/build/gittyup-git/src/build/l10n/gittyup_ja.qm'...
+    Generated 891 translation(s) (857 finished and 34 unfinished)
+    Ignored 189 untranslated source text(s)
+[192/639] Building CXX object dep/scintilla/CMakeFiles/lexilla.dir/lexilla/lexlib/DefaultLexer.cxx.o
+[193/639] Building CXX object dep/scintilla/CMakeFiles/lexilla.dir/lexilla/lexlib/LexerBase.cxx.o
+[194/639] Generating gittyup_hu.qm
+Updating '/build/gittyup-git/src/build/l10n/gittyup_hu.qm'...
+    Generated 1080 translation(s) (1080 finished and 0 unfinished)
+[195/639] Generating gittyup_es.qm
+Updating '/build/gittyup-git/src/build/l10n/gittyup_es.qm'...
+    Generated 902 translation(s) (869 finished and 33 unfinished)
+    Ignored 178 untranslated source text(s)
+[196/639] Generating gittyup_fr.qm
+Updating '/build/gittyup-git/src/build/l10n/gittyup_fr.qm'...
+    Generated 1080 translation(s) (1080 finished and 0 unfinished)
+[197/639] Generating gittyup_pt.qm
+Updating '/build/gittyup-git/src/build/l10n/gittyup_pt.qm'...
+    Generated 879 translation(s) (844 finished and 35 unfinished)
+    Ignored 201 untranslated source text(s)
+[198/639] Generating gittyup_ru.qm
+Updating '/build/gittyup-git/src/build/l10n/gittyup_ru.qm'...
+    Generated 872 translation(s) (840 finished and 32 unfinished)
+    Ignored 208 untranslated source text(s)
+[199/639] Building CXX object dep/scintilla/CMakeFiles/lexilla.dir/lexilla/lexlib/Accessor.cxx.o
+[200/639] Building CXX object dep/scintilla/CMakeFiles/lexilla.dir/lexilla/lexlib/LexerSimple.cxx.o
+[201/639] Generating gittyup_pt_BR.qm
+Updating '/build/gittyup-git/src/build/l10n/gittyup_pt_BR.qm'...
+    Generated 610 translation(s) (511 finished and 99 unfinished)
+    Ignored 470 untranslated source text(s)
+[202/639] Generating gittyup_sv.qm
+Updating '/build/gittyup-git/src/build/l10n/gittyup_sv.qm'...
+    Generated 1040 translation(s) (1035 finished and 5 unfinished)
+    Ignored 40 untranslated source text(s)
+[203/639] Generating gittyup_zh_CN.qm
+Updating '/build/gittyup-git/src/build/l10n/gittyup_zh_CN.qm'...
+    Generated 1040 translation(s) (1035 finished and 5 unfinished)
+    Ignored 40 untranslated source text(s)
+[204/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/tree.c.o
+[205/639] Building CXX object dep/scintilla/CMakeFiles/lexilla.dir/lexilla/lexlib/StyleContext.cxx.o
+[206/639] Building C object dep/libgit2/libgit2/src/cli/CMakeFiles/git2_cli.dir/cmd.c.o
+[207/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/hash/sha1dc/sha1.c.o
+[208/639] Automatic MOC for target loglib
+[209/639] Building C object dep/libgit2/libgit2/src/cli/CMakeFiles/git2_cli.dir/cmd_help.c.o
+[210/639] Building C object dep/libgit2/libgit2/src/cli/CMakeFiles/git2_cli.dir/cmd_config.c.o
+[211/639] Building C object dep/libgit2/libgit2/src/cli/CMakeFiles/git2_cli.dir/cmd_cat_file.c.o
+[212/639] Building C object dep/libgit2/libgit2/src/cli/CMakeFiles/git2_cli.dir/cmd_index_pack.c.o
+[213/639] Building C object dep/libgit2/libgit2/src/cli/CMakeFiles/git2_cli.dir/cmd_clone.c.o
+[214/639] Building C object dep/libgit2/libgit2/src/util/CMakeFiles/util.dir/str.c.o
+[215/639] Building C object dep/libgit2/libgit2/src/cli/CMakeFiles/git2_cli.dir/cmd_init.c.o
+[216/639] Building C object dep/libgit2/libgit2/src/cli/CMakeFiles/git2_cli.dir/cmd_hash_object.c.o
+[217/639] Building C object dep/libgit2/libgit2/src/cli/CMakeFiles/git2_cli.dir/cmd_version.c.o
+[218/639] Building CXX object dep/scintilla/CMakeFiles/lexilla.dir/lexilla/lexlib/CharacterCategory.cxx.o
+[219/639] Create appdata file
+[220/639] Building C object dep/lpeg/CMakeFiles/lpeg.dir/lpeg-1.1.0/lptree.c.o
+[221/639] Building C object dep/libgit2/libgit2/src/cli/CMakeFiles/git2_cli.dir/main.c.o
+[222/639] Building C object dep/libgit2/libgit2/src/libgit2/CMakeFiles/libgit2.dir/submodule.c.o
+[223/639] Building C object dep/libgit2/libgit2/src/cli/CMakeFiles/git2_cli.dir/common.c.o
+[224/639] Linking C static library dep/lpeg/liblpeg.a
+[225/639] Building C object dep/libgit2/libgit2/src/cli/CMakeFiles/git2_cli.dir/unix/sighandler.c.o
+[226/639] Building C object dep/libgit2/libgit2/src/cli/CMakeFiles/git2_cli.dir/cmd_blame.c.o
+[227/639] Building C object dep/libgit2/libgit2/src/cli/CMakeFiles/git2_cli.dir/opt_usage.c.o
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/cli/opt_usage.c: In function ‘cli_opt_help_fprint’:
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/cli/opt_usage.c:214:59: warning: ‘required’ may be used uninitialized [-Wmaybe-uninitialized]
+  214 |                     ((spec->usage & CLI_OPT_USAGE_CHOICE) && required));
+      |                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/cli/opt_usage.c:204:14: note: ‘required’ was declared here
+  204 |         bool required;
+      |              ^~~~~~~~
+At top level:
+cc1: note: unrecognized command-line option ‘-Wno-documentation-deprecated-sync’ may have been intended to silence earlier diagnostics
+[228/639] Building CXX object dep/scintilla/CMakeFiles/lexilla.dir/lexilla/lexlib/WordList.cxx.o
+[229/639] Building C object dep/libgit2/libgit2/src/cli/CMakeFiles/git2_cli.dir/opt.c.o
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/cli/opt.c: In function ‘spec_for_long’:
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/cli/opt.c:56:13: warning: assignment discards ‘const’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+   56 |         eql = strchr(arg, '=');
+      |             ^
+/build/gittyup-git/src/Gittyup/dep/libgit2/libgit2/src/cli/opt.c:57:24: warning: assignment discards ‘const’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+   57 |         eql_pos = (eql = strchr(arg, '=')) ? (size_t)(eql - arg) : strlen(arg);
+      |                        ^
+At top level:
+cc1: note: unrecognized command-line option ‘-Wno-documentation-deprecated-sync’ may have been intended to silence earlier diagnostics
+[230/639] Linking C static library dep/libgit2/libgit2/libgit2.a
+[231/639] Building C object dep/libgit2/libgit2/src/cli/CMakeFiles/git2_cli.dir/progress.c.o
+[232/639] Building CXX object dep/scintilla/CMakeFiles/lexilla.dir/lexilla/lexlib/PropSetSimple.cxx.o
+[233/639] Linking CXX static library dep/scintilla/liblexilla.a
+[234/639] Building CXX object src/util/CMakeFiles/gittyupUtil.dir/Path.cpp.o
+[235/639] Linking C executable dep/libgit2/libgit2/git2
+[236/639] Automatic MOC for target scintilla
+[237/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/src/CharacterType.cxx.o
+[238/639] Building CXX object l10n/CMakeFiles/translation.dir/languages.cpp.o
+[239/639] Linking CXX static library l10n/libtranslation.a
+[240/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/src/CaseFolder.cxx.o
+[241/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/src/CharacterCategoryMap.cxx.o
+[242/639] Building CXX object src/util/CMakeFiles/gittyupUtil.dir/Debug.cpp.o
+[243/639] Linking CXX static library src/util/libgittyupUtil.a
+[244/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/src/CharClassify.cxx.o
+[245/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/src/DBCS.cxx.o
+[246/639] Building CXX object dep/scintilla/CMakeFiles/scintillua.dir/scintillua/Scintillua.cxx.o
+[247/639] Automatic MOC for target conf
+[248/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/src/CaseConvert.cxx.o
+[249/639] Automatic MOC for target git
+[250/639] Building CXX object src/cli/CMakeFiles/cli.dir/Installer.cpp.o
+[251/639] Building CXX object src/cli/CMakeFiles/cli.dir/Installer_linux.cpp.o
+[252/639] Building CXX object src/update/CMakeFiles/gittyup-relauncher.dir/relauncher.cpp.o
+[253/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/src/CallTip.cxx.o
+[254/639] Building CXX object src/log/CMakeFiles/loglib.dir/LogEntry.cpp.o
+[255/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/src/AutoComplete.cxx.o
+[256/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/src/Decoration.cxx.o
+[257/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/qt/ScintillaEdit/ScintillaDocument.cpp.o
+[258/639] Building CXX object src/log/CMakeFiles/loglib.dir/LogModel.cpp.o
+[259/639] Building CXX object src/log/CMakeFiles/loglib.dir/loglib_autogen/mocs_compilation.cpp.o
+[260/639] Building CXX object src/conf/CMakeFiles/conf.dir/RecentRepository.cpp.o
+[261/639] Building CXX object src/log/CMakeFiles/loglib.dir/LogDelegate.cpp.o
+[262/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/src/ChangeHistory.cxx.o
+[263/639] Building CXX object src/git/CMakeFiles/git.dir/Blob.cpp.o
+[264/639] Building CXX object src/log/CMakeFiles/loglib.dir/LogView.cpp.o
+[265/639] Building CXX object src/git/CMakeFiles/git.dir/Blame.cpp.o
+[266/639] Building CXX object src/conf/CMakeFiles/conf.dir/Setting.cpp.o
+[267/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/qt/ScintillaEditBase/ScintillaEditBase.cpp.o
+[268/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/scintilla_autogen/mocs_compilation.cpp.o
+[269/639] Building CXX object src/git/CMakeFiles/git.dir/AnnotatedCommit.cpp.o
+[270/639] Building CXX object src/conf/CMakeFiles/conf.dir/conf_autogen/mocs_compilation.cpp.o
+[271/639] Building CXX object src/conf/CMakeFiles/conf.dir/ConfFile.cpp.o
+[272/639] Building CXX object src/git/CMakeFiles/git.dir/git_autogen/mocs_compilation.cpp.o
+[273/639] Building C object test/dep/zip/CMakeFiles/zip.dir/src/zip.c.o
+[274/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/src/CellBuffer.cxx.o
+[275/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/qt/ScintillaEdit/ScintillaEdit.cpp.o
+[276/639] Building CXX object src/git/CMakeFiles/git.dir/Command.cpp.o
+[277/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/qt/ScintillaEditBase/ScintillaQt.cpp.o
+[278/639] Building CXX object src/conf/CMakeFiles/conf.dir/RecentRepositories.cpp.o
+[279/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/src/ContractionState.cxx.o
+[280/639] Building CXX object src/git/CMakeFiles/git.dir/Hunk.cpp.o
+[281/639] Building CXX object src/git/CMakeFiles/git.dir/FilterList.cpp.o
+[282/639] Linking CXX static library src/cli/libcli.a
+[283/639] Building CXX object src/git/CMakeFiles/git.dir/Branch.cpp.o
+[284/639] Building CXX object src/git/CMakeFiles/git.dir/Id.cpp.o
+[285/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/qt/ScintillaEditBase/PlatQt.cpp.o
+[286/639] Building CXX object src/git/CMakeFiles/git.dir/Result.cpp.o
+[287/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/src/Geometry.cxx.o
+[288/639] Building CXX object src/conf/CMakeFiles/conf.dir/Settings.cpp.o
+[289/639] Linking CXX static library src/conf/libconf.a
+[290/639] Building CXX object src/git/CMakeFiles/git.dir/Config.cpp.o
+[291/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/src/KeyMap.cxx.o
+[292/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/src/Indicator.cxx.o
+[293/639] Building CXX object src/git/CMakeFiles/git.dir/Object.cpp.o
+[294/639] Building CXX object src/git/CMakeFiles/git.dir/Tag.cpp.o
+[295/639] Building CXX object src/git/CMakeFiles/git.dir/Filter.cpp.o
+[296/639] Building CXX object src/git/CMakeFiles/git.dir/Tree.cpp.o
+[297/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/src/LineMarker.cxx.o
+[298/639] Building CXX object src/git/CMakeFiles/git.dir/Reference.cpp.o
+[299/639] Building CXX object src/git/CMakeFiles/git.dir/Rebase.cpp.o
+[300/639] Building CXX object src/git/CMakeFiles/git.dir/Signature.cpp.o
+[301/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/src/RESearch.cxx.o
+[302/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/src/Style.cxx.o
+[303/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/src/EditModel.cxx.o
+[304/639] Linking CXX static library dep/scintilla/libscintillua.a
+[305/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/src/MarginView.cxx.o
+[306/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/src/UniqueString.cxx.o
+[307/639] Linking C static library test/dep/zip/libzip.a
+[308/639] Building CXX object src/git/CMakeFiles/git.dir/Diff.cpp.o
+[309/639] Linking CXX static library src/log/libloglib.a
+[310/639] Building CXX object src/git/CMakeFiles/git.dir/RevWalk.cpp.o
+[311/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/src/UniConversion.cxx.o
+[312/639] Building CXX object src/git/CMakeFiles/git.dir/TagRef.cpp.o
+[313/639] Building CXX object src/git/CMakeFiles/git.dir/Submodule.cpp.o
+[314/639] Linking CXX executable gittyup-relauncher
+[315/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/src/UndoHistory.cxx.o
+[316/639] Building CXX object src/git/CMakeFiles/git.dir/Index.cpp.o
+[317/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/src/Selection.cxx.o
+[318/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/src/XPM.cxx.o
+[319/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/src/ScintillaBase.cxx.o
+[320/639] Building CXX object src/git/CMakeFiles/git.dir/Commit.cpp.o
+[321/639] Building CXX object src/git/CMakeFiles/git.dir/Patch.cpp.o
+[322/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/src/PerLine.cxx.o
+[323/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/src/ViewStyle.cxx.o
+[324/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/src/EditView.cxx.o
+[325/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/src/RunStyles.cxx.o
+[326/639] Building CXX object src/git/CMakeFiles/git.dir/Remote.cpp.o
+[327/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/src/PositionCache.cxx.o
+[328/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/src/Editor.cxx.o
+[329/639] Building CXX object src/git/CMakeFiles/git.dir/Repository.cpp.o
+[330/639] Linking CXX static library src/git/libgit.a
+[331/639] Automatic MOC for target cred
+[332/639] Building CXX object src/cred/CMakeFiles/cred.dir/cred_autogen/mocs_compilation.cpp.o
+[333/639] Automatic MOC for target index
+[334/639] Automatic MOC for target tools
+[335/639] Automatic MOC for target watcher
+[336/639] Automatic MOC for target update
+[337/639] Automatic MOC for target plugins
+[338/639] Building CXX object src/index/CMakeFiles/index.dir/Lexer.cpp.o
+[339/639] Building CXX object src/index/CMakeFiles/index.dir/GenericLexer.cpp.o
+[340/639] Building CXX object src/index/CMakeFiles/index.dir/MmapFileReader.cpp.o
+[341/639] Building CXX object src/tools/CMakeFiles/tools.dir/tools_autogen/mocs_compilation.cpp.o
+[342/639] Building CXX object src/cred/CMakeFiles/cred.dir/Cache.cpp.o
+[343/639] Building CXX object src/index/Indexer/CMakeFiles/gittyup-indexer.dir/common.cpp.o
+[344/639] Building CXX object src/cred/CMakeFiles/cred.dir/GitCredential.cpp.o
+[345/639] Building CXX object src/index/Indexer/CMakeFiles/gittyup-indexer.dir/lexerpool.cpp.o
+[346/639] Building CXX object src/watcher/CMakeFiles/watcher.dir/watcher_autogen/mocs_compilation.cpp.o
+[347/639] Building CXX object src/index/CMakeFiles/index.dir/index_autogen/mocs_compilation.cpp.o
+[348/639] Building CXX object src/index/Indexer/CMakeFiles/gittyup-indexer.dir/diffgrabber.cpp.o
+[349/639] Building CXX object src/index/CMakeFiles/index.dir/LPegLexer.cpp.o
+[350/639] Building CXX object src/tools/CMakeFiles/tools.dir/DiffTool.cpp.o
+[351/639] Building CXX object src/index/Indexer/CMakeFiles/gittyup-indexer.dir/resultwriter.cpp.o
+[352/639] Building CXX object src/cred/CMakeFiles/cred.dir/CredentialHelper.cpp.o
+[353/639] Building CXX object src/index/CMakeFiles/index.dir/IndexModel.cpp.o
+[354/639] Building CXX object dep/scintilla/CMakeFiles/scintilla.dir/__/__/_deps/scintilla-src/src/Document.cxx.o
+[355/639] Building CXX object src/tools/CMakeFiles/tools.dir/EditTool.cpp.o
+[356/639] Building CXX object src/cred/CMakeFiles/cred.dir/Store.cpp.o
+[357/639] Linking CXX static library src/cred/libcred.a
+[358/639] Linking CXX static library dep/scintilla/libscintilla.a
+[359/639] Building CXX object src/index/Indexer/CMakeFiles/gittyup-indexer.dir/idstorage.cpp.o
+[360/639] Automatic MOC for target host
+[361/639] Building CXX object src/tools/CMakeFiles/tools.dir/ExternalTool.cpp.o
+[362/639] Automatic MOC for target editor
+[363/639] Building CXX object src/index/Indexer/CMakeFiles/gittyup-indexer.dir/reduce.cpp.o
+[364/639] Building CXX object src/tools/CMakeFiles/tools.dir/MergeTool.cpp.o
+[365/639] Building CXX object src/index/Indexer/CMakeFiles/gittyup-indexer.dir/indexer.cpp.o
+[366/639] Building CXX object src/tools/CMakeFiles/tools.dir/ShowTool.cpp.o
+[367/639] Linking CXX static library src/tools/libtools.a
+[368/639] Building CXX object src/update/CMakeFiles/update.dir/update_autogen/mocs_compilation.cpp.o
+[369/639] Building CXX object src/update/CMakeFiles/update.dir/UpToDateDialog.cpp.o
+[370/639] Building CXX object src/update/CMakeFiles/update.dir/DownloadDialog.cpp.o
+[371/639] Building CXX object src/index/Indexer/CMakeFiles/gittyup-indexer.dir/map.cpp.o
+[372/639] Building CXX object src/watcher/CMakeFiles/watcher.dir/PathFilter.cpp.o
+[373/639] Building CXX object src/watcher/CMakeFiles/watcher.dir/RepositoryWatcher.cpp.o
+[374/639] Building CXX object src/update/CMakeFiles/update.dir/UpdateDialog.cpp.o
+[375/639] Building CXX object src/index/Indexer/CMakeFiles/gittyup-indexer.dir/main.cpp.o
+[376/639] Building CXX object src/host/CMakeFiles/host.dir/Repository.cpp.o
+[377/639] Building CXX object src/index/CMakeFiles/lexer_test.dir/lexer_test.cpp.o
+[378/639] Building CXX object src/watcher/CMakeFiles/watcher.dir/RepositoryWatcher_linux.cpp.o
+[379/639] Building CXX object src/index/CMakeFiles/index_test.dir/index_test.cpp.o
+[380/639] Linking CXX static library src/watcher/libwatcher.a
+[381/639] Building CXX object src/host/CMakeFiles/host.dir/Beanstalk.cpp.o
+[382/639] Building CXX object src/index/CMakeFiles/index.dir/Query.cpp.o
+[383/639] Building CXX object src/host/CMakeFiles/host.dir/Bitbucket.cpp.o
+[384/639] Building CXX object src/host/CMakeFiles/host.dir/Accounts.cpp.o
+[385/639] Building CXX object src/update/CMakeFiles/update.dir/Updater.cpp.o
+[386/639] Linking CXX static library src/update/libupdate.a
+[387/639] Building CXX object src/host/CMakeFiles/host.dir/GitLab.cpp.o
+[388/639] Building CXX object src/host/CMakeFiles/host.dir/Account.cpp.o
+[389/639] Building CXX object src/host/CMakeFiles/host.dir/host_autogen/mocs_compilation.cpp.o
+[390/639] Building CXX object src/host/CMakeFiles/host.dir/GitHub.cpp.o
+[391/639] Building CXX object src/index/CMakeFiles/index.dir/Index.cpp.o
+[392/639] Linking CXX static library src/index/libindex.a
+[393/639] Building CXX object src/host/CMakeFiles/host.dir/Gitea.cpp.o
+[394/639] Linking CXX executable src/index/lexer_test
+[395/639] Linking CXX static library src/host/libhost.a
+[396/639] Linking CXX executable gittyup-indexer
+[397/639] Linking CXX executable src/index/index_test
+[398/639] Automatic MOC for target dialogs
+[399/639] Building CXX object src/dialogs/CMakeFiles/dialogs.dir/IconLabel.cpp.o
+[400/639] Building CXX object src/dialogs/CMakeFiles/dialogs.dir/AddRemoteDialog.cpp.o
+[401/639] Building CXX object src/dialogs/CMakeFiles/dialogs.dir/BranchDelegate.cpp.o
+[402/639] Building CXX object src/dialogs/CMakeFiles/dialogs.dir/CommitDialog.cpp.o
+[403/639] Building CXX object src/dialogs/CMakeFiles/dialogs.dir/CheckoutDialog.cpp.o
+[404/639] Building CXX object src/dialogs/CMakeFiles/dialogs.dir/RemoteTableModel.cpp.o
+[405/639] Building CXX object src/dialogs/CMakeFiles/dialogs.dir/AccountDialog.cpp.o
+[406/639] Building CXX object src/dialogs/CMakeFiles/dialogs.dir/ExternalToolsModel.cpp.o
+[407/639] Building CXX object src/dialogs/CMakeFiles/dialogs.dir/BranchTableModel.cpp.o
+[408/639] Building CXX object src/dialogs/CMakeFiles/dialogs.dir/ExternalToolsDialog.cpp.o
+[409/639] Building CXX object src/dialogs/CMakeFiles/dialogs.dir/AmendDialog.cpp.o
+[410/639] Building CXX object src/dialogs/CMakeFiles/dialogs.dir/AboutDialog.cpp.o
+[411/639] Building CXX object src/dialogs/CMakeFiles/dialogs.dir/MergeDialog.cpp.o
+[412/639] Building CXX object src/dialogs/CMakeFiles/dialogs.dir/DiffPanel.cpp.o
+[413/639] Building CXX object src/dialogs/CMakeFiles/dialogs.dir/RenameBranchDialog.cpp.o
+[414/639] Building CXX object src/dialogs/CMakeFiles/dialogs.dir/NewBranchDialog.cpp.o
+[415/639] Building CXX object src/dialogs/CMakeFiles/dialogs.dir/RemoteDialog.cpp.o
+[416/639] Building CXX object src/dialogs/CMakeFiles/dialogs.dir/PluginsPanel.cpp.o
+[417/639] Building CXX object src/dialogs/CMakeFiles/dialogs.dir/HotkeysPanel.cpp.o
+[418/639] Building CXX object src/dialogs/CMakeFiles/dialogs.dir/PullRequestDialog.cpp.o
+[419/639] Building CXX object src/dialogs/CMakeFiles/dialogs.dir/dialogs_autogen/mocs_compilation.cpp.o
+[420/639] Building CXX object src/dialogs/CMakeFiles/dialogs.dir/SubmoduleDelegate.cpp.o
+[421/639] Building CXX object src/dialogs/CMakeFiles/dialogs.dir/ThemeDialog.cpp.o
+[422/639] Building CXX object src/dialogs/CMakeFiles/dialogs.dir/SubmoduleTableModel.cpp.o
+[423/639] Building CXX object src/dialogs/CMakeFiles/dialogs.dir/TagDialog.cpp.o
+[424/639] Building CXX object src/dialogs/CMakeFiles/dialogs.dir/DeleteBranchDialog.cpp.o
+[425/639] Building CXX object src/dialogs/CMakeFiles/dialogs.dir/DeleteTagDialog.cpp.o
+[426/639] Building CXX object src/dialogs/CMakeFiles/dialogs.dir/UpdateSubmodulesDialog.cpp.o
+[427/639] Building CXX object src/dialogs/CMakeFiles/dialogs.dir/CloneDialog.cpp.o
+[428/639] Building CXX object src/dialogs/CMakeFiles/dialogs.dir/SettingsDialog.cpp.o
+[429/639] Building CXX object src/dialogs/CMakeFiles/dialogs.dir/StartDialog.cpp.o
+[430/639] Building CXX object src/dialogs/CMakeFiles/dialogs.dir/ConfigDialog.cpp.o
+[431/639] Linking CXX static library src/dialogs/libdialogs.a
+[432/639] Automatic MOC for target ui
+[433/639] Building CXX object src/ui/CMakeFiles/ui.dir/ExpandButton.cpp.o
+[434/639] Building CXX object src/ui/CMakeFiles/ui.dir/ContextMenuButton.cpp.o
+[435/639] Building CXX object src/ui/CMakeFiles/ui.dir/Footer.cpp.o
+[436/639] Building CXX object src/ui/CMakeFiles/ui.dir/DiffView/Images.cpp.o
+[437/639] Building CXX object src/editor/CMakeFiles/editor.dir/editor_autogen/mocs_compilation.cpp.o
+[438/639] Building CXX object src/ui/CMakeFiles/ui.dir/EditorWindow.cpp.o
+[439/639] Building CXX object src/ui/CMakeFiles/ui.dir/FindWidget.cpp.o
+[440/639] Building CXX object src/ui/CMakeFiles/ui.dir/Badge.cpp.o
+[441/639] Building CXX object src/ui/CMakeFiles/ui.dir/ColumnView.cpp.o
+[442/639] Building CXX object src/ui/CMakeFiles/ui.dir/DiffView/Comment.cpp.o
+[443/639] Building CXX object src/ui/CMakeFiles/ui.dir/DiffView/EditButton.cpp.o
+[444/639] Building CXX object src/ui/CMakeFiles/ui.dir/DiffView/FileLabel.cpp.o
+[445/639] Building CXX object src/ui/CMakeFiles/ui.dir/BlameMargin.cpp.o
+[446/639] Building CXX object src/ui/CMakeFiles/ui.dir/IgnoreDialog.cpp.o
+[447/639] Building CXX object src/editor/CMakeFiles/editor.dir/TextEditor.cpp.o
+[448/639] Building CXX object src/ui/CMakeFiles/ui.dir/CommitToolBar.cpp.o
+[449/639] Building CXX object src/ui/CMakeFiles/ui.dir/HotkeyManager.cpp.o
+[450/639] Building CXX object src/ui/CMakeFiles/ui.dir/ProgressIndicator.cpp.o
+[451/639] Building CXX object src/ui/CMakeFiles/ui.dir/History.cpp.o
+[452/639] Building CXX object src/ui/CMakeFiles/ui.dir/FileContextMenu.cpp.o
+[453/639] Building CXX object src/ui/CMakeFiles/ui.dir/DoubleTreeWidget.cpp.o
+[454/639] Building CXX object src/ui/CMakeFiles/ui.dir/Location.cpp.o
+[455/639] Building CXX object src/ui/CMakeFiles/ui.dir/AdvancedSearchWidget.cpp.o
+[456/639] Building CXX object src/ui/CMakeFiles/ui.dir/IndexCompleter.cpp.o
+[457/639] Building CXX object src/ui/CMakeFiles/ui.dir/BlameEditor.cpp.o
+[458/639] Building CXX object src/ui/CMakeFiles/ui.dir/ReferenceList.cpp.o
+[459/639] Building CXX object src/ui/CMakeFiles/ui.dir/DiffView/FileWidget.cpp.o
+[460/639] Building CXX object src/ui/CMakeFiles/ui.dir/CommitEditor.cpp.o
+[461/639] Building CXX object src/ui/CMakeFiles/ui.dir/StateAction.cpp.o
+[462/639] Building CXX object src/ui/CMakeFiles/ui.dir/ReferenceWidget.cpp.o
+[463/639] Building CXX object src/ui/CMakeFiles/ui.dir/StatePushButton.cpp.o
+[464/639] Building CXX object src/ui/CMakeFiles/ui.dir/PathspecWidget.cpp.o
+[465/639] Building CXX object src/ui/CMakeFiles/ui.dir/DiffView/DiffView.cpp.o
+[466/639] Building CXX object src/ui/CMakeFiles/ui.dir/TabBar.cpp.o
+[467/639] Building CXX object src/ui/CMakeFiles/ui.dir/SearchField.cpp.o
+[468/639] Linking CXX static library src/editor/libeditor.a
+[469/639] Building CXX object src/ui/CMakeFiles/ui.dir/ReferenceView.cpp.o
+[470/639] Building CXX object src/ui/CMakeFiles/ui.dir/SpellChecker.cpp.o
+[471/639] Building CXX object src/ui/CMakeFiles/ui.dir/ReferenceModel.cpp.o
+[472/639] Building CXX object src/ui/CMakeFiles/ui.dir/ConfigKeys.cpp.o
+[473/639] Building CXX object src/ui/CMakeFiles/ui.dir/DiffView/HunkWidget.cpp.o
+[474/639] Building CXX object src/ui/CMakeFiles/ui.dir/ui_autogen/mocs_compilation.cpp.o
+[475/639] Building CXX object src/ui/CMakeFiles/ui.dir/DetailView.cpp.o
+[476/639] Building CXX object src/ui/CMakeFiles/ui.dir/TemplateButton.cpp.o
+[477/639] Building CXX object src/ui/CMakeFiles/ui.dir/TreeProxy.cpp.o
+[478/639] Building CXX object src/ui/CMakeFiles/ui.dir/RemoteCallbacks.cpp.o
+[479/639] Building CXX object src/ui/CMakeFiles/ui.dir/MainWindow.cpp.o
+[480/639] Building CXX object src/ui/CMakeFiles/ui.dir/TabWidget.cpp.o
+[481/639] Building CXX object src/plugins/CMakeFiles/plugins.dir/plugins_autogen/mocs_compilation.cpp.o
+[482/639] Building CXX object src/ui/CMakeFiles/ui.dir/ViewDelegate.cpp.o
+[483/639] Building CXX object src/ui/CMakeFiles/ui.dir/TreeModel.cpp.o
+[484/639] Building CXX object src/ui/CMakeFiles/ui.dir/TemplateDialog.cpp.o
+[485/639] Building CXX object src/ui/CMakeFiles/ui.dir/TreeView.cpp.o
+[486/639] Building CXX object src/ui/CMakeFiles/ui.dir/MenuBar.cpp.o
+[487/639] Building CXX object src/ui/CMakeFiles/ui.dir/DiffTreeModel.cpp.o
+[488/639] Building CXX object src/ui/CMakeFiles/ui.dir/TreeWidget.cpp.o
+[489/639] Building CXX object src/ui/CMakeFiles/ui.dir/SideBar.cpp.o
+[490/639] Building CXX object src/ui/CMakeFiles/ui.dir/ToolBar.cpp.o
+[491/639] Building CXX object src/plugins/CMakeFiles/plugins.dir/Plugin.cpp.o
+[492/639] Building CXX object src/ui/CMakeFiles/ui.dir/CommitList.cpp.o
+[493/639] Building CXX object src/ui/CMakeFiles/ui.dir/RepoView.cpp.o
+[494/639] Linking CXX static library src/ui/libui.a
+[495/639] Linking CXX static library src/plugins/libplugins.a
+[496/639] Automatic MOC for target app
+[497/639] Generating qrc_resources.cpp
+[498/639] Building CXX object src/app/CMakeFiles/app.dir/qrc_resources.cpp.o
+[499/639] Building CXX object src/app/CMakeFiles/app.dir/app_autogen/mocs_compilation.cpp.o
+[500/639] Building CXX object src/app/CMakeFiles/gittyup.dir/Gittyup.cpp.o
+[501/639] Building CXX object src/app/CMakeFiles/app.dir/Theme.cpp.o
+[502/639] Building CXX object src/app/CMakeFiles/app.dir/CustomTheme.cpp.o
+[503/639] Building CXX object test/CMakeFiles/testlib.dir/Test.cpp.o
+[504/639] Building CXX object src/app/CMakeFiles/app.dir/Application.cpp.o
+[505/639] Linking CXX static library src/app/libapp.a
+[506/639] Linking CXX static library test/libtestlib.a
+[507/639] Automatic MOC for target test_Diff
+[508/639] Automatic MOC for target test_sanity
+[509/639] Automatic MOC for target test_Submodule
+[510/639] Automatic MOC for target test_fileContextMenu
+[511/639] Automatic MOC for target test_branches_panel
+[512/639] Automatic MOC for target test_log
+[513/639] Automatic MOC for target test_index
+[514/639] Automatic MOC for target test_store
+[515/639] Automatic MOC for target test_SshConfig
+[516/639] Automatic MOC for target test_line_endings
+[517/639] Automatic MOC for target test_rebase
+[518/639] Building CXX object test/CMakeFiles/test_branches_panel.dir/test_branches_panel_autogen/mocs_compilation.cpp.o
+[519/639] Automatic MOC for target test_bare_repo
+[520/639] Automatic MOC for target test_main_window
+[521/639] Automatic MOC for target test_amend
+[522/639] Automatic MOC for target test_CommitAuthorCommitter
+[523/639] Building CXX object test/CMakeFiles/test_index.dir/test_index_autogen/mocs_compilation.cpp.o
+[524/639] Building CXX object test/CMakeFiles/test_bare_repo.dir/test_bare_repo_autogen/mocs_compilation.cpp.o
+[525/639] Automatic MOC for target test_external_tools_dialog
+[526/639] Building CXX object test/CMakeFiles/test_line_endings.dir/test_line_endings_autogen/mocs_compilation.cpp.o
+[527/639] Building CXX object test/CMakeFiles/test_log.dir/test_log_autogen/mocs_compilation.cpp.o
+[528/639] Automatic MOC for target test_blame
+[529/639] Automatic MOC for target test_new_branch_dialog
+[530/639] Building CXX object test/CMakeFiles/test_main_window.dir/test_main_window_autogen/mocs_compilation.cpp.o
+[531/639] Building CXX object test/CMakeFiles/test_external_tools_dialog.dir/test_external_tools_dialog_autogen/mocs_compilation.cpp.o
+[532/639] Building CXX object test/CMakeFiles/test_blame.dir/test_blame_autogen/mocs_compilation.cpp.o
+[533/639] Automatic MOC for target test_EditorLineInfos
+[534/639] Automatic MOC for target test_referencelist
+[535/639] Building CXX object test/CMakeFiles/test_sanity.dir/test_sanity_autogen/mocs_compilation.cpp.o
+[536/639] Building CXX object test/CMakeFiles/test_new_branch_dialog.dir/test_new_branch_dialog_autogen/mocs_compilation.cpp.o
+[537/639] Automatic MOC for target test_DiffView
+[538/639] Building CXX object test/CMakeFiles/test_Diff.dir/test_Diff_autogen/mocs_compilation.cpp.o
+[539/639] Building CXX object test/CMakeFiles/test_DiffView.dir/test_DiffView_autogen/mocs_compilation.cpp.o
+[540/639] Automatic MOC for target test_Setting
+[541/639] Automatic MOC for target test_TreeView
+[542/639] Building CXX object test/CMakeFiles/test_EditorLineInfos.dir/test_EditorLineInfos_autogen/mocs_compilation.cpp.o
+[543/639] Automatic MOC for target test_init_repo
+[544/639] Building CXX object test/CMakeFiles/test_init_repo.dir/test_init_repo_autogen/mocs_compilation.cpp.o
+[545/639] Building CXX object test/CMakeFiles/test_CommitAuthorCommitter.dir/test_CommitAuthorCommitter_autogen/mocs_compilation.cpp.o
+[546/639] Automatic MOC for target test_editor
+[547/639] Automatic MOC for target test_merge
+[548/639] Building CXX object test/CMakeFiles/test_rebase.dir/test_rebase_autogen/mocs_compilation.cpp.o
+[549/639] Building CXX object test/CMakeFiles/test_merge.dir/test_merge_autogen/mocs_compilation.cpp.o
+[550/639] Building CXX object test/CMakeFiles/test_editor.dir/test_editor_autogen/mocs_compilation.cpp.o
+[551/639] Automatic MOC for target test_commitEditor
+[552/639] Automatic MOC for target test_SpellChecker
+[553/639] Automatic MOC for target test_Filter
+[554/639] Automatic MOC for target test_RepoViewAutoRefresh
+[555/639] Automatic MOC for target test_PathFilter
+[556/639] Automatic MOC for target test_commitMessageTemplate
+[557/639] Automatic MOC for target test_RepositoryWatcher
+[558/639] Building CXX object test/CMakeFiles/test_TreeView.dir/test_TreeView_autogen/mocs_compilation.cpp.o
+[559/639] Building CXX object test/CMakeFiles/test_Submodule.dir/test_Submodule_autogen/mocs_compilation.cpp.o
+[560/639] Building CXX object test/CMakeFiles/test_referencelist.dir/test_referencelist_autogen/mocs_compilation.cpp.o
+[561/639] Building CXX object test/CMakeFiles/test_amend.dir/test_amend_autogen/mocs_compilation.cpp.o
+[562/639] Building CXX object test/CMakeFiles/test_SshConfig.dir/test_SshConfig_autogen/mocs_compilation.cpp.o
+[563/639] Building CXX object test/CMakeFiles/test_store.dir/test_store_autogen/mocs_compilation.cpp.o
+[564/639] Building CXX object test/CMakeFiles/test_fileContextMenu.dir/test_fileContextMenu_autogen/mocs_compilation.cpp.o
+[565/639] Linking CXX executable gittyup
+[566/639] Building CXX object test/CMakeFiles/test_Setting.dir/test_Setting_autogen/mocs_compilation.cpp.o
+[567/639] Building CXX object test/CMakeFiles/test_sanity.dir/sanity.cpp.o
+[568/639] Building CXX object test/CMakeFiles/test_commitMessageTemplate.dir/test_commitMessageTemplate_autogen/mocs_compilation.cpp.o
+[569/639] Building CXX object test/CMakeFiles/test_blame.dir/blame.cpp.o
+[570/639] Building CXX object test/CMakeFiles/test_main_window.dir/main_window.cpp.o
+[571/639] Building CXX object test/CMakeFiles/test_commitEditor.dir/test_commitEditor_autogen/mocs_compilation.cpp.o
+[572/639] Building CXX object test/CMakeFiles/test_external_tools_dialog.dir/external_tools_dialog.cpp.o
+[573/639] Building CXX object test/CMakeFiles/test_RepositoryWatcher.dir/test_RepositoryWatcher_autogen/mocs_compilation.cpp.o
+[574/639] Building CXX object test/CMakeFiles/test_RepoViewAutoRefresh.dir/test_RepoViewAutoRefresh_autogen/mocs_compilation.cpp.o
+[575/639] Building CXX object test/CMakeFiles/test_Diff.dir/Diff.cpp.o
+[576/639] Building CXX object test/CMakeFiles/test_PathFilter.dir/test_PathFilter_autogen/mocs_compilation.cpp.o
+[577/639] Building CXX object test/CMakeFiles/test_bare_repo.dir/bare_repo.cpp.o
+[578/639] Building CXX object test/CMakeFiles/test_CommitAuthorCommitter.dir/CommitAuthorCommitter.cpp.o
+[579/639] Building CXX object test/CMakeFiles/test_line_endings.dir/line_endings.cpp.o
+[580/639] Building CXX object test/CMakeFiles/test_SpellChecker.dir/test_SpellChecker_autogen/mocs_compilation.cpp.o
+[581/639] Building CXX object test/CMakeFiles/test_Filter.dir/test_Filter_autogen/mocs_compilation.cpp.o
+[582/639] Building CXX object test/CMakeFiles/test_new_branch_dialog.dir/new_branch_dialog.cpp.o
+[583/639] Building CXX object test/CMakeFiles/test_branches_panel.dir/branches_panel.cpp.o
+[584/639] Building CXX object test/CMakeFiles/test_store.dir/store.cpp.o
+[585/639] Building CXX object test/CMakeFiles/test_index.dir/index.cpp.o
+[586/639] Building CXX object test/CMakeFiles/test_log.dir/log.cpp.o
+[587/639] Building CXX object test/CMakeFiles/test_SshConfig.dir/SshConfig.cpp.o
+[588/639] Building CXX object test/CMakeFiles/test_referencelist.dir/referencelist.cpp.o
+[589/639] Building CXX object test/CMakeFiles/test_editor.dir/editor.cpp.o
+[590/639] Building CXX object test/CMakeFiles/test_merge.dir/merge.cpp.o
+[591/639] Building CXX object test/CMakeFiles/test_init_repo.dir/init_repo.cpp.o
+[592/639] Building CXX object test/CMakeFiles/test_Submodule.dir/Submodule.cpp.o
+[593/639] Building CXX object test/CMakeFiles/test_DiffView.dir/DiffView.cpp.o
+[594/639] Building CXX object test/CMakeFiles/test_amend.dir/amend.cpp.o
+[595/639] Building CXX object test/CMakeFiles/test_TreeView.dir/TreeView.cpp.o
+[596/639] Building CXX object test/CMakeFiles/test_rebase.dir/rebase.cpp.o
+[597/639] Building CXX object test/CMakeFiles/test_fileContextMenu.dir/fileContextMenu.cpp.o
+[598/639] Building CXX object test/CMakeFiles/test_Setting.dir/Setting.cpp.o
+[599/639] Linking CXX executable test/log
+[600/639] Linking CXX executable test/branches_panel
+[601/639] Linking CXX executable test/line_endings
+[602/639] Linking CXX executable test/external_tools_dialog
+[603/639] Linking CXX executable test/editor
+[604/639] Linking CXX executable test/bare_repo
+[605/639] Linking CXX executable test/init_repo
+[606/639] Linking CXX executable test/index
+[607/639] Linking CXX executable test/merge
+[608/639] Linking CXX executable test/blame
+[609/639] Linking CXX executable test/main_window
+[610/639] Linking CXX executable test/new_branch_dialog
+[611/639] Linking CXX executable test/sanity
+[612/639] Building CXX object test/CMakeFiles/test_commitEditor.dir/commitEditor.cpp.o
+[613/639] Linking CXX executable test/Diff
+[614/639] Building CXX object test/CMakeFiles/test_PathFilter.dir/PathFilter.cpp.o
+[615/639] Building CXX object test/CMakeFiles/test_RepoViewAutoRefresh.dir/RepoViewAutoRefresh.cpp.o
+[616/639] Building CXX object test/CMakeFiles/test_SpellChecker.dir/SpellChecker.cpp.o
+[617/639] Building CXX object test/CMakeFiles/test_Filter.dir/Filter.cpp.o
+[618/639] Building CXX object test/CMakeFiles/test_RepositoryWatcher.dir/RepositoryWatcher.cpp.o
+[619/639] Linking CXX executable test/DiffView
+[620/639] Linking CXX executable test/CommitAuthorCommitter
+[621/639] Building CXX object test/CMakeFiles/test_commitMessageTemplate.dir/commitMessageTemplate.cpp.o
+[622/639] Linking CXX executable test/rebase
+[623/639] Linking CXX executable test/TreeView
+[624/639] Linking CXX executable test/Submodule
+[625/639] Linking CXX executable test/referencelist
+[626/639] Linking CXX executable test/Setting
+[627/639] Linking CXX executable test/SshConfig
+[628/639] Linking CXX executable test/amend
+[629/639] Linking CXX executable test/fileContextMenu
+[630/639] Linking CXX executable test/store
+[631/639] Linking CXX executable test/commitEditor
+[632/639] Linking CXX executable test/SpellChecker
+[633/639] Linking CXX executable test/PathFilter
+[634/639] Linking CXX executable test/RepoViewAutoRefresh
+[635/639] Linking CXX executable test/Filter
+[636/639] Linking CXX executable test/RepositoryWatcher
+[637/639] Linking CXX executable test/commitMessageTemplate
+[638/639] Building CXX object test/CMakeFiles/test_EditorLineInfos.dir/EditorLineInfos.cpp.o
+[639/639] Linking CXX executable test/EditorLineInfos
