@@ -1,0 +1,53 @@
+make: Entering directory '/build/gcc15/src/gcc-build/x86_64-pc-linux-gnu/libgfortran'
+:
+:
+:
+ /usr/bin/mkdir -p '/build/gcc15/pkg/gcc15-fortran/usr/lib/gcc/x86_64-pc-linux-gnu/15.3.0'
+ /usr/bin/mkdir -p '/build/gcc15/pkg/gcc15-fortran/usr/lib/gcc/x86_64-pc-linux-gnu/15.3.0/finclude'
+ /usr/bin/mkdir -p '/build/gcc15/pkg/gcc15-fortran/usr/lib/gcc/x86_64-pc-linux-gnu/15.3.0/include'
+ /usr/bin/mkdir -p '/build/gcc15/pkg/gcc15-fortran/usr/lib/gcc/x86_64-pc-linux-gnu/15.3.0'
+ /bin/sh ./libtool   --mode=install /usr/bin/install -c   libcaf_single.la '/build/gcc15/pkg/gcc15-fortran/usr/lib/gcc/x86_64-pc-linux-gnu/15.3.0'
+ /usr/bin/install -c -m 644 libgfortran.spec '/build/gcc15/pkg/gcc15-fortran/usr/lib/gcc/x86_64-pc-linux-gnu/15.3.0'
+ /usr/bin/install -c -m 644 /build/gcc15/src/gcc-sourceware/libgfortran/ISO_Fortran_binding.h '/build/gcc15/pkg/gcc15-fortran/usr/lib/gcc/x86_64-pc-linux-gnu/15.3.0/include'
+ /usr/bin/install -c -m 644 ieee_arithmetic.mod ieee_exceptions.mod ieee_features.mod '/build/gcc15/pkg/gcc15-fortran/usr/lib/gcc/x86_64-pc-linux-gnu/15.3.0/finclude'
+libtool: install: /usr/bin/install -c .libs/libcaf_single.lai /build/gcc15/pkg/gcc15-fortran/usr/lib/gcc/x86_64-pc-linux-gnu/15.3.0/libcaf_single.la
+libtool: install: /usr/bin/install -c .libs/libcaf_single.a /build/gcc15/pkg/gcc15-fortran/usr/lib/gcc/x86_64-pc-linux-gnu/15.3.0/libcaf_single.a
+libtool: install: chmod 644 /build/gcc15/pkg/gcc15-fortran/usr/lib/gcc/x86_64-pc-linux-gnu/15.3.0/libcaf_single.a
+libtool: install: ranlib --plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so --plugin /build/gcc15/src/gcc-build/./gcc/liblto_plugin.so /build/gcc15/pkg/gcc15-fortran/usr/lib/gcc/x86_64-pc-linux-gnu/15.3.0/libcaf_single.a
+libtool: install: warning: remember to run `libtool --finish /usr/lib/gcc/x86_64-pc-linux-gnu/15.3.0'
+make: Leaving directory '/build/gcc15/src/gcc-build/x86_64-pc-linux-gnu/libgfortran'
+make: Entering directory '/build/gcc15/src/gcc-build/x86_64-pc-linux-gnu/libgomp'
+:
+:
+:
+ /usr/bin/mkdir -p '/build/gcc15/pkg/gcc15-fortran/usr/lib/gcc/x86_64-pc-linux-gnu/15.3.0/finclude'
+ /usr/bin/install -c -m 644 omp_lib.h omp_lib.f90 omp_lib.mod omp_lib_kinds.mod /build/gcc15/src/gcc-sourceware/libgomp/openacc_lib.h /build/gcc15/src/gcc-sourceware/libgomp/openacc.f90 openacc.mod openacc_kinds.mod '/build/gcc15/pkg/gcc15-fortran/usr/lib/gcc/x86_64-pc-linux-gnu/15.3.0/finclude'
+make: Leaving directory '/build/gcc15/src/gcc-build/x86_64-pc-linux-gnu/libgomp'
+make: Entering directory '/build/gcc15/src/gcc-build/gcc'
+/bin/sh /build/gcc15/src/gcc-sourceware/gcc/../mkinstalldirs /build/gcc15/pkg/gcc15-fortran/usr/lib/gcc/x86_64-pc-linux-gnu/15.3.0
+/bin/sh /build/gcc15/src/gcc-sourceware/gcc/../mkinstalldirs /build/gcc15/pkg/gcc15-fortran/usr/lib/gcc/x86_64-pc-linux-gnu/15.3.0
+/bin/sh /build/gcc15/src/gcc-sourceware/gcc/../mkinstalldirs /build/gcc15/pkg/gcc15-fortran/usr/bin
+mkdir -p -- /build/gcc15/pkg/gcc15-fortran/usr/bin
+/bin/sh /build/gcc15/src/gcc-sourceware/gcc/../mkinstalldirs /build/gcc15/pkg/gcc15-fortran/usr/include
+mkdir -p -- /build/gcc15/pkg/gcc15-fortran/usr/include
+/bin/sh /build/gcc15/src/gcc-sourceware/gcc/../mkinstalldirs /build/gcc15/pkg/gcc15-fortran/usr/share/info
+mkdir -p -- /build/gcc15/pkg/gcc15-fortran/usr/share/info
+/bin/sh /build/gcc15/src/gcc-sourceware/gcc/../mkinstalldirs /build/gcc15/pkg/gcc15-fortran/usr/share/man/man1
+mkdir -p -- /build/gcc15/pkg/gcc15-fortran/usr/share/man/man1
+/bin/sh /build/gcc15/src/gcc-sourceware/gcc/../mkinstalldirs /build/gcc15/pkg/gcc15-fortran/usr/share/man/man3
+mkdir -p -- /build/gcc15/pkg/gcc15-fortran/usr/share/man/man3
+/bin/sh /build/gcc15/src/gcc-sourceware/gcc/../mkinstalldirs /build/gcc15/pkg/gcc15-fortran/usr/share/man/man7
+mkdir -p -- /build/gcc15/pkg/gcc15-fortran/usr/share/man/man7
+/bin/sh /build/gcc15/src/gcc-sourceware/gcc/../mkinstalldirs -m 0755 /build/gcc15/pkg/gcc15-fortran/usr/lib/gcc/x86_64-pc-linux-gnu/15.3.0/finclude
+if test "" != "yes" ; then \
+  if [ -f f951 ] ; then \
+    rm -f /build/gcc15/pkg/gcc15-fortran/usr/bin/gfortran-15; \
+    /usr/bin/install -c gfortran /build/gcc15/pkg/gcc15-fortran/usr/bin/gfortran-15; \
+    chmod a+x /build/gcc15/pkg/gcc15-fortran/usr/bin/gfortran-15; \
+    if [ ! -f gfortran-cross ] ; then \
+      rm -f /build/gcc15/pkg/gcc15-fortran/usr/bin/x86_64-pc-linux-gnu-gfortran-15; \
+      ln /build/gcc15/pkg/gcc15-fortran/usr/bin/gfortran-15 /build/gcc15/pkg/gcc15-fortran/usr/bin/x86_64-pc-linux-gnu-gfortran-15; \
+    fi ; \
+  fi; \
+fi
+make: Leaving directory '/build/gcc15/src/gcc-build/gcc'
